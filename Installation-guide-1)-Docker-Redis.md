@@ -54,16 +54,16 @@ Some more other commands, useful/discovered in this context
   docker-machine stop default     # see PS below if docker machine isn't default
 
   **Option 1 - Use the VirtualBox interface**
-  Open VirtualBox Manager
-  Select your Docker Machine VirtualBox image (e.g.: default)
-  Open Settings -> Network -> Advanced -> Port Forward
-  Add your app name, the desired host port (e.g.: 80) and your Guest port (e.g.: 3000)
+*   Open VirtualBox Manager
+*   Select your Docker Machine VirtualBox image (e.g.: default)
+*   Open Settings -> Network -> Advanced -> Port Forward
+*   Add your app name, the desired host port (e.g.: 80) and your Guest port (e.g.: 3000)
   
   **Option 2 - Use the VirtualBox command line**
 
-  Just run the following command with your own parameters:
-  VBoxManage modifyvm "dev" --natpf1 "myapp,tcp,,80,,3000"
-  Final considerations
+*   Just run the following command with your own parameters:
+*   VBoxManage modifyvm "dev" --natpf1 "myapp,tcp,,80,,3000"
+*   Final considerations
   
   Now you can start your Docker Machine running:
 
