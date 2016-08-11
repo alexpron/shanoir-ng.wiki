@@ -21,13 +21,14 @@
     that's it, now Redis is running inside your docker
 
   Some more other commands, useful/discovered in this context
-    _docker ps -a_
+
+  _docker ps -a_
       shows currently running redis container and his port 6379
 
-    _docker port shanoir-ng-redis_
+  _docker port shanoir-ng-redis_
       displays the local internal and external ports that are used 6379/tcp -> 0.0.0.0:32769
 
-    _docker restart shanoir-ng-redis_
+  _docker restart shanoir-ng-redis_
       restart container when computer restarts (if no restart policy in command)
 
 # **Docker installation on Windows X < Windows 10:**
