@@ -5,22 +5,27 @@
 
   See https://hub.docker.com/_/redis/
 
-  _docker pull redis_ to download the image
-    if there is a timeout or other problem:
-    update your docker version on your machine
-    use _docker images_, to see the new installed image
+**_docker pull redis_**
 
-  _docker run --name shanoir-ng-redis --restart=always -p 6379:6379 -d redis_
+to download the image
+if there is a timeout or other problem:
+update your docker version on your machine
 
-  *returns ID of new created docker container
-  *-d, means detached, means keeps running in background
-  *-p, to do the port binding internally and externally
-  *with restart policy even after computer restart
-  *done, Redis docker is installed and running now
+**_docker images_**
 
-    that's it, now Redis is running inside your docker
+to see the new installed image
 
-  Some more other commands, useful/discovered in this context
+**_docker run --name shanoir-ng-redis --restart=always -p 6379:6379 -d redis_**
+
+* returns ID of new created docker container
+* -d, means detached, means keeps running in background
+* -p, to do the port binding internally and externally
+* with restart policy even after computer restart
+
+that's it, now Redis is running inside your docker
+
+
+Some more other commands, useful/discovered in this context
 
   _docker ps -a_
       shows currently running redis container and his port 6379
