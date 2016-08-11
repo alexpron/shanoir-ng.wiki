@@ -1,25 +1,26 @@
 # **Docker Redis**
-    - Install local docker with Redis server for shared sessions
+  Install local docker with Redis server for shared sessions
     if you are using a Windows version below Windows 10, please read below
-    - See https://hub.docker.com/_/redis/
-    - docker pull redis
-        - to download the image
-        - if there is a timeout or other problem:
-            - update your docker version on your machine
-        - use docker images, to see new installed image
-    - docker run --name shanoir-ng-redis --restart=always -p 6379:6379 -d redis
-        - returns ID of new created docker container
-        - -d, means detached, means keeps running in background
-        - -p, to do the port binding internally and externally
-        - with restart policy even after computer restart
-        - done, Redis docker is installed and running now
-    - Some more other commands, useful/discovered in this context
-        - docker ps -a
-            - shows currently running redis container and his port 6379
-        - docker port shanoir-ng-redis
-            - displays the local internal and external ports that are used 6379/tcp -> 0.0.0.0:32769
-        - docker restart shanoir-ng-redis
-            - restart container when computer restarts (if no restart policy in command)
+  See https://hub.docker.com/_/redis/
+  _docker pull redis_ to download the image
+    if there is a timeout or other problem:
+    update your docker version on your machine
+    use _docker images_, to see the new installed image
+    _docker run --name shanoir-ng-redis --restart=always -p 6379:6379 -d redis_
+      returns ID of new created docker container
+      -d, means detached, means keeps running in background
+      -p, to do the port binding internally and externally
+      with restart policy even after computer restart
+      done, Redis docker is installed and running now
+    that's it, now Redis is running inside your docker
+
+  Some more other commands, useful/discovered in this context
+    _docker ps -a_
+      shows currently running redis container and his port 6379
+    _docker port shanoir-ng-redis_
+      displays the local internal and external ports that are used 6379/tcp -> 0.0.0.0:32769
+    _docker restart shanoir-ng-redis_
+      restart container when computer restarts (if no restart policy in command)
 
 # **Docker installation on Windows X < Windows 10:**
   For Windows versions below Windows 10 you have to use the docker-toolbox
