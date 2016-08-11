@@ -11,6 +11,7 @@
     use _docker images_, to see the new installed image
 
   _docker run --name shanoir-ng-redis --restart=always -p 6379:6379 -d redis_
+
       *returns ID of new created docker container
       *-d, means detached, means keeps running in background
       *-p, to do the port binding internally and externally
