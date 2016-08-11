@@ -1,6 +1,6 @@
 # **Docker Redis**
     - Install local docker with Redis server for shared sessions
-    --- if you are using a Windows version below Windows 10, please read below
+    if you are using a Windows version below Windows 10, please read below
     - See https://hub.docker.com/_/redis/
     - docker pull redis
         - to download the image
