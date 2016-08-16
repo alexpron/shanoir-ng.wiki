@@ -54,3 +54,4 @@ Con:
 * http://www.fusioncharts.com/blog/2014/08/angularjs-vs-backbone-js-vs-ember-js%E2%80%95choosing-a-javascript-framework-part-2/
 * https://www.codementor.io/javascript/tutorial/which-javascript-mvc-angularjs-backbone-ember
 * https://www.infoq.com/presentations/comparing-angular-ember-react
+![](https://cdn.infoq.com/statics_s1_20160816-0334/resource/presentations/comparing-angular-ember-react/en/slides/sl160.jpg)
