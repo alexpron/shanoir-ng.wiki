@@ -10,6 +10,7 @@ It currently boasts the biggest community of developers and is the most used Jav
 Pro:
 * Two way data binding
 * A lot of documentations
+* Testing
 
 Con:
 * Version 2 in beta mode (a lot of changes compared to version 1)
@@ -33,10 +34,22 @@ Pro:
 * targets the best of both AngularJS and ReactJS
 
 Con:
+* Testing
 
 ## Backbone.js
 Backbone is simple, small size package and easy to learn.
 
 Pro:
+* Lightweight
+* Performance control
 
 Con:
+* Architecture (unclear at times)
+* Memory Leaking ("This is a big con of Backbone, since if you’re not a JavaScript guru and don’t always know what you’re doing with JavaScript, Backbone might not be a good choice to adopt as it may be easier for you to end up leaking memory when you’re writing applications.")
+
+
+## Sources
+* https://www.linkedin.com/pulse/javascript-frameworks-best-10-modern-web-apps-ashley-tromans
+* https://www.quora.com/What-is-the-difference-between-JQuery-AngularJS-and-ReactJS
+* http://www.fusioncharts.com/blog/2014/08/angularjs-vs-backbone-js-vs-ember-js%E2%80%95choosing-a-javascript-framework-part-2/
+* https://www.codementor.io/javascript/tutorial/which-javascript-mvc-angularjs-backbone-ember
