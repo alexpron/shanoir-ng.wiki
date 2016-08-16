@@ -32,7 +32,7 @@ ZeroMQ ?
 # Development toolkit
 ## Version control system
 Git
-* github ?
+* github
 
 ## Build tool
 Gradle
