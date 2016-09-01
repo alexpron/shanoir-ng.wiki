@@ -41,7 +41,9 @@ Let's see what interactions with other microservices we will have for each endpo
 [[images/solution1.png]]
 * 2nd solution : If we do link each score metric with a study (as proposed earlier) we could know which processings are concerned by our study. Because in our microservice every score has a processing and a metric, so every score has a processing and a study, so let's look at the score list for a given study and deduce the distinct processings involved. Then we can ask the **processing microservice** **many times** ( 13 metrics * 15 challengers * 50 subjects = **9750 processings for MSSEG** ) to know owner and subject.
 [[images/solution2.png]]
-* 3rd solution : if we want to reduce the exchanges number, the only solution I see is to store challengers and subjects in our microservice (with names), but this is data redundancy.
+* 3rd solution : If we want to reduce the exchanges number, the only solution I see is to store challengers and subjects in our microservice (with names), but this is data redundancy.
+* 4th solution : The 3rd previous solution assume that we want to return a 3 dimentional array that the template engine (freemarker, jsp, ...) will loop over to build the html table : 1st loop over metrics and open a <table> tag, then loop over challengers and open a <tr> tag, finally loop over subjects and open a <td> tag. But we also can let the template engine call one by one eache score value it needs, providing study, challenger, metric and subject. That also means the template engine would need metric list, challenger list and subject list to do its loops :
+[[images/solution4.png]]
 
 **/scores/xls/{studyId} [GET]** : Same as /scores/{studyId} [GET]
 
