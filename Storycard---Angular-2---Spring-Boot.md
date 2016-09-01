@@ -18,9 +18,9 @@ and get resources from it with Maven and include it into shanoir-ng-main jar dur
 Questions:
 
 Time frame:
-* create login page on shanoir-ng-main project
-* define maven goals to include js files into jar file
-* tests
-* create a new project (front end) and add Angular 2 files into this project
-* update maven configuration for both projects (back and front). parent pom?
-* tests
+* create login page on shanoir-ng-main project (3d)
+* define maven goals to include js files into jar file (2d)
+* tests (1d)
+* create a new project (front end) and add Angular 2 files into this project (1d)
+* update maven configuration for both projects (back and front). parent pom? (2d)
+* tests (1d)
