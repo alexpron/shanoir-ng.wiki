@@ -155,10 +155,20 @@ This is what we have now :
 
 Where nan, posInf and negInf contains configuration about what to do when displaying and calculate averages when a score is a NaN or an infinite.
 In my opinion there is a weakness we didn’t see before. When there are several challenges (for instance MS and PET) we cannot know if a variable is specific to a challenge or another (it can be only one challenge per study). So I would propose to add a study attribute in the ScoreVariable class.
-There are also bean classes :
-* ScoreSaver : score web-service
-* ChallengeScoreExporterBean : renders the xls
-* …
+
+## Java changes
+
+* `org.shanoir.core.model.processing.score.ProcessingScoreValue` : main model, remains
+* `org.shanoir.core.model.processing.score.ProcessingScoreVariable` : main model, remains
+* `org.shanoir.toolkit.importChallengeScore.ImportChallengeScore` : ShanoirTK command line, will either disappear or change a lot because of the new architecture (we will no longer use SOAP web-services, will we?)
+* `DatasetProcessingHome` and `IDatasetProcessingHome` : We will not need for the method `public void removeScore(DatasetProcessing processing)` anymore. Will we still use this "Home" pattern ?
+* `IProcessingScoreValueHome` and `ProcessingScoreValueHome` : ?
+* `org.shanoir.core.action.lists.ChallengeScoreVariableList` : Will we keep the "List" pattern ?
+* `org.shanoir.core.model.processing.DatasetProcessing` : Will probably not keep scores as a class attribute anymore
+* `org.shanoir.presentation.subject.ProcessingScoreTreeNode` : I assume this will disappear
+* `org.shanoir.presentation.subject.ProcessingScoreValueTreeNode` : Same
+* `ScoreSaver` and `IScoreSaver` : 
+* `ChallengeScoreExporterBean` : 
 
 [[images/classDiagram.png]]
 
