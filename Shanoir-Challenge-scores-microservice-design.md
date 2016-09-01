@@ -27,7 +27,7 @@ So for now I see a dependency to dataset processings and possibly to study.
 
 # Swagger Yaml
 
-That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](shanoir-ng/shanoir-ng-scores/ shanoir-ng-scores.yml)
+That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](shanoir-ng/shanoir-ng-scores/shanoir-ng-scores.yml)
 
 # Data Model
 
