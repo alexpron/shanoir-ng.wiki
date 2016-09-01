@@ -25,11 +25,9 @@ After that I think I need to imagine the use cases of the score microservice to 
 
 So for now I see a dependency to dataset processings and possibly to study.
 
-# Thoughts about design
+# Swagger Yaml
 
-It is difficult to manage our scores with a strong and shinning solution. We want to store objects containing an attribute list that can be remodeled at any time.
-After many thoughts I think there is maybe a very clean solution, but probably much complicated and I don’t think we want to spend too much time on this. Also I went to see if NoSQL or other alternative databases could help us but from what I have read the flexibility of such solutions doesn’t fit with our need of delimiting a strict list of authorized metrics.
-Furthermore, the microservice architecture allows us to improve the solution in the future if needed. So I recommend to stick with the database design we have now.
+That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](shanoir-ng/shanoir-ng-scores/ shanoir-ng-scores.yml)
 
 # Data Model
 
@@ -44,7 +42,11 @@ There are also bean classes :
 
 [[images/classDiagram.png]]
 
-# Database Model
+# Database Design
+
+It is difficult to manage our scores with a strong and shinning solution. We want to store objects containing an attribute list that can be remodeled at any time.
+After many thoughts I think there is maybe a very clean solution, but probably much complicated and I don’t think we want to spend too much time on this. Also I went to see if NoSQL or other alternative databases could help us but from what I have read the flexibility of such solutions doesn’t fit with our need of delimiting a strict list of authorized metrics.
+Furthermore, the microservice architecture allows us to improve the solution in the future if needed. So I recommend to stick with the database design we have now.
 
 As I explained it earlier, I think we should stick to the present model and use a MySQL (or any SQL) database.
 
