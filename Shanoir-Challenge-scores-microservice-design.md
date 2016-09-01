@@ -42,8 +42,10 @@ There are also bean classes :
 * ChallengeScoreExporterBean : renders the xls
 * …
 
-# Data Model
+[[images/classDiagram.png]]
+
+# Database Model
 
 As I explained it earlier, I think we should stick to the present model and use a MySQL (or any SQL) database.
 
-[[shanoir-ng-scores/doc/dbDiagram.png]]
+[[images/dbDiagram.png]]
