@@ -45,3 +45,5 @@ There are also bean classes :
 # Data Model
 
 As I explained it earlier, I think we should stick to the present model and use a MySQL (or any SQL) database.
+
+[[shanoir-ng-scores/doc/dbDiagram.png]]
