@@ -30,6 +30,8 @@ So for now I see a dependency to dataset processings and possibly to study.
 That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](https://github.com/fli-iam/shanoir-ng/blob/master/shanoir-ng-scores/%20shanoir-ng-scores.yml)
 Let's see what interactions with other microservices we will have for each endpoint.
 
+## Interactions with other microservices
+
 **/score/{processingId} [PUT]** : No interaction, just save the processing id in our local database
 
 **/score/{processingId} [GET]** : No interaction, we know processing ids so we can fetch scores from one processing id
@@ -40,6 +42,14 @@ Let's see what interactions with other microservices we will have for each endpo
 * 2nd solution : If we do link each score metric with a study (as proposed earlier) we could know which processings are concerned by our study. Because in our microservice every score has a processing and a metric, so every score has a processing and a study, so let's look at the score list for a given study and deduce the distinct processings involved. Then we can ask the **processing microservice** **many times** ( 13 metrics * 15 challengers * 50 subjects = **9750 processings for MSSEG** ) to know owner and subject.
 [[images/solution2.png]]
 * 3rd solution : if we want to reduce the exchanges number, the only solution I see is to store challengers and subjects in our microservice (with names), but this is data redundancy.
+
+**/scores/xls/{studyId} [GET]** : Same as /scores/{studyId} [GET]
+
+**/metrics [GET]** : No interaction, we have all data locally
+
+**/metrics [PUT]** : No interaction, we store all data locally
+
+**/metrics [DELETE]** : No interaction, we store all data locally
 
 # Data Model
 
