@@ -28,15 +28,18 @@ So for now I see a dependency to dataset processings and possibly to study.
 # Swagger Yaml
 
 That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](https://github.com/fli-iam/shanoir-ng/blob/master/shanoir-ng-scores/%20shanoir-ng-scores.yml)
-
 Let's see what interactions with other microservices we will have for each endpoint.
 
-/score/{processingId} [PUT] : No interaction, just save the processing id in our local database
-/score/{processingId} [GET] : No interaction, we know processing ids so we can fetch scores from one processing id
-/scores/{studyId} [GET] : For each score we have to know the study, the challenger and the subject. Those are linked to the processing. 
-* 1st solution : Since we know the study id, we probably want to ask the **study microservice** which processings it contains, and for each processing what is the owner (challenger) and what is the subject linked. But a study contains many processings and a few are relevant here. So the study microservice may fetch only "private" processings (thoses with a owner) and this is probably what we do now. But it implies a very specific endpoint like "**findPrivateProcessingsByStudyId**". This is **one call and a big response**.
+**/score/{processingId} [PUT]** : No interaction, just save the processing id in our local database
+
+**/score/{processingId} [GET]** : No interaction, we know processing ids so we can fetch scores from one processing id
+
+**/scores/{studyId} [GET]** : For each score we have to know the study, the challenger and the subject. Those are linked to the processing. 
+* 1st solution : Since we know the study id, we probably want to ask the **study microservice** which processings it contains, and for each processing what is the owner (challenger) and what is the subject linked. But a study contains many processings and a few are relevant here. So the study microservice may fetch only "private" processings (thoses with a owner) and this is probably what we do now. But it implies a very specific endpoint like "**findPrivateProcessingsByStudyId**". This is **one call and a big response** but the study microservice may have to call the processings microservice for every processing in the study !
+[[images/solution1.png]]
 * 2nd solution : If we do link each score metric with a study (as proposed earlier) we could know which processings are concerned by our study. Because in our microservice every score has a processing and a metric, so every score has a processing and a study, so let's look at the score list for a given study and deduce the distinct processings involved. Then we can ask the **processing microservice** **many times** ( 13 metrics * 15 challengers * 50 subjects = **9750 processings for MSSEG** ) to know owner and subject.
-* 3rd solution : 
+[[images/solution2.png]]
+* 3rd solution : if we want to reduce the exchanges number, the only solution I see is to store challengers and subjects in our microservice (with names), but this is data redundancy.
 
 # Data Model
 
