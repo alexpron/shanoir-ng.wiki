@@ -5,7 +5,8 @@ Resource Server:
 - Set access to Docker for Mac for Maven Plugin com.spotify
     - vi .bash_profile and insert line:
 export DOCKER_HOST=unix:///var/run/docker.sock
-- mvn clean package docker:build
+- mvn clean package docker:build (for Windows use mvn clean package)
+-- (for Windows use mvn clean package)
 - Check if image has been created: docker images
 - Start container from image
     - docker run --name shanoir-ng-resource-server --restart=always -p 9901:9901 -d --link shanoir-ng-redis:redis resource-server-shanoir-ng
