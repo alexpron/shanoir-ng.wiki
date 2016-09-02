@@ -156,6 +156,8 @@ This is what we have now :
 Where nan, posInf and negInf contains configuration about what to do when displaying and calculate averages when a score is a NaN or an infinite.
 In my opinion there is a weakness we didn’t see before. When there are several challenges (for instance MS and PET) we cannot know if a variable is specific to a challenge or another (it can be only one challenge per study). So I would propose to add a study attribute in the ScoreVariable class.
 
+[[images/classDiagram.png]]
+
 ## Java changes
 
 * `org.shanoir.core.model.processing.score.ProcessingScoreValue` : Main model, remains
@@ -181,8 +183,6 @@ In my opinion there is a weakness we didn’t see before. When there are several
 * `org.shanoir.core.action.bean.ChallengeScoreExporterBean` : Creates the xls file, remains
 
 * `org.shanoir.util.ScoreTriplet` : Utility class, may remain
-
-[[images/classDiagram.png]]
 
 # Database Design
 
