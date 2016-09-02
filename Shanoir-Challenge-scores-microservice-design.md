@@ -158,17 +158,29 @@ In my opinion there is a weakness we didn’t see before. When there are several
 
 ## Java changes
 
-* `org.shanoir.core.model.processing.score.ProcessingScoreValue` : main model, remains
-* `org.shanoir.core.model.processing.score.ProcessingScoreVariable` : main model, remains
+* `org.shanoir.core.model.processing.score.ProcessingScoreValue` : Main model, remains
+
+* `org.shanoir.core.model.processing.score.ProcessingScoreVariable` : Main model, remains
+
 * `org.shanoir.toolkit.importChallengeScore.ImportChallengeScore` : ShanoirTK command line, will either disappear or change a lot because of the new architecture (we will no longer use SOAP web-services, will we?)
-* `DatasetProcessingHome` and `IDatasetProcessingHome` : We will not need for the method `public void removeScore(DatasetProcessing processing)` anymore. Will we still use this "Home" pattern ?
-* `IProcessingScoreValueHome` and `ProcessingScoreValueHome` : ?
-* `org.shanoir.core.action.lists.ChallengeScoreVariableList` : Will we keep the "List" pattern ?
+
+* `DatasetProcessingHome` and `IDatasetProcessingHome` : We will not need for the method `public void removeScore(DatasetProcessing processing)` anymore. To be deleted.
+
+* `IProcessingScoreValueHome` and `ProcessingScoreValueHome` : To be deleted
+
+* `org.shanoir.core.action.lists.ChallengeScoreVariableList` : To be deleted
+
 * `org.shanoir.core.model.processing.DatasetProcessing` : Will probably not keep scores as a class attribute anymore
-* `org.shanoir.presentation.subject.ProcessingScoreTreeNode` : I assume this will disappear
-* `org.shanoir.presentation.subject.ProcessingScoreValueTreeNode` : Same
-* `ScoreSaver` and `IScoreSaver` : 
-* `ChallengeScoreExporterBean` : 
+
+* `org.shanoir.presentation.subject.ProcessingScoreTreeNode` : To be deleted
+
+* `org.shanoir.presentation.subject.ProcessingScoreValueTreeNode` : To be deleted
+
+* `org.shanoir.webservices.impl.importer.ScoreSaver` and `org.shanoir.webservices.interfaces.importer.IScoreSaver` : To be deleted, but the code can probably transfered to the corresponding REST request
+
+* `org.shanoir.core.action.bean.ChallengeScoreExporterBean` : Creates the xls file, remains
+
+* `org.shanoir.util.ScoreTriplet` : Utility class, may remain
 
 [[images/classDiagram.png]]
 
