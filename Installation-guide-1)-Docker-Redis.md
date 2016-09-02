@@ -68,7 +68,9 @@ Some more other commands, useful/discovered in this context
   Now you can start your Docker Machine running:
 
   docker-machine start default
+
   eval $(docker-machine env default)
+
   Then just start your application Docker container and test it running http://localhost/.
 
   P.S.: Your Docker Machine name may not be default, in this case change the name accordingly.
