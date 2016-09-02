@@ -141,7 +141,7 @@ Here is a possible exemple of the json output for the score overview request :
 * 4th solution : The 3 previous solutions all assume that we want to return a 3 dimentional array that the template engine (freemarker, jsp, ...) will loop over to build the html table : 1st loop over metrics and open a `<table>` tag, then loop over challengers and open a `<tr>` tag, finally loop over subjects and open a `<td>` tag. But we also can let the template engine call one by one eache score value it needs, providing study, challenger, metric and subject. That also means the template engine would need metric list, challenger list and subject list to do its loops
 [[images/solution4.png]]
 * 5th solution : Finally I may have a solution for limiting the number of transactions. All we want is the name and id of the owner and the subject for a list of processings. So let's send a list of those processing ids and wiat for an object that would contains all the data, completed :
-[[images.solution5.png]]
+[[images/solution5.png]]
 
 **/scores/xls/{studyId} [GET]** : Same as /scores/{studyId} [GET]
 
