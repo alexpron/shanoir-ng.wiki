@@ -58,3 +58,5 @@ Con:
 ![](https://cdn.infoq.com/statics_s1_20160816-0334/resource/presentations/comparing-angular-ember-react/en/slides/sl160.jpg)
 
 #Selected framework
+We choose Angular2 because:
+* 
