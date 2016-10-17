@@ -85,7 +85,7 @@ Official Integrations
 * SB: Multiple starter POMs for official integrations
 * DW: Hibernate Validator, Guava, Apache HTTP Client, Jersey client, JDBI, Liquibase, Mustache, Freemarker, Joda time
 
-# Choice
+# Selected framework
 We choose SpringBoot because:
 * Based on Spring, a stable, mature and very known technology
 * Easy to implement
