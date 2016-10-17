@@ -87,6 +87,6 @@ Official Integrations
 
 # Choice
 We choose SpringBoot because:
-* Based on Spring, a stable and mature technology
+* Based on Spring, a stable, mature and very known technology
 * Easy to implement
 * A lot of examples and documentations on the web
