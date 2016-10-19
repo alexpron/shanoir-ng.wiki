@@ -4,26 +4,24 @@ Then, considering this : http://microservices.io/patterns/data/database-per-serv
 After that I think I need to imagine the use cases of the score microservice to see clearly.
 
 1. [PUT] The segPerf has ran and a xml result is ready to be created or overwrited if exist.
-    *  We have the id of a dataset which is an output of the segmentation processing to be linked with the new score set => use as input parameter
-    * We have a set of pairs ( metric label / value ) => use as input parameters
-2. [GET] The shanoir front end application tries to render scores from a given processing
-    * We can use a processing id as input
+    * **input :** id of a dataset which is an output of the segmentation processing to be linked with the new score set
+    * **input :** set of pairs ( metric label / value )
+2. [GET] The shanoir front end application tries to render scores from a given processing / dataset
+    * **input :** dataset id (output of segmentation)
 3. [GET] The shanoir front end application tries to render the final score board for a given challenge
-    * A study id will be given as input parameter.
-    * The result must be in any way a 3 dimensional matrix with float values defined by the tuple (subject, challenger, metric). Then the front end layer will be able to display it properly.
-    * I see two solution :
-        * The microservice will call other microservices to know which subject are available in the study and what are their score for this challenger, according we have called a microservice to know the challenger list ... -> lots of exchanges.
-        * We store those informations to provide them as quickly as possible -> redundancy problems such as keeping the data synchronized
+    * **input :** study id
+    * **output :** 3 dimensional matrix with float values defined by the tuple (subject, challenger, metric)
 4. [GET] Download the score xls file
-    * Same as 3.
-5. [DELETE] The user deletes a score from the study tree view
-    * We can have either the score id or the processing id as input
+    * **input :** study id
+    * **output :** xls file
+5. [DELETE] The user deletes a score set from the study tree view
+    * **input :** study id
+    * **input :** challenger id
+    * **input :** patient id
 6. [PUT] The challenge is evolving and we must add a metric variable
-    * Input : variable properties (name, behaviour when NaN, …)
+    * **input :** metric properties (name, behaviour when NaN, …)
 7. [DELETE] The challenge is evolving and we delete a metric variable
-    * Input : variable properties (name, behaviour when NaN, …)
-
-So for now I see a dependency to dataset processings and possibly to study.
+    * **input :** metric id
 
 # Swagger Yaml
 
