@@ -126,43 +126,19 @@ Here is a possible exemple of the json output for the score overview request :
 
 ## Interactions with other microservices
 
-**/score/{processingId} [PUT]** : No interaction, just save the processing id in our local database
-
-**/score/{processingId} [GET]** : No interaction, we know processing ids so we can fetch scores from one processing id
-
-**/scores/{studyId} [GET]** : For each score we have to know the study, the challenger and the subject. Those are linked to the processing. 
-* 1st solution : Since we know the study id, we probably want to ask the **study microservice** which processings it contains, and for each processing what is the owner (challenger) and what is the subject linked. But a study contains many processings and a few are relevant here. So the study microservice may fetch only "private" processings (thoses with a owner) and this is probably what we do now. But it implies a very specific endpoint like "**findPrivateProcessingsByStudyId**". This is **one call and a big response** but the study microservice may have to call the processings microservice for every processing in the study !
-[[images/solution1.png]]
-* 2nd solution : If we do link each score metric with a study (as proposed earlier) we could know which processings are concerned by our study. Because in our microservice every score has a processing and a metric, so every score has a processing and a study, so let's look at the score list for a given study and deduce the distinct processings involved. Then we can ask the **processing microservice** **many times** ( 13 metrics * 15 challengers * 50 subjects = **9750 processings for MSSEG** ) to know owner and subject.
-[[images/solution2.png]]
-* 3rd solution : If we want to reduce the exchanges number, the only solution I see is to store challengers and subjects in our microservice (with names), but this is data redundancy.
-* 4th solution : The 3 previous solutions all assume that we want to return a 3 dimentional array that the template engine (freemarker, jsp, ...) will loop over to build the html table : 1st loop over metrics and open a `<table>` tag, then loop over challengers and open a `<tr>` tag, finally loop over subjects and open a `<td>` tag. But we also can let the template engine call one by one eache score value it needs, providing study, challenger, metric and subject. That also means the template engine would need metric list, challenger list and subject list to do its loops
-[[images/solution4.png]]
-* 5th solution : Finally I may have a solution for limiting the number of transactions. All we want is the name and id of the owner and the subject for a list of processings. So let's send a list of those processing ids and wiat for an object that would contains all the data, completed :
-[[images/solution5.png]]
-
-**/scores/xls/{studyId} [GET]** : Same as /scores/{studyId} [GET]
-
-**/metrics [GET]** : No interaction, we have all data locally
-
-**/metrics [PUT]** : No interaction, we store all data locally
-
-**/metrics [DELETE]** : No interaction, we store all data locally
+**/score/{datasetId} [PUT][GET][DELETE]** : ask a service (dataset?) to know challenger, patient and study. For PET challenge we must know the input dataset as well.
 
 # Data Model
 
-This is what we have now :
+Since we must display studies names, challengers names and patients names possibly often, we must store this data, as well as metrics and scores.
 
-Where nan, posInf and negInf contains configuration about what to do when displaying and calculate averages when a score is a NaN or an infinite.
-In my opinion there is a weakness we didn’t see before. When there are several challenges (for instance MS and PET) we cannot know if a variable is specific to a challenge or another (it can be only one challenge per study). So I would propose to add a study attribute in the ScoreVariable class.
-
-[[images/classDiagram.png]]
+[[images/ChallengeScores/classDiagram.png]]
 
 ## Java changes
 
-* `org.shanoir.core.model.processing.score.ProcessingScoreValue` : Main model, remains
+* `org.shanoir.core.model.processing.score.ProcessingScoreValue` : Main model, rewrited as hibernate configuration will not be the same 
 
-* `org.shanoir.core.model.processing.score.ProcessingScoreVariable` : Main model, remains
+* `org.shanoir.core.model.processing.score.ProcessingScoreVariable` : Main model, rewrited as hibernate configuration will not be the same 
 
 * `org.shanoir.toolkit.importChallengeScore.ImportChallengeScore` : ShanoirTK command line, will either disappear or change a lot because of the new architecture (we will no longer use SOAP web-services, will we?)
 
@@ -180,9 +156,9 @@ In my opinion there is a weakness we didn’t see before. When there are several
 
 * `org.shanoir.webservices.impl.importer.ScoreSaver` and `org.shanoir.webservices.interfaces.importer.IScoreSaver` : To be deleted, but the code can probably transfered to the corresponding REST request
 
-* `org.shanoir.core.action.bean.ChallengeScoreExporterBean` : Creates the xls file, remains
+* `org.shanoir.core.action.bean.ChallengeScoreExporterBean` : Creates the xls file, code remains
 
-* `org.shanoir.util.ScoreTriplet` : Utility class, may remain
+* `org.shanoir.util.ScoreTriplet` : Utility class, remains
 
 # Database Design
 
