@@ -25,7 +25,7 @@ After that I think I need to imagine the use cases of the score microservice to 
 
 # Swagger Yaml
 
-That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](https://github.com/fli-iam/shanoir-ng/blob/master/shanoir-ng-scores/%20shanoir-ng-scores.yml)
+That leads to the following API Swagger definition in Yaml format : [Challenge Score Microservice Swagger](https://github.com/fli-iam/shanoir-ng/blob/master/MS_ChallengeScores/src/main/resources/application.yml )
 Let's see what interactions with other microservices we will have for each endpoint.
 
 ## Output format
