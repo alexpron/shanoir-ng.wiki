@@ -2,6 +2,12 @@ A docker nginx is required for shanoir-ng.
 
 The required code can be found in this repository in the folder shanoir-ng-nginx.
 
+It should contain shanoir-ng statics. Statics are in the project shanoir-ng-front.
+
+To copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute this maven command in shanoir-ng-front folder:
+
+**_mvn package_**
+
 To install the docker, with the required shanoir-ng config, please use the Dockerfile:
 
 **_docker build -t nginx-shanoir-ng:latest ._**
