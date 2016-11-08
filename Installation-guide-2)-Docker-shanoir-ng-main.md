@@ -10,4 +10,4 @@ export DOCKER_HOST=unix:///var/run/docker.sock
     - windows docker configuration will be set later
 - Check if image has been created: docker images
 - Start container from image
-    - docker run --name shanoir-ng-main --restart=always -p 9900:9900 -d --link shanoir-ng-redis:redis --link shanoir-ng-resource-server:resource main-shanoir-ng
+    - docker run --name shanoir-ng-main --restart=always -p 9900:9900 -d --link shanoir-ng-redis:redis main-shanoir-ng
