@@ -168,4 +168,4 @@ Furthermore, the microservice architecture allows us to improve the solution in 
 
 As I explained it earlier, I think we should stick to the present model and use a MySQL (or any SQL) database.
 
-[[images/DBDiagram.png]]
+[[images/ChallengeScores/DBDiagram.png]]
