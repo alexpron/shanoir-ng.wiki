@@ -132,7 +132,7 @@ Here is an exemple of the json output for the score overview request :
 
 Since we must display studies names, challengers names and patients names possibly often, we must store this data, as well as metrics and scores.
 
-[[images/ChallengeScores/classDiagram.png]]
+[[images/ChallengeScores/ClassDiagram.png]]
 
 ## Java changes
 
