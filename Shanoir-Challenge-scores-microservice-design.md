@@ -30,7 +30,7 @@ Let's see what interactions with other microservices we will have for each endpo
 
 ## Output format
 
-Here is a possible exemple of the json output for the score overview request : 
+Here is an exemple of the json output for the score overview request : 
 
 <pre>/** CHALLENGE SCORE MICROSERVICE RETURN EXAMPLE
  *
