@@ -10,8 +10,8 @@ To copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute 
 
 To install the docker, with the required shanoir-ng config, please use the Dockerfile:
 
-**_docker build -t nginx-shanoir-ng:latest ._**
+**_docker build -t shanoir-ng-nginx:latest ._**
 
 Then run the docker image with:
 
-**_docker run --name shanoir-ng-nginx --restart=always -p 80:80 --link shanoir-ng-main:main -d nginx-shanoir-ng_**
+**_docker run --name shanoir-ng-nginx --restart=always -p 80:80 --link shanoir-ng-main:main -d shanoir-ng-nginx_**
