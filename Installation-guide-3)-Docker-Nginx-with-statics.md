@@ -6,7 +6,7 @@ It should contain shanoir-ng statics. Statics are in the project shanoir-ng-fron
 
 To copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute this maven command in shanoir-ng-front folder:
 
-**_mvn package_**
+**_mvn clean package_**
 
 To install the docker, with the required shanoir-ng config, please use the Dockerfile:
 
