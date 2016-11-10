@@ -2,9 +2,11 @@ A docker nginx is required for shanoir-ng.
 
 The required code can be found in this repository in the folder shanoir-ng-nginx.
 
-It should contain shanoir-ng statics. Statics are in the project shanoir-ng-front.
+It should contain shanoir-ng statics. Statics (Angular 2 files) are in the project shanoir-ng-front.
 
-To copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute this maven command in shanoir-ng-front folder:
+To compile Angular 2 files, npm should be installed: http://blog.npmjs.org/post/85484771375/how-to-install-npm
+
+Then to copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute this maven command in shanoir-ng-front folder:
 
 **_mvn clean package_**
 
