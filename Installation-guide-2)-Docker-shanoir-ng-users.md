@@ -6,8 +6,7 @@ Main Server, Zuul API Gateway:
     - vi .bash_profile and insert line:
 export DOCKER_HOST=unix:///var/run/docker.sock
 - **_mvn clean package docker:build_**
-    - for Windows use mvn clean package and launch application from eclipse (Run as Spring Boot App)
-    - windows docker configuration will be set later
+    - for Windows use **_docker-machine env_** in command prompt before previous command
 - Check if image has been created: docker images
 - Start container from image
     - **_docker run --name shanoir-ng-users --restart=always -p 9900:9900 -d --link shanoir-ng-redis:redis shanoir-ng-users_**
