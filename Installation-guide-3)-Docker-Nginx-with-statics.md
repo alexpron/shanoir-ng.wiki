@@ -10,7 +10,7 @@ Then to copy these statics from shanoir-ng-front to shanoir-ng-nginx, please exe
 
 **_mvn clean package_**
 
-To install the docker, with the required shanoir-ng config, please use the Dockerfile:
+To install the docker, with the required shanoir-ng config, please use the Dockerfile. Move to shanoir-ng-nginx directory and execute this command:
 
 **_docker build -t shanoir-ng-nginx:latest ._**
 
