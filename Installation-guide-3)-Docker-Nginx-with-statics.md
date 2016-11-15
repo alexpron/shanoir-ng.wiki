@@ -17,3 +17,12 @@ To install the docker, with the required shanoir-ng config, please use the Docke
 Then run the docker image with:
 
 **_docker run --name shanoir-ng-nginx --restart=always -p 80:80 --link shanoir-ng-users:users -d shanoir-ng-nginx_**
+
+## Usefull commands
+
+### Set the keyboard to azerty mode
+
+    su docker
+    tce-load -wi kmaps
+    sudo loadkmap < /usr/share/kmap/azerty/fr-latin9.kmap
+
