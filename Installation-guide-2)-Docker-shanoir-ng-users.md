@@ -10,3 +10,7 @@ export DOCKER_HOST=unix:///var/run/docker.sock
 - Check if image has been created: docker images
 - Start container from image
     - **_docker run --name shanoir-ng-users --restart=always -p 9900:9900 -d --link shanoir-ng-redis:redis shanoir-ng-users_**
+
+### Development mode
+
+For development, it's better not to use docker. Maven profile "dev" allows to launch project from eclipse on port 9901.
