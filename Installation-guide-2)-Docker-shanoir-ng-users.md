@@ -15,4 +15,5 @@ export DOCKER_HOST=unix:///var/run/docker.sock
 
 For development, it's better not to use docker. Maven profile "dev" allows to launch project from eclipse on port 9901.
 
-You should configure SQL configuration and other configurations in "application.yml" first. **DO NOT COMMIT YOUR MODIFICATIONS**
+You should configure SQL configuration and other configurations in "application.yml" first.
+**DO NOT COMMIT YOUR MODIFICATIONS**
