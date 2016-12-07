@@ -6,4 +6,4 @@ To install the docker, please move to [the official rabbitMQ repository on Docke
 
 Then run the docker image with:
 
-**_docker run --name rabbitmq --restart=always -p 5672:5672 rabbitmq_**
+**_docker run --network=shanoir_ng_network --name rabbitmq --restart=always -p 5672:5672 rabbitmq_**
