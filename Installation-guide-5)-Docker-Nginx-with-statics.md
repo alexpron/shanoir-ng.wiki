@@ -18,6 +18,10 @@ Then run the docker image with:
 
 **_docker run --network=shanoir_ng_network --name shanoir-ng-nginx --restart=always -p 80:80 -d shanoir-ng-nginx_**
 
+Configure a port forwarding within VirtualBox to connect the localhost port 80 to docker vm port 80
+
+Access to application: [http://localhost](http://localhost)
+
 ## Usefull commands
 
 ### Set the keyboard to azerty mode
