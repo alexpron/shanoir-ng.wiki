@@ -1,22 +1,24 @@
-Welcome to the shanoir-ng wiki!
+# **Welcome to the shanoir-ng wiki!**
 
-Installation of local dev environment:
+## Dockers installation guide
+* [Part 1](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-1\)-Docker-installation-and-network-configuration)
+* [Part 2](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-2\)-Docker-Redis)
+* [Part 3](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-3\)-Docker-RabbitMQ)
+* [Part 4](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-4\)-Docker-shanoir-ng-users)
+* [Part 5](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-5\)-Docker-Nginx-with-statics)
 
-Steps:
-* Update on Java 8, download latest version
-    - Go to Oracle website and download Java SE
-    - Java SE Development Kit 8 Downloads
-    - Do the installation
-    - Mac OS X: check existing versions on the machine:
-        - /usr/libexec/java_home -X and see XML output
-        - found in /Library/Java/JavaVirtualMachines/jdk1.8.0_92.jdk/Contents/Home
+## Development
+* [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
+* [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention)
 
-* Download Eclipse Neon:
-Eclipse IDE for Java EE Developers, depending on your OS
-    - requires Java 8
+## Project preparation
+### Technological watch
+* [Microservice frameworks](https://github.com/fli-iam/shanoir-ng/wiki/MS-frameworks)
+* [Javascript frameworks](https://github.com/fli-iam/shanoir-ng/wiki/Javascript-frameworks)
 
-* Install Spring Tool Suite
-    - https://spring.io/tools/sts/all
-    - open Eclipse Neon and add update site
-http://dist.springsource.com/release/TOOLS/update/e4.6/
-    - select all and finish installation
+### Project organization
+* [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
+* [Tools](https://github.com/fli-iam/shanoir-ng/wiki/Tools)
+
+## Microservices
+* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
