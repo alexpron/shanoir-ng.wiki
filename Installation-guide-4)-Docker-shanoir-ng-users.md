@@ -5,8 +5,12 @@ Main Server, Zuul API Gateway:
 - Set access to Docker for Mac for Maven Plugin com.spotify (if not yet done)
     - vi .bash_profile and insert line:
 export DOCKER_HOST=unix:///var/run/docker.sock
+- If not exist, create template image with debian, java8 and mariadb
+    - go to directory "[SHANOIR-NG_PROJECT-HOME]\shanoir-ng-template\DockerWithJdk8AndMariaDb"
+    - execute command **_docker build -t shanoir-ng/debianjava8mariadb:latest ._**
+        - if not done, for Windows use **_docker-machine env_** in command prompt before previous command
 - **_mvn clean package docker:build_**
-    - for Windows use **_docker-machine env_** in command prompt before previous command
+    - if not done, for Windows use **_docker-machine env_** in command prompt before previous command
 - Check if image has been created: docker images
 - Start container from image
     - **_docker run --network=shanoir_ng_network --name shanoir-ng-users --restart=always -p 9900:9900 -d -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=shanoir_ng_users -e MYSQL_USER=shanoir -e MYSQL_PASSWORD=shanoir -v [MACHINE_PATH]/shanoirng/users:/vol shanoir-ng-users_**
