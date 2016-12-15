@@ -1,14 +1,16 @@
-Pull two docker images:  
-**docker pull selenium/standalone-firefox**  
-**docker pull selenium/standalone-chrome**  
-  
+Pull two docker images: 
+````md
+docker pull selenium/standalone-firefox  
+docker pull selenium/standalone-chrome 
+```` 
 Then launch one of them inside shanoir_ng_network (both of them use port 4444 so stick to one at the time):
-
-**docker run --name selenium-firefox --network=shanoir_ng_network --privileged --restart=always -p 4444:4444 -d selenium/standalone-firefox**   
-  
+````md
+docker run --name selenium-firefox --network=shanoir_ng_network --privileged --restart=always -p 4444:4444 -d selenium/standalone-firefox
+````
 or  
-  
-**docker run --name selenium-chrome --network=shanoir_ng_network --privileged --restart=always -p 4444:4444 -d selenium/standalone-chrome**
+````md
+docker run --name selenium-chrome --network=shanoir_ng_network --privileged --restart=always -p 4444:4444 -d selenium/standalone-chrome
+````
   
 You can acces Selenium hub on **http://localhost:4444/wd/hub**  
   
