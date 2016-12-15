@@ -10,7 +10,7 @@ export DOCKER_HOST=unix:///var/run/docker.sock
     - execute command **_docker build -t shanoir-ng/debianjava8mariadb:latest ._**
         - if not done, for Windows use **_docker-machine env_** in command prompt before previous command
 - **_mvn clean package docker:build_**
-    - do that in directory go to directory "[SHANOIR-NG_PROJECT-HOME]\shanoir-ng-users    
+    - do that in directory "[SHANOIR-NG_PROJECT-HOME]\shanoir-ng-users    
     - if not done, for Windows use **_docker-machine env_** in command prompt before previous command
 - Check if image has been created: docker images
 - Start container from image
