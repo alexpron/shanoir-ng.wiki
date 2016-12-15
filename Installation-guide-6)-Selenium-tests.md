@@ -23,7 +23,7 @@ pip install selenium
 * Copy(=pull) python files that are in shanoir-ng-tests/tests    
 * If you want to launch tests locally, you will need to download chrome webdriver and/or ie webdriver and copy it to tests repository. Doocker image already has it.  
      - https://sites.google.com/a/chromium.org/chromedriver/downloads  
-* Latest versions of Firefox (47+) require Desired Capabilites of marionnette to be true. This is done for docker images, for local testing, check in the code:   
+* Latest versions of Firefox (47+) require Desired Capabilites of marionnette to be true. This is done for docker images, for local testing, check the code for:   
 ````md
 from selenium.webdriver.common.desired_capabilities import DesiredCapabilities  
 dc = DesiredCapabilities.FIREFOX   
