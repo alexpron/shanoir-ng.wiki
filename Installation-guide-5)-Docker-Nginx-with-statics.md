@@ -5,6 +5,15 @@ The required code can be found in this repository in the folder shanoir-ng-nginx
 It should contain shanoir-ng statics. Statics (Angular 2 files) are in the project shanoir-ng-front.
 
 To compile Angular 2 files, npm should be installed: http://blog.npmjs.org/post/85484771375/how-to-install-npm
+* In case of problems on **mac** with node/npm package, launch the commands:
+    - sudo brew uninstall node
+    - brew update
+    - brew upgrade
+    - brew cleanup
+    - brew install node
+    - sudo chown -R $(whoami) /usr/local
+    - brew link --overwrite node
+    - brew postinstall node
 
 Then to copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute this maven command in shanoir-ng-front folder:
 
