@@ -5,6 +5,8 @@ The required code can be found in this repository in the folder shanoir-ng-nginx
 It should contain shanoir-ng statics. Statics (Angular 2 files) are in the project shanoir-ng-front.
 
 To compile Angular 2 files, npm should be installed: http://blog.npmjs.org/post/85484771375/how-to-install-npm
+* In case of problems on **mac** with node/npm package, clean modules
+    - rm -rf src/main/webapp/node_modules/
 * In case of problems on **mac** with node/npm package, launch the commands:
     - sudo brew uninstall node
     - brew update
@@ -38,4 +40,3 @@ Access to application: [http://localhost](http://localhost)
     su docker
     tce-load -wi kmaps
     sudo loadkmap < /usr/share/kmap/azerty/fr-latin9.kmap
-
