@@ -27,7 +27,7 @@ To install the docker, with the required shanoir-ng config, please use the Docke
 
 Then run the docker image with:
 
-**_docker run --network=shanoir_ng_network --name shanoir-ng-users --restart=always -p 9900:9900 -d -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=shanoir_ng_users -e MYSQL_USER=shanoir -e MYSQL_PASSWORD=shanoir -v /c/Users/msimon/shanoirng/users:/vol shanoir-ng-users_**
+**_docker run --network=shanoir_ng_network --name shanoir-ng-nginx --restart=always -p 80:80 -d shanoir-ng-nginx_**
 
 Configure a port forwarding within VirtualBox to connect the localhost port 80 to docker vm port 80
 
