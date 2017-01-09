@@ -9,7 +9,7 @@
 
 ## Development
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
-* [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention)
+* [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 
 ## Project preparation
 ### Technological watch
