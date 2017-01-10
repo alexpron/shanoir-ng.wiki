@@ -15,6 +15,7 @@
 ### Technological watch
 * [Microservice frameworks](https://github.com/fli-iam/shanoir-ng/wiki/MS-frameworks)
 * [Javascript frameworks](https://github.com/fli-iam/shanoir-ng/wiki/Javascript-frameworks)
+* [Web Components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
 
 ### Project organization
 * [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
