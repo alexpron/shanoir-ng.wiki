@@ -18,6 +18,7 @@
 * [Web Components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
 
 ### Project organization
+* [Redmine](https://github.com/fli-iam/shanoir-ng/wiki/Redmine-usage-guide)
 * [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
 * [Tools](https://github.com/fli-iam/shanoir-ng/wiki/Tools)
 
