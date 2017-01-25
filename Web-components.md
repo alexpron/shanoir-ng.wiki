@@ -82,8 +82,12 @@ module.exports = {
 
 ## Creating a Web Component from Angular 2
 There are 2 ways to see this :
-* either we want to use a [simple/single component](https://github.com/fli-iam/shanoir-ng/wiki/Web-components/_edit#1-simple-component)
-* either we want to use a [full module](https://github.com/fli-iam/shanoir-ng/wiki/Web-components/_edit#2-createuse-a-full-ngmodule)
+* either we want to use a [simple/single component](https://github.com/fli-iam/shanoir-ng/wiki/Web-components#1-simple-component)
+* either we want to use a [full module](https://github.com/fli-iam/shanoir-ng/wiki/Web-components#2-createuse-a-full-ngmodule)
+
+**Angular-cli seems to be a great way creating angular 2 app/components. But I couldn't install it on my machine. But you should definitely use it if possible.**
+
+https://cli.angular.io/
 
 ### 1) "Simple" component
 Suppose we have created a **SuperComponent** like this:
@@ -265,9 +269,46 @@ Once everything has been set, it's pretty much like a simple component:
 "outDir": "app/lib/dtm",
 "declaration": true 
 </pre>
-* **HTML and CSS files are not exported to the lib folder.** If the html template and css are in their own files, they'll have to be manually copied (there a way for css but I haven't tested it yet).
 
-All files exported for the dtm module should now be in the **lib/dtm** folder.
+Now when you modify a file in your app, typescript will compile it to the outDir. Be careful to run
+your app from there.
+
+### 3) Building the app and exporting html & css
+The app and all files regarding it can be build using npm and scripts in packages.json. If you open the packages.json file. There is a “scripts” section :
+<pre>
+"scripts": {
+    "start": "concurrently \"tsc -w\" \"lite-server\" ",
+    "lite": "lite-server",
+    "postinstall": "typings install",
+    "tsc": "tsc",
+    "tsc:w": "tsc -w",
+    "typings": "typings",
+    "htmlcss": "copyfiles app/**/*.html app/**/*.css lib/",
+    "build": "rm -rf lib && tsc -p ."
+}
+</pre>
+I added 2 scripts : “htmlccss” and “build”.
+
+The build will remove and recreate the lib directory and export the module files inside the lib folder. The htmlcss will copy all html and css files to the lib folder. Just be careful with the path to have all the files you want in the right folders.
+
+So first we need to install npm **copyfiles** :
+<pre>
+<b>npm install copyfiles –save-dev</b>
+</pre>
+And now we can run those scripts:
+
+Go to the folder where are the tsconfig.json and package.json. The root of your app. And run the build script :
+<pre>
+<b>npm run build</b>
+</pre>
+Then finish by copying html and css
+<pre>
+<b>npm run htmlcss</b>
+</pre>
+
+**All files exported for the dtm module should now be in the lib/dtm folder.  You can now use it anywhere you want.**
+
+**You can either use the whole dtm-app. Or use just the dtm module. It depends of the folder you share from the outDir lib folder : app or app/dtm.**
 
 HOW TO USE THIS EXTERNAL MODULE INSIDE ANOTHER APP?
 
@@ -324,3 +365,5 @@ There's still work to do for HTML/CSS automatic export...
 **Documentation:**
 * http://blog.angular-university.io/how-to-create-an-angular-2-library-and-how-to-consume-it-jspm-vs-webpack/
 * https://angular.io/docs/ts/latest/guide/ngmodule.html#!#feature-modules
+* http://stackoverflow.com/questions/37631098/how-to-bundle-and-angular-2-app-for-production
+* http://stackoverflow.com/questions/38708200/angular-2-typescript-compiler-copy-html-and-css-files
