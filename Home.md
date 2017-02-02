@@ -16,6 +16,7 @@
 * [Microservice frameworks](https://github.com/fli-iam/shanoir-ng/wiki/MS-frameworks)
 * [Javascript frameworks](https://github.com/fli-iam/shanoir-ng/wiki/Javascript-frameworks)
 * [Web Components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
+* [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 
 ### Project organization
 * [Redmine](https://github.com/fli-iam/shanoir-ng/wiki/Redmine-usage-guide)
