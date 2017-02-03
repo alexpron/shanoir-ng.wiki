@@ -2,7 +2,8 @@
 
 ## Pre requisites
 * [Part 1: Git install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Git-install)
-* [Part 2: Maven install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Maven-install)
+* [Part 2: Java update](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Java-update)
+* [Part 3: Maven install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Maven-install)
 
 ## Dockers installation guide
 * [Part 1: Docker installation and network configuration](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-1\)-Docker-installation-and-network-configuration)
