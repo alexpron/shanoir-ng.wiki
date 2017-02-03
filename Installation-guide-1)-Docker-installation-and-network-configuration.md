@@ -44,25 +44,16 @@
 
 # **Setup the docker machine** 
 
-This section might be optional with the latest release of docker.
+This section might be deprecated with the latest release of docker when using Hyper-V.
 
 You could find doc on the docker machine [here](https://docs.docker.com/machine/get-started/)
 
 We work with host "default".
 
-**Case 1 :** default host is installed with docker engine
+Default host is installed with docker engine
 
 On your CLI, load docker environment of host "default": 
 * **docker-machine env default**
-
-**Case 2 :** default host is not installed with docker engine
-
-On your CLI (as administrator), create docker environment of host "default": 
-* **docker-machine create -d \<_drivername_\> default**
-
-where \<_drivername_\> is:
-* **hyperv** when using Hyper-V
-* **virtualbox** when using Virtual Box
 
 # **Create network**
 
