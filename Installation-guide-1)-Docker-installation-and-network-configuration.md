@@ -42,13 +42,31 @@
 
   (coming from: http://stackoverflow.com/questions/36286305/how-do-i-forward-a-docker-machine-port-to-my-host-port-on-osx)
 
-# **Create network**
-You could find doc on network [here](https://docs.docker.com/engine/userguide/networking/)
+# **Setup the docker machine** 
 
-We work with host "default" (installed with docker engine)
+This section might be optional with the latest release of docker.
+
+You could find doc on the docker machine [here](https://docs.docker.com/machine/get-started/)
+
+We work with host "default".
+
+**Case 1 :** default host is installed with docker engine
 
 On your CLI, load docker environment of host "default": 
 * **docker-machine env default**
+
+**Case 2 :** default host is not installed with docker engine
+
+On your CLI (as administrator), create docker environment of host "default": 
+* **docker-machine create -d \<_drivername_\> default**
+
+where \<_drivername_\> is:
+* **hyperv** when using Hyper-V
+* **virtualbox** when using Virtual Box
+
+# **Create network**
+
+You could find doc on network [here](https://docs.docker.com/engine/userguide/networking/)
 
 Create a custom bridge network with command: 
 * **docker network create --driver bridge shanoir_ng_network**
