@@ -1,5 +1,3 @@
-Redis container has to be started first, see installation instruction for Redis
-
 Main Server, Zuul API Gateway:
 
 - Set access to Docker for Mac for Maven Plugin com.spotify (if not yet done)
