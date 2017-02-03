@@ -1,8 +1,6 @@
-Steps (for a windows install)
+# Installation steps for a windows install
 
-Maven requires Java.
-
-FYI : Read the pre-requisites [http://maven.apache.org/guides/getting-started/windows-prerequisites.html](http://maven.apache.org/guides/getting-started/windows-prerequisites.html)
+_FYI: Maven requires Java. Read the pre-requisites for more information [http://maven.apache.org/guides/getting-started/windows-prerequisites.html](http://maven.apache.org/guides/getting-started/windows-prerequisites.html)_
 
 **1. Download the latest maven version**
 
