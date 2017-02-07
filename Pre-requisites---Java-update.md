@@ -10,8 +10,18 @@
 
 # Linux (Ubuntu) :
 
-$ sudo add-apt-repository ppa:webupd8team/java
+> $ sudo add-apt-repository ppa:webupd8team/java
+> 
+> $ sudo apt-get update
+> 
+> $ sudo apt-get install oracle-java8-installer
 
-$ sudo apt-get update
+Make sure Java is properly installed by running java -version from the command line
 
-$ sudo apt-get install oracle-java8-installer
+> $ java -version
+> 
+> java version "1.8.0_121"
+> 
+> Java(TM) SE Runtime Environment (build 1.8.0_121-b13)
+>
+> Java HotSpot(TM) 64-Bit Server VM (build 25.121-b13, mixed mode)
