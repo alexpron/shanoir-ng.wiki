@@ -1,3 +1,5 @@
+# Windows :
+
 1. Download Git at the following url : [https://git-for-windows.github.io/](https://git-for-windows.github.io/)
 
 2. Install the previously downloaded executable file.
@@ -7,3 +9,6 @@
 [[images/Installation/git_CRLF_conversion.jpg]]
 
 
+# Linux (ubuntu) :
+
+1. install Git using : sudo apt-get install git
