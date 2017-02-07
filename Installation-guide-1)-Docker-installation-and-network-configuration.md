@@ -3,6 +3,10 @@
     
   if you are using a Windows version below Windows 10, please read first Docker installation on Windows X < Windows 10
 
+## **Docker installation on Linux (Ubuntu):**
+
+Follow the instructions : https://docs.docker.com/engine/installation/linux/ubuntu/
+
 ## **Docker installation on Windows X < Windows 10:**
   For Windows versions below Windows 10 you have to use the docker-toolbox
   (see installation instructions on docker website).
@@ -42,7 +46,7 @@
 
   (coming from: http://stackoverflow.com/questions/36286305/how-do-i-forward-a-docker-machine-port-to-my-host-port-on-osx)
 
-# **Setup the docker machine** 
+# **Setup the docker machine**  (Windows & MAC only)
 
 This section might be deprecated with the latest release of docker when using Hyper-V.
 
