@@ -7,6 +7,58 @@
 
 Follow the instructions : https://docs.docker.com/engine/installation/linux/ubuntu/
 
+1- Once docker is installed and the service is running, make sure it is taking the correct arguments by running the following commands:
+
+> ps -edf | grep dockerd
+
+If the output is the following, your environment will probably not work
+
+> root     10494     1  1 10:20 ?        00:00:01 /usr/bin/dockerd -H fd://
+
+ 
+2- In that case, edit the file /etc/default/docker and add this line:
+
+> DOCKER_OPTS="-H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock"
+
+> sudo service docker stop
+
+> sudo service docker start
+
+ 
+3- Make sure the daemon takes the correct arguments by running the following commands again:
+
+> ps -edf | grep dockerd
+
+If the output is the following, your environment is properly configured 
+
+> root     10494     1  1 10:20 ?        00:00:01 /usr/bin/dockerd -H fd:// -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock
+
+If the output is still like in step 1., then do the following:
+
+> sudo vi /lib/systemd/system/docker.service
+
+Replace **Type=notify** with **EnvironmentFile=-/etc/default/docker**
+
+Replace **ExecStart=/usr/bin/dockerd -H fd://** with  **ExecStart=/usr/bin/dockerd -H fd:// $DOCKER_OPTS**
+
+Save the file.
+
+and run the following command:
+> sudo systemctl daemon-reload
+
+> sudo service docker stop
+
+> sudo service docker start
+
+Make sure the daemon takes the correct arguments by running the following commands again:
+
+> ps -edf | grep dockerd
+
+If the output is the following, your environment is properly configured 
+
+> root     10494     1  1 10:20 ?        00:00:01 /usr/bin/dockerd -H fd:// -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock
+ 
+
 ## **Docker installation on Windows X < Windows 10:**
   For Windows versions below Windows 10 you have to use the docker-toolbox
   (see installation instructions on docker website).
