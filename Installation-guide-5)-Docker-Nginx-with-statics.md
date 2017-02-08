@@ -4,7 +4,16 @@ The required code can be found in this repository in the folder shanoir-ng-nginx
 
 It should contain shanoir-ng statics. Statics (Angular 2 files) are in the project shanoir-ng-front.
 
-To compile Angular 2 files, npm should be installed: http://blog.npmjs.org/post/85484771375/how-to-install-npm
+To compile Angular 2 files, npm should be installed: http://blog.npmjs.org/post/85484771375/how-to-install-npm.
+
+Note: For linux (ubuntu), read this guide: https://doc.ubuntu-fr.org/nodejs and install npm & node.js using:
+
+> sudo apt-get update
+
+> sudo apt-get install nodejs npm
+
+> sudo apt install nodejs-legacy
+
 * In case of problems on **mac** with node/npm package, clean modules
     - rm -rf src/main/webapp/node_modules/
 * In case of problems on **mac** with node/npm package, launch the commands:
