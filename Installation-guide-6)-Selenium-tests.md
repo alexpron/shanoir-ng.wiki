@@ -52,3 +52,6 @@ driver = webdriver.Firefox(desired_capabilities=dc)
         ````md
         python shanoir_ng_users.py -b firefox -a http://localhost -u mylogin -p mypassword
         ````
+
+Selenium/marionette/firefox bugs:
+- https://github.com/mozilla/geckodriver/issues/389
