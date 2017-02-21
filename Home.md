@@ -7,9 +7,9 @@
 
 ## Dockers installation guide
 * [Part 1: Docker installation and network configuration](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-1\)-Docker-installation-and-network-configuration)
-* [Part 2: 
-Docker Redis (Deprecated)](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-2\)-Docker-Redis)
-* [Part 3: Docker RabbitMQ](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-3\)-Docker-RabbitMQ)
+* [Part 2: Docker RabbitMQ](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-2\)-Docker-RabbitMQ)
+* [Part 3: 
+Docker Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-3\)-Docker-Keycloak)
 * [Part 4: Docker shanoir ng users](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-4\)-Docker-shanoir-ng-users)
 * [Part 5: Docker Nginx with statics](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-5\)-Docker-Nginx-with-statics)
 * [Part 6: Selenium tests](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-6\)-Selenium-tests)
