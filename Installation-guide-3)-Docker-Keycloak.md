@@ -1,0 +1,47 @@
+Keycloak is an open source identity and access management solution.
+
+## Install docker
+To install the docker, please move to [the official Keyclaok repository](https://hub.docker.com/r/jboss/keycloak/) on Docker Hub and get the image:
+
+**docker pull jboss/keycloak:2.5.1.Final**
+
+Then run the docker image with:
+
+**docker run --name keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin jboss/keycloak:2.5.1.Final**
+
+## Configure Keycloak server
+
+Keycloak administration console is used to configure server. Access to http://localhost:8080/auth/admin/master/console/ with login/password defined as container environment variable (admin/admin).
+
+### Create a new realm
+
+On the left top of page, a menu appears when moving mouse on realm "Master". This menu allows to add a new realm.
+
+Enter the name **shanoir-ng** and import realm configuration file. This file (**shanoir-ng-realm.json**) is on github, on directory "shanoir-ng-keycloak-init\scripts".
+
+### Create client shanoir-ng-front
+
+Select created realm and click on menu **Clients**. Then create a new client:
+* name: shanoir-ng-front
+* import: shanoir-ng-keycloak-init\scripts\shanoir-ng-front.json
+
+### Create client shanoir-ng-users
+
+Select created realm and click on menu **Clients**. Then create a new client:
+* name: shanoir-ng-users
+* import: shanoir-ng-keycloak-init\scripts\shanoir-ng-users.json
+
+### Create client shanoir-old
+
+Select created realm and click on menu **Clients**. Then create a new client:
+* name: shanoir-old
+* import: shanoir-ng-keycloak-init\scripts\shanoir-old.json
+
+## Import roles/users
+
+Users should be imported into Keycloak database to allow authentication.
+Steps to import data:
+* Go to shanoir-ng-keycloak-init project (found on github)
+* Configure application.yml to allow users microservice database access
+* Compile pom project: **mvn package**
+* Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-init-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev**
