@@ -7,7 +7,7 @@ To install the docker, please move to [the official Keyclaok repository](https:/
 
 Then run the docker image with:
 
-**docker run --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin jboss/keycloak:2.5.1.Final**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin jboss/keycloak:2.5.1.Final**
 
 ## Configure Keycloak server
 
