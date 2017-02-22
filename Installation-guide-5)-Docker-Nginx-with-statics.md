@@ -32,11 +32,11 @@ Then to copy these statics from shanoir-ng-front to shanoir-ng-nginx, please exe
 
 To install the docker, with the required shanoir-ng config, please use the Dockerfile. Move to shanoir-ng-nginx directory and execute this command:
 
-**_docker build -t shanoir-ng-nginx:latest ._**
+**_docker build -t shanoir-ng/nginx:latest ._**
 
 Then run the docker image with:
 
-**_docker run --network=shanoir_ng_network --name shanoir-ng-nginx --restart=always --add-host shanoir-server:10.0.2.2 -p 80:80 -d shanoir-ng-nginx_**
+**_docker run --network=shanoir_ng_network --name shanoir-ng-nginx --restart=always --add-host shanoir-server:10.0.2.2 -p 80:80 -d shanoir-ng/nginx_**
 
 Configure a port forwarding within VirtualBox to connect the localhost port 80 to docker vm port 80
 
