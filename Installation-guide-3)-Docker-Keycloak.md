@@ -17,25 +17,19 @@ Keycloak administration console is used to configure server. Access to http://lo
 
 On the left top of page, a menu appears when moving mouse on realm "Master". This menu allows to add a new realm.
 
-Enter the name **shanoir-ng** and import realm configuration file. This file (**shanoir-ng-realm.json**) is on github, on directory "shanoir-ng-keycloak-init\scripts".
+Enter the name **shanoir-ng** and click on button **Create**.
 
 ### Create client shanoir-ng-front
 
-Select created realm and click on menu **Clients**. Then create a new client:
-* name: shanoir-ng-front
-* import: shanoir-ng-keycloak-init\scripts\shanoir-ng-front.json
+Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-ng-front.json** on github.
 
 ### Create client shanoir-ng-users
 
-Select created realm and click on menu **Clients**. Then create a new client:
-* name: shanoir-ng-users
-* import: shanoir-ng-keycloak-init\scripts\shanoir-ng-users.json
+Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-ng-users.json** on github.
 
 ### Create client shanoir-old
 
-Select created realm and click on menu **Clients**. Then create a new client:
-* name: shanoir-old
-* import: shanoir-ng-keycloak-init\scripts\shanoir-old.json
+Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-old.json** on github.
 
 ## Import roles/users
 
