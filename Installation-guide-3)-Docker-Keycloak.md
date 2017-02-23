@@ -52,7 +52,7 @@ All microservices should be configured to communicate with Keycloak server. Two 
 
 ### MS users
 * Connect to Keycloak admin console
-* Select realm **shanoir-ng**
+* Select realm **shanoir-ng** (menu _Realm Settings_)
 * Select tab **Keys** and click on **Public key**
 * Copy public key and paste it on users microservice application file for parameter **keycloak.realmKey**
 * Select client **shanoir-ng-users**
