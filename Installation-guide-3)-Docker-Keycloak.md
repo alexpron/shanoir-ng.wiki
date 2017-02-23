@@ -13,6 +13,8 @@ Then run the docker image with:
 
 Keycloak administration console is used to configure server. Access to http://localhost:8080/auth/admin/master/console/ with login/password defined as container environment variable (admin/admin).
 
+**Windows users: don't forget port redirection on virtualbox!**
+
 ### Create a new realm
 
 On the left top of page, a menu appears when moving mouse on realm "Master". This menu allows to add a new realm.
@@ -35,6 +37,8 @@ Select created realm and click on menu **Clients**. Then create a new client by 
 
 Users should be imported into Keycloak database to allow authentication.
 Steps to import data:
+* Go to shanoir-ng-users project (found on github)
+* Compile pom project with profile: **mvn install -Pinit-keycloak**
 * Go to shanoir-ng-keycloak-init project (found on github)
 * Configure application.yml to allow users microservice database access
 * Compile pom project: **mvn package**
