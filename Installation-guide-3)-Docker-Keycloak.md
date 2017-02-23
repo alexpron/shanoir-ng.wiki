@@ -40,7 +40,7 @@ Steps to import data:
 * Go to shanoir-ng-users project (found on github)
 * Compile pom project with profile: **mvn install -Pinit-keycloak**
 * Go to shanoir-ng-keycloak-init project (found on github)
-* Configure application.yml to allow users microservice database access
+* Configure application.yml to allow users microservice database access (profile _dev_)
 * Compile pom project: **mvn package**
 * Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-init-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev**
 
