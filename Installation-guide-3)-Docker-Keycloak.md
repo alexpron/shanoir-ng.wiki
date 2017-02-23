@@ -43,7 +43,7 @@ Steps to import data:
 * Go to shanoir-ng-keycloak-init project (found on github)
 * Configure application.yml to allow users microservice database access (profile _dev_)
 * Compile pom project: **mvn package**
-* Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-init-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev**
+* Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-init-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev** (if problems, logs are on _C:\\Temp\\shanoir-ng\\shanoir-ng-init-keycloak.log_)
 
 ## Configure microservices
 All microservices should be configured to communicate with Keycloak server. Two parameters need to be configured:
