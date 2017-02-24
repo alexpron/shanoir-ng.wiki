@@ -41,7 +41,7 @@ To enable this script, follow next steps on admin console:
     * Script Name: CheckExpirationDate
     * Script Description: Check expiration date on login
     * Script Source: copy/paste content of file **shanoir-ng-keycloak-init\scripts\authentication_checkExpirationDate.js**
-* Click on menu **Bindings**
+* Click on menu **Authentication > Bindings**
 * Change **Browser flow** value with the new browser flow **Browser script** and save
 
 ## Import roles/users
