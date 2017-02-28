@@ -1,13 +1,16 @@
 Keycloak is an open source identity and access management solution.
 
 ## Install docker
-To install the docker, please move to [the official Keyclaok repository](https://hub.docker.com/r/jboss/keycloak/) on Docker Hub and get the image:
+Before the install, you should set up the shanoir theme configuration. In the project **shanoir-ng-keycloak-docker** open **shanoir-theme/login/theme.properties** and set **shanoirUrl* with the root address which from you access shanoir. 
+(i.e. if you have urls like _http://localhost:3000/editUser_, then set _http://localhost:3000_ in _shanoirUrl_)
 
-**docker pull jboss/keycloak:2.5.1.Final**
+To install the docker, build the Dockerfile in the **shanoir-ng-keycloak-docker** project. So at the root of the project, use :
+
+**docker build -t shanoir-ng/keycloak:2.5.1.Final .**
 
 Then run the docker image with:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin jboss/keycloak:2.5.1.Final**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin shanoir-ng/keycloak:2.5.1.Final**
 
 ## Configure Keycloak server
 Keycloak administration console is used to configure server. Access to http://localhost:8080/auth/admin/master/console/ with login/password defined as container environment variable (admin/admin).
@@ -27,6 +30,9 @@ Select created realm and click on menu **Clients**. Then create a new client by 
 
 ### Create client shanoir-old
 Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-old.json** on github.
+
+### Set the shanoir-ng theme
+You can apply a shanoir theme to the shanoir-ng login page by going into **Realm settings > Themes** then by setting **shanoir-theme** into "login page" and finally by clicking on **save**.
 
 ### Authentication script
 Expiration date is managed with a script on authentication.
