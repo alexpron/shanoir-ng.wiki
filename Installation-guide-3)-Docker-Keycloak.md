@@ -4,7 +4,7 @@ Keycloak is an open source identity and access management solution.
 
 First set the configuration of the shanoir theme for the keycloak common login page. Do it before build the image so this config will be applied directly.
 
-In the project **shanoir-ng-keycloak-docker** open **shanoir-theme/login/theme.properties** and set :
+In the project **shanoir-ng-keycloak** open **docker/shanoir-theme/login/theme.properties** and set :
 * **assets** with the shanoir-ng assets directory
 * **requestAccount** with the requestAccount page url
 
@@ -13,13 +13,13 @@ In the project **shanoir-ng-keycloak-docker** open **shanoir-theme/login/theme.p
 > * (send back the file after edit) **docker cp /users/me/theme.properties <containerId>:/opt/jboss/keycloak/themes/shanoir-theme/login/**
 
 ## Install docker
-To install the docker, build the Dockerfile in the **shanoir-ng-keycloak-docker** project. So at the root of the project, use :
+To install the docker, build the Dockerfile in the **shanoir-ng-keycloak** project. So in directory **docker**, use :
 
-**docker build -t shanoir-ng/keycloak:2.5.1.Final .**
+**docker build -t shanoir-ng/keycloak .**
 
 Then run the docker image with:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin shanoir-ng/keycloak:2.5.1.Final**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin shanoir-ng/keycloak**
 
 ## Configure Keycloak server
 Keycloak administration console is used to configure server. Access to http://localhost:8080/auth/admin/master/console/ with login/password defined as container environment variable (admin/admin).
