@@ -9,8 +9,8 @@ In the project **shanoir-ng-keycloak** open **docker/shanoir-theme/login/theme.p
 * **requestAccount** with the requestAccount page url
 
 > If needed, you can modify the theme config (and other files) whil the container is running with the **docker cp** command. Example : 
-> * (get the file from the container) **docker cp <containerId>:/opt/jboss/keycloak/themes/shanoir-theme/login/theme.properties /users/me/**
-> * (send back the file after edit) **docker cp /users/me/theme.properties <containerId>:/opt/jboss/keycloak/themes/shanoir-theme/login/**
+> * (get the file from the container) **docker cp shanoir-ng-keycloak:/opt/jboss/keycloak/themes/shanoir-theme/login/theme.properties /users/me/**
+> * (send back the file after edit) **docker cp /users/me/theme.properties shanoir-ng-keycloak:/opt/jboss/keycloak/themes/shanoir-theme/login/**
 
 ## Install docker
 To install the docker, build the Dockerfile in the **shanoir-ng-keycloak** project. So in directory **docker**, use :
