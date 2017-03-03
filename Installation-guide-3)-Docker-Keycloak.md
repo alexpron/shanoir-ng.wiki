@@ -1,9 +1,18 @@
 Keycloak is an open source identity and access management solution.
 
-## Install docker
-Before the install, you should set up the shanoir theme configuration. In the project **shanoir-ng-keycloak-docker** open **shanoir-theme/login/theme.properties** and set **shanoirUrl* with the root address which from you access shanoir. 
-(i.e. if you have urls like _http://localhost:3000/editUser_, then set _http://localhost:3000_ in _shanoirUrl_)
+# Configure the theme
 
+First set the configuration of the shanoir theme for the keycloak common login page. Do it before build the image so this config will be applied directly.
+
+In the project **shanoir-ng-keycloak-docker** open **shanoir-theme/login/theme.properties** and set :
+* **assets** with the shanoir-ng assets directory
+* **requestAccount** with the requestAccount page url
+
+> If needed, you can modify the theme config (and other files) whil the container is running with the **docker cp** command. Example : 
+> * (get the file from the container) **docker cp <containerId>:/opt/jboss/keycloak/themes/shanoir-theme/login/theme.properties /users/me/**
+> * (send back the file after edit) **docker cp /users/me/theme.properties <containerId>:/opt/jboss/keycloak/themes/shanoir-theme/login/**
+
+## Install docker
 To install the docker, build the Dockerfile in the **shanoir-ng-keycloak-docker** project. So at the root of the project, use :
 
 **docker build -t shanoir-ng/keycloak:2.5.1.Final .**
