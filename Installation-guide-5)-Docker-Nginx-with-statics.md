@@ -40,7 +40,7 @@ Then run the docker image with:
 
 Configure a port forwarding within VirtualBox to connect the localhost port 80 to docker vm port 80
 
-Access to application: [http://localhost](http://localhost)
+Access to application: [http://localhost/shanoir-ng/](http://localhost/shanoir-ng/)
 
 ## Usefull commands
 
