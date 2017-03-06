@@ -41,13 +41,13 @@ On the left top of page, a menu appears when moving mouse on realm "Master". Thi
 Enter the name **shanoir-ng** and click on button **Create**.
 
 ### Create client shanoir-ng-front
-Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-ng-front.json** on github.
+Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\shanoir-ng-front.json** on github.
 
 ### Create client shanoir-ng-users
-Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-ng-users.json** on github.
+Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\shanoir-ng-users.json** on github.
 
 ### Create client shanoir-old
-Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak-init\scripts\shanoir-old.json** on github.
+Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\shanoir-old.json** on github.
 
 ### Set the shanoir-ng theme
 You can apply a shanoir theme to the shanoir-ng login page by going into **Realm settings > Themes** then by setting **shanoir-theme** into "login page" and finally by clicking on **save**.
@@ -64,7 +64,7 @@ To enable this script, follow next steps on admin console:
     * Alias: CheckExpirationDateConfig
     * Script Name: CheckExpirationDate
     * Script Description: Check expiration date on login
-    * Script Source: copy/paste content of file **shanoir-ng-keycloak-init\scripts\authentication_checkExpirationDate.js**
+    * Script Source: copy/paste content of file **shanoir-ng-keycloak\scripts\authentication_checkExpirationDate.js**
 * Click on menu **Authentication > Bindings**
 * Change **Browser flow** value with the new browser flow **Browser script** and save
 
@@ -74,7 +74,7 @@ Steps to import data:
 * Go to shanoir-ng-users project (found on github)
 * Compile pom project with profile: **mvn install -Pinit-keycloak**
 * if an error occurs, execute command **mvn install** on project **shanoir-ng-parent**
-* Go to shanoir-ng-keycloak-init project (found on github)
+* Go to shanoir-ng-keycloak project (found on github)
 * Configure application.yml to allow users microservice database access (profile _dev_)
 * Compile pom project: **mvn package**
-* Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-init-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev** (if problems, logs are on _C:\\Temp\\shanoir-ng\\shanoir-ng-init-keycloak.log_)
+* Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev** (if problems, logs are on _C:\\Temp\\shanoir-ng\\shanoir-ng-keycloak.log_)
