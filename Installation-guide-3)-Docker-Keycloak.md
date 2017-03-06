@@ -17,6 +17,15 @@ To install the docker, build the Dockerfile in the **shanoir-ng-keycloak** proje
 
 **docker build -t shanoir-ng/keycloak .**
 
+Profiles can be used on image creation:
+* dev (default)
+* qualif
+* prod
+
+To use it, add **--build-arg profile=[profile]** to the command.
+
+Ex: **docker build --build-arg profile=qualif -t shanoir-ng/keycloak .**
+
 Then run the docker image with:
 
 **docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin shanoir-ng/keycloak**
