@@ -73,8 +73,7 @@ Users should be imported into Keycloak database to allow authentication.
 Steps to import data:
 * Go to shanoir-ng-users project (found on github)
 * Compile pom project with profile: **mvn install -Pinit-keycloak**
-* if an error occurs, execute command **mvn install** on project **shanoir-ng-parent**
+* if an error occurs, execute command **mvn install -Pinit-keycloak** on project **shanoir-ng-parent**
 * Go to shanoir-ng-keycloak project (found on github)
 * Configure application.yml to allow users microservice database access (profile _dev_)
 * Compile pom project: **mvn package**
-* Launch executable jar on target repository: **java -jar shanoir-ng-keycloak-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev** (if problems, logs are on _C:\\Temp\\shanoir-ng\\shanoir-ng-keycloak.log_)
