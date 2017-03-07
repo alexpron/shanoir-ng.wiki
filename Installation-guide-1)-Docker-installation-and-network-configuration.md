@@ -60,7 +60,9 @@ If the output is the following, your environment is properly configured
 
 Note : in order to be able to run docker without sudo, please run the following commands:
 > sudo gpasswd -a ${USER} docker
+
 > sudo service docker restart
+
 > and log off / log in to apply the changes or run newgrp docker in your terminal 
 
  
