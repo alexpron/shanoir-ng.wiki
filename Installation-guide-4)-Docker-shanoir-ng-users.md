@@ -12,6 +12,14 @@ export DOCKER_HOST=unix:///var/run/docker.sock
     - if not done, for Windows use **_docker-machine env_** in command prompt before previous command
     - if you want to skip tests launch: **mvn clean package -DskipTests docker:build**
 - Check if image has been created: docker images
+- Start container from image and initialize it
+    - **_docker run --network=shanoir_ng_network --name shanoir-ng-users --restart=always -p 9900:9900 -d -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=shanoir_ng_users -e MYSQL_USER=shanoir -e MYSQL_PASSWORD=shanoir -v [MACHINE_PATH]/shanoirng/users:/vol shanoir-ng/users /dk/container_init_**
+    - MACHINE_PATH is the path on host machine where files are mount
+    - Examples where $USER is connected user on host machine
+        - linux: /home/$USER (but could be another directory)
+        - windows: have to be /c/Users/$USER
+- Stop and remove container
+    - **_docker rm -f shanoir-ng-users_**
 - Start container from image
     - **_docker run --network=shanoir_ng_network --name shanoir-ng-users --restart=always -p 9900:9900 -d -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=shanoir_ng_users -e MYSQL_USER=shanoir -e MYSQL_PASSWORD=shanoir -v [MACHINE_PATH]/shanoirng/users:/vol shanoir-ng/users_**
     - MACHINE_PATH is the path on host machine where files are mount
