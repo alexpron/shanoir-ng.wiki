@@ -57,7 +57,15 @@ Make sure the daemon takes the correct arguments by running the following comman
 If the output is the following, your environment is properly configured 
 
 > root     10494     1  1 10:20 ?        00:00:01 /usr/bin/dockerd -H fd:// -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock
+
+Note : in order to be able to run docker without sudo, please run the following commands:
+> sudo gpasswd -a ${USER} docker
+> sudo service docker restart
+> and log off / log in to apply the changes or run newgrp docker in your terminal 
+
  
+
+
 
 ## **Docker installation on Windows X < Windows 10:**
   For Windows versions below Windows 10 you have to use the docker-toolbox
