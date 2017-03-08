@@ -75,5 +75,4 @@ Steps to import data:
 * Compile pom project with profile: **mvn install -Pinit-keycloak**
 * if an error occurs, execute command **mvn install -Pinit-keycloak** on project **shanoir-ng-parent**
 * Go to shanoir-ng-keycloak project (found on github)
-* Configure application.yml to allow users microservice database access (profile _dev_)
 * Compile pom project: **mvn package**
