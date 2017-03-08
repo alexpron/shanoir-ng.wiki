@@ -1,12 +1,10 @@
 Keycloak is an open source identity and access management solution.
 
 # Configure the theme
-
-First set the configuration of the shanoir theme for the keycloak common login page. Do it before build the image so this config will be applied directly.
-
-In the project **shanoir-ng-keycloak** open **docker/shanoir-theme/login/theme.properties** and set :
-* **assets** with the shanoir-ng assets directory
-* **requestAccount** with the requestAccount page url
+Configuration of the shanoir theme for the keycloak common login page depends on profile:
+* dev (default)
+* qualif
+* prod
 
 > If needed, you can modify the theme config (and other files) whil the container is running with the **docker cp** command. Example : 
 > * (get the file from the container) **docker cp shanoir-ng-keycloak:/opt/jboss/keycloak/themes/shanoir-theme/login/theme.properties /users/me/**
