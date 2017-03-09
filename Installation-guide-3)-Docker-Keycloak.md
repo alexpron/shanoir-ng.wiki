@@ -50,6 +50,9 @@ Select created realm and click on menu **Clients**. Then create a new client by 
 ### Set the shanoir-ng theme
 You can apply a shanoir theme to the shanoir-ng login page by going into **Realm settings > Themes** then by setting **shanoir-theme** into "login page" and finally by clicking on **save**.
 
+### Configure the login page
+In menu **Realm settings > Login**, enable **Forgot password** and click on **save**.
+
 ### Authentication script
 Expiration date is managed with a script on authentication.
 
