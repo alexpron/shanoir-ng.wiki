@@ -21,7 +21,7 @@ export DOCKER_HOST=unix:///var/run/docker.sock
 - Wait 5 minutes (until roles and users are imported into Keycloak server) then stop and remove container
     - **_docker rm -f shanoir-ng-users_**
 - Start container from image
-    - **_docker run --network=shanoir_ng_network --name shanoir-ng-users --restart=always -p 9900:9900 -d -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=shanoir_ng_users -e MYSQL_USER=shanoir -e MYSQL_PASSWORD=shanoir -v [MACHINE_PATH]/shanoirng/users:/vol shanoir-ng/users_**
+    - **_docker run --network=shanoir_ng_network --name shanoir-ng-users --restart=always -p 9900:9900 -d -v [MACHINE_PATH]/shanoirng/users:/vol shanoir-ng/users_**
     - MACHINE_PATH is the path on host machine where files are mount
     - Examples where $USER is connected user on host machine
         - linux: /home/$USER (but could be another directory)
