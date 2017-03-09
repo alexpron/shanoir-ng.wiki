@@ -11,8 +11,9 @@
 * [Part 3: 
 Docker Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-3\)-Docker-Keycloak)
 * [Part 4: Docker shanoir ng users](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-4\)-Docker-shanoir-ng-users)
-* [Part 5: Docker Nginx with statics](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-5\)-Docker-Nginx-with-statics)
-* [Part 6: Selenium tests](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-6\)-Selenium-tests)
+* [Part 5: Dockers for other MS](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-5\)-Dockers-for-other-MS)
+* [Part 6: Docker Nginx with statics](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-6\)-Docker-Nginx-with-statics)
+* [Part 7: Selenium tests](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-7\)-Selenium-tests)
 
 ## Development
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
