@@ -41,8 +41,12 @@ Enter the name **shanoir-ng** and click on button **Create**.
 ### Create client shanoir-ng-front
 Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\shanoir-ng-front.json** on github.
 
-### Create client shanoir-ng-users
-Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\shanoir-ng-users.json** on github.
+### Create clients for backend microservices
+Create a client for these microservices:
+* shanoir-ng-users
+* shanoir-ng-centers
+
+Steps: Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\[MICROSERVICE_NAME].json** on github.
 
 ### Create client shanoir-old
 Select created realm and click on menu **Clients**. Then create a new client by importing file **shanoir-ng-keycloak\scripts\shanoir-old.json** on github.
