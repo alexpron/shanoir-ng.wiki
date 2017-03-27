@@ -74,7 +74,7 @@ You can apply a shanoir theme to the shanoir-ng login page by going into **Realm
 ## Configure the login page
 In menu **Realm settings > Login**, enable **Forgot password** and click on **save**.
 
-## Authentication script
+## Authentication scripts
 Expiration date is managed with a script on authentication.
 
 To enable this script, follow next steps on admin console:
@@ -89,6 +89,11 @@ To enable this script, follow next steps on admin console:
     * Script Source: copy/paste content of file **shanoir-ng-keycloak\scripts\authentication_checkExpirationDate.js**
 * Click on menu **Authentication > Bindings**
 * Change **Browser flow** value with the new browser flow **Browser script** and save
+
+Login date update is managed with an action.
+* On realm **shanoir-ng** go to menu **Registration**
+* Click on **Record Login Date Action**
+* Select **Default Action"
 
 # Import roles/users
 Users should be imported into Keycloak database to allow authentication.
