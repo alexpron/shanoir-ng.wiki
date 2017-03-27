@@ -1,6 +1,5 @@
 Do steps for next microservices (see [part 4](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-4\)-Docker-shanoir-ng-users) for more details):
-* centers (port: 9901)
-* studies (port: 9902)
+* studies (port: 9901)
 
 ## Image creation
 On microservice project directory, execute command:
