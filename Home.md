@@ -33,3 +33,4 @@ Docker Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Installation-guide-3
 
 ## Microservices
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
+* [List of microservices](https://github.com/fli-iam/shanoir-ng/wiki/List-of-microservices)
