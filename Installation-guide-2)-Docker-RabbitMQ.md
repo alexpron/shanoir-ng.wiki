@@ -2,7 +2,7 @@ RabbitMQ is open source message broker software that implements the Advanced Mes
 
 To install the docker, please move to [the official rabbitMQ repository on Docker Hub](https://hub.docker.com/_/rabbitmq/) and get the image:
 
-**_docker pull rabbitmq_**
+**_docker pull rabbitmq:3.6.9_**
 
 Then run the docker image with:
 
