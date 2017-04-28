@@ -18,24 +18,22 @@ To install the MySQL docker for keycloak, build the Dockerfile in the **shanoir-
 
 **docker build -t shanoir-ng/keycloak-mysql .**
 
-Then initialize database with command:
+Then run the docker image with:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak-mysql -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e MYSQL_ROOT_PASSWORD=root -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin -d -v [MACHINE_PATH]/shanoirng/keycloak:/vol shanoir-ng/keycloak-mysql /dk/container_init**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak-mysql -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e MYSQL_ROOT_PASSWORD=root -d -v /c/Users/msimon/shanoirng/keycloak:/vol shanoir-ng/keycloak-mysql**
 
 * MACHINE_PATH is the path on host machine where files are mount
 * Examples where $USER is connected user on host machine
     * linux: /home/$USER (but could be another directory)
     * windows: have to be /c/Users/$USER
 
-Wait 2 minutes until database is populated and container is stopped then remove container:
-
-**_docker rm -f shanoir-ng-keycloak-mysql_**
-
-And re run the container with command:
-
-**_docker run --network=shanoir_ng_network --name shanoir-ng-keycloak-mysql -d -v /c/Users/msimon/shanoirng/keycloak:/vol shanoir-ng/keycloak-mysql_**
+Wait 1 minute until database is populated and continue installation:
 
 ## Install Keycloak docker
+Before installing the docker for keycloak, compile **shanoir-ng-keycloak-init** project. So in this directory, compile maven pom:
+
+**mvn package**
+
 To install the docker, build the Dockerfile in the **shanoir-ng-keycloak** project. So in directory **dockers > keyclaok**, use :
 
 **docker build -t shanoir-ng/keycloak .**
@@ -49,7 +47,15 @@ To use it, add **--build-arg profile=[profile]** to the command.
 
 Ex: **docker build --build-arg profile=qualif -t shanoir-ng/keycloak .**
 
-Then run the docker image with:
+Then run the docker image to initialize keycloak configuration:
+
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin --entrypoint /dk/container_init shanoir-ng/keycloak**
+
+Wait 3 minutes until database is populated and container is stopped then remove container:
+
+**docker rm -f shanoir-ng-keycloak**
+
+And re run the container with command:
 
 **docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak shanoir-ng/keycloak**
 
