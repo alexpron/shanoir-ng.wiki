@@ -20,7 +20,7 @@ To install the MySQL docker for keycloak, build the Dockerfile in the **shanoir-
 
 Then initialize database with command:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak-mysql -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e MYSQL_ROOT_PASSWORD=root -d -v [MACHINE_PATH]/shanoirng/keycloak:/vol shanoir-ng/keycloak-mysql /dk/container_init**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak-mysql -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e MYSQL_ROOT_PASSWORD=root -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin -d -v [MACHINE_PATH]/shanoirng/keycloak:/vol shanoir-ng/keycloak-mysql /dk/container_init**
 
 * MACHINE_PATH is the path on host machine where files are mount
 * Examples where $USER is connected user on host machine
