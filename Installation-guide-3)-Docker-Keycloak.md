@@ -38,18 +38,14 @@ To install the docker, build the Dockerfile in the **shanoir-ng-keycloak** proje
 
 **docker build -t shanoir-ng/keycloak .**
 
-Profiles should be used on image creation:
-* dev (default)
-* qualif
-* prod
-
-To use it, add **--build-arg profile=[profile]** to the command.
-
-Ex: **docker build --build-arg profile=qualif -t shanoir-ng/keycloak .**
-
 Then run the docker image to initialize keycloak configuration:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin --entrypoint /dk/container_init shanoir-ng/keycloak**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin -e DOCKER_PROFILE=[profile] --entrypoint /dk/container_init shanoir-ng/keycloak**
+
+Profiles should be used on container creation (environment variable):
+* dev
+* qualif
+* prod
 
 Wait 3 minutes until database is populated and container is stopped then remove container:
 
@@ -57,7 +53,7 @@ Wait 3 minutes until database is populated and container is stopped then remove 
 
 And re run the container with command:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak shanoir-ng/keycloak**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e DOCKER_PROFILE=[profile] shanoir-ng/keycloak**
 
 # Configure Keycloak server
 
