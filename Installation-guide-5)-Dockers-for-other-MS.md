@@ -3,7 +3,7 @@ Do steps for next microservices (see [part 4](https://github.com/fli-iam/shanoir
 
 ## Image creation
 On microservice project directory, execute command:
-- **_mvn clean package docker:build_**
+- **_mvn clean package docker:build [-Pqualif/Prod]_**
     - if you want to skip tests launch: **mvn clean package -DskipTests docker:build**
 
 ## Database initialization
