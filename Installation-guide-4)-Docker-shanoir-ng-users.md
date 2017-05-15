@@ -33,3 +33,5 @@ For development, it's better not to use docker. Maven profile "dev" allows to la
 
 You should configure SQL configuration and other configurations in "application.yml" first.
 **DO NOT COMMIT YOUR MODIFICATIONS**
+
+Password for all users: &a1A&a1A
