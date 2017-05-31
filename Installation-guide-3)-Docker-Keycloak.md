@@ -57,6 +57,11 @@ And re run the container with command:
 
 **docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e DOCKER_PROFILE=[profile] shanoir-ng/keycloak**
 
+### Dockers on localhost (dev)
+To use keycloak with dockers on dev machine, **hosts** file should be modified. Add this line:
+
+127.0.0.1       shanoir-ng-nginx
+
 # Configure Keycloak server
 
 ## Import roles/users
