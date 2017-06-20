@@ -40,7 +40,7 @@ To install the docker, build the Dockerfile in the **shanoir-ng-keycloak** proje
 
 Then run the docker image to initialize keycloak configuration:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin -e DOCKER_PROFILE=[profile] -e SHANOIR_SERVER_URL=[url] --entrypoint /dk/container_init shanoir-ng/keycloak**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e MYSQL_PORT_3306_TCP_ADDR=shanoir-ng-keycloak-mysql -e MYSQL_PORT_3306_TCP_PORT=3306 -e MYSQL_DATABASE=keycloak -e MYSQL_USER=keycloak -e MYSQL_PASSWORD=keycloak -e KEYCLOAK_USER=admin -e KEYCLOAK_PASSWORD=admin -e DOCKER_PROFILE=[profile] -e SHANOIR_SERVER_URL=[url] -e SMTP_HOST=[host]-e SMTP_PORT=[port] --entrypoint /dk/container_init shanoir-ng/keycloak**
 
 Profiles should be used on container creation (environment variable):
 * dev
