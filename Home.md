@@ -8,11 +8,12 @@
 ## Dockers installation guide
 * [[Part 1: Docker installation and network configuration|Installation-guide-1)-Docker-installation-and-network-configuration]]
 * [[Part 2: Docker RabbitMQ|Installation-guide-2)-Docker-RabbitMQ]]
-* [[Part 3: Docker Keycloak|Installation-guide-3)-Docker-Keycloak]]
-* [[Part 4: Docker shanoir ng users|Installation-guide-4)-Docker-shanoir-ng-users]]
-* [[Part 5: Dockers for other MS|Installation-guide-5)-Dockers-for-other-MS]]
-* [[Part 6: Docker Nginx with statics|Installation-guide-6)-Docker-Nginx-with-statics]]
-* [[Part 7: Selenium tests|Installation-guide-7)-Selenium-tests]]
+* [[Part 3: Build the base images|Installation-guide-3)-Docker-base-images]]
+* [[Part 4: Docker Keycloak|Installation-guide-4)-Docker-Keycloak]]
+* [[Part 5: Docker shanoir ng users|Installation-guide-5)-Docker-shanoir-ng-users]]
+* [[Part 6: Dockers for other MS|Installation-guide-6)-Dockers-for-other-MS]]
+* [[Part 7: Docker Nginx with statics|Installation-guide-7)-Docker-Nginx-with-statics]]
+* [[Part 8: Selenium tests|Installation-guide-8)-Selenium-tests]]
 
 ## Development
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
