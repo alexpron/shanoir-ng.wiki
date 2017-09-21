@@ -28,15 +28,15 @@ Note: For linux (ubuntu), read this guide: https://doc.ubuntu-fr.org/nodejs and 
 
 Then to copy these statics from shanoir-ng-front to shanoir-ng-nginx, please execute this maven command in shanoir-ng-front folder:
 
-**_mvn clean package_**
+**`(cd shanoir-ng-front && mvn clean package [-Pqualif/prod])`**
 
 To install the docker, with the required shanoir-ng config, please use the Dockerfile. Move to shanoir-ng-nginx directory and execute this command:
 
-**_docker build -t shanoir-ng/nginx:latest ._**
+**`docker build -t shanoir-ng/nginx:latest  shanoir-ng-nginx`**
 
 Then run the docker image with:
 
-**_docker run --network=shanoir_ng_network --name shanoir-ng-nginx --restart=always --add-host shanoir-server:10.0.2.2 -p 80:80 -d shanoir-ng/nginx_**
+**`docker run --network=shanoir_ng_network --name shanoir-ng-nginx --restart=always --add-host shanoir-server:10.0.2.2 -p 80:80 -d shanoir-ng/nginx`**
 
 Configure a port forwarding within VirtualBox to connect the localhost port 80 to docker vm port 80
 
