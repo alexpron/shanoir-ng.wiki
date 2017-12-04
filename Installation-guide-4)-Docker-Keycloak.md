@@ -43,12 +43,12 @@ To use keycloak with dockers on dev machine, **hosts** file should be modified. 
 127.0.0.1       shanoir-ng-nginx
 
 # Configure Keycloak server
--
--## Import roles/users
--Users should be imported into Keycloak database to allow authentication.
--Steps to import data:
--* Go to shanoir-ng-users project (found on github)
--* Compile pom project with profile: **mvn install -Pinit-keycloak**
--* if an error occurs, execute command **mvn install -Pinit-keycloak** on project **shanoir-ng-parent**
--* Go to shanoir-ng-keycloak project (found on github)
--* Compile pom project: **mvn package**
+
+## Import roles/users
+Users should be imported into Keycloak database to allow authentication.
+Steps to import data:
+* Go to shanoir-ng-users project (found on github)
+* Compile pom project with profile: **mvn install -Pinit-keycloak**
+* if an error occurs, execute command **mvn install -Pinit-keycloak** on project **shanoir-ng-parent**
+* Go to shanoir-ng-keycloak project (found on github)
+* Compile pom project: **mvn package**
