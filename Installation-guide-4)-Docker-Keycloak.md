@@ -25,14 +25,14 @@ Then, build the docker image from **shanoir-ng-keycloak/docker**:
 
 Then run the docker image to initialize keycloak configuration:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak --rm -p 8080:8080 -e PROFILE=[profile] shanoir-ng/keycloak /dk/container_init**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak --rm -p 8080:8080 -e PROFILE=[profile] -v [MACHINE_PATH]/shanoirng/keycloak:/vol shanoir-ng/keycloak /dk/container_init**
 
 **Note:** during the process, the container creates a user named 'ng-users' with a random password. This is the account that will be used by the shanoir-ng-users container to query and update keycloak's user database, you will need it when initialising the shanoir-ng-users container.
 
 
 And re run the container with command:
 
-**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e PROFILE=[profile] shanoir-ng/keycloak**
+**docker run --network=shanoir_ng_network --name shanoir-ng-keycloak -d -p 8080:8080 -e PROFILE=[profile] -v [MACHINE_PATH]/shanoirng/keycloak:/vol shanoir-ng/keycloak**
 
 ### Dockers on localhost (dev)
 To use keycloak with dockers on dev machine, **hosts** file should be modified. Add this line:
