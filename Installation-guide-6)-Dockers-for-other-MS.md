@@ -10,7 +10,7 @@ On microservice project directory, execute command:
 ## Database initialization
 **TO DO ONCE**
 
-- **_docker run --network=shanoir_ng_network --name shanoir-ng-[MICROSERVICE_NAME] -p [MICROSERVICE_PORT]:9900 -rm -v [MACHINE_PATH]/shanoirng/[MICROSERVICE_NAME]:/vol shanoir-ng/[MICROSERVICE_NAME] /dk/container_init**
+- **_docker run --network=shanoir_ng_network --name shanoir-ng-[MICROSERVICE_NAME] -p [MICROSERVICE_PORT]:9900 --rm -v [MACHINE_PATH]/shanoirng/[MICROSERVICE_NAME]:/vol shanoir-ng/[MICROSERVICE_NAME] /dk/container_init**
     - **Note:** the container will import the user database from the old shanoir mysql db. This database is expected to be served by the host named *mysql*. If this mysql server is running natively on your machine, then add **`--add-host mysql:172.17.0.1`** in the command line.
 
 ## Run container
