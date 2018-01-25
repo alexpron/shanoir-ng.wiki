@@ -19,6 +19,9 @@
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
 * [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 
+## Deployment
+* [Deployment](https://github.com/fli-iam/shanoir-ng/wiki/Deployment)
+
 ## Project preparation
 ### Technological watch
 * [Microservice frameworks](https://github.com/fli-iam/shanoir-ng/wiki/MS-frameworks)
