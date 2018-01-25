@@ -14,6 +14,8 @@
 * dk migrate [CONTAINER_NAME]
   * Migrate container with script **container_migrate**
   * Each container has a version. Migration is done version by version
+* dk purge [CONTAINER_NAME]
+  * Purge container data
 * reset-qualif-shanoir
   * Reset all qualif microservices with production data
 
