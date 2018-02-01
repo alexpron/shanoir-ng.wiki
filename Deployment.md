@@ -21,3 +21,6 @@
 
 More informations about docker management could be found on old Shanoir wiki: http://shanoir.gforge.inria.fr/doku.php?id=intern:docker:dev
 
+### Container files management
+Scripts should have execute mode. You can add this mode to files with this command:
+* git update-index --chmod=+x [FILE]
