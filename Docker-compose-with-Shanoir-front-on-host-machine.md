@@ -1,7 +1,11 @@
-1 webpack.dev.js
+Here I use 8083 but feel free to use any free port you want
+
+# webpack.dev.js
 ```yml
 KEYCLOAK_BASE_URL: 'http://localhost:8080/auth',
 LOGOUT_REDIRECT_URL: 'http://localhost:8083/shanoir-ng/index.html',
+...
+new OpenBrowserPlugin({ url: 'http://localhost:8083/shanoir-ng' })
 ...
 devServer: {
     historyApiFallback: true,
@@ -9,8 +13,20 @@ devServer: {
     port: 8083
 }
 ```
-2 url of keycloak.js
+# url of keycloak.js
 ```http://localhost:8080/auth/js/keycloak.js```
 * Must be configured in index.html as a ```<script>``` tag
 * In the future, there will probably be an angular cli file where this configuration will be deported
 
+# VM port redirection (Windows ?)
+* On Virtual Box, configure port redirection for all the microservices and for your host front :
+
+| Nom           | Protocol | Host IP   | Host port | Guest IP  | Guest port |
+|---------------|----------|-----------|-----------|-----------|------------|
+| http          | TCP      | 127.0.0.1 | 80        |           | 80         |
+| keycloak MS   | TCP      | 127.0.0.1 | 8080      |           | 8080       |
+| user MS       | TCP      | 127.0.0.1 | 9901      |           | 9901       |
+| study MS      | TCP      | 127.0.0.1 | 9902      |           | 9902       |
+| import MS     | TCP      | 127.0.0.1 | 9903      |           | 9903       |
+| dataset MS    | TCP      | 127.0.0.1 | 9904      |           | 9904       |
+| host front    | TCP      | 127.0.0.1 | 8083      |           | 8083       |
