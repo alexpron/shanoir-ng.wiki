@@ -1,4 +1,5 @@
-Here I use 8083 but feel free to use any free port you want
+Having a front on the host machine is far more easy when you developp the front.
+Here I use 8083 as a but feel free to use any free port you want, except the port used by the front microservice.
 
 # webpack.dev.js
 ```yml
