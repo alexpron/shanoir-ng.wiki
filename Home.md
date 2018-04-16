@@ -17,6 +17,7 @@
 
 ## Development
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
+* [Docker compose with Shanoir front on host-machine](https://github.com/fli-iam/shanoir-ng/wiki/Docker-compose-with-Shanoir-front-on-host-machine)
 * [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 
 ## Deployment
