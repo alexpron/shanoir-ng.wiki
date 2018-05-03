@@ -12,10 +12,10 @@ connection (already pre-configured for studies)
 5. Start on using docker-compose up (no Maven build required here as all in docker)
 (the studies microservice is now waiting for your remote debugging connection and until that in sleep mode)
 6. Open Eclipse and configure remote debugging:
-6.1) Open the project of your interest, e.g. studies
-6.2) Open "Debug configurations..."
-6.3) Add "Remote Java Application", see screenshot and start debugging
-6.4) Add a break-point on the desired line of code
+* 6.1 Open the project of your interest, e.g. studies
+* 6.2 Open "Debug configurations..."
+* 6.3 Add "Remote Java Application", see screenshot and start debugging
+* 6.4. Add a break-point on the desired line of code
 7. Connect with user interface, log-in and go where you want to debug
 8. Use debugger in Eclipse
 
