@@ -18,7 +18,7 @@
 ## Development
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
 * [Docker compose with Shanoir front on host-machine](https://github.com/fli-iam/shanoir-ng/wiki/Docker-compose-with-Shanoir-front-on-host-machine)
-* [Build and run Shanoir front with docker-compose via volume sharing](https://github.com/fli-iam/shanoir-ng/wiki/Docker-compose-with-Shanoir-front-on-host-machine)
+* [Build and run Shanoir front with docker-compose via volume sharing](https://github.com/fli-iam/shanoir-ng/wiki/build-and-run-shanoir-front-with-docker-compose-via-volume-sharing)
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
 * [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 
