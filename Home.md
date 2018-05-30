@@ -21,6 +21,7 @@
 * [Build and run Shanoir front with docker-compose via volume sharing](https://github.com/fli-iam/shanoir-ng/wiki/build-and-run-shanoir-front-with-docker-compose-via-volume-sharing)
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
 * [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
+* [Installation of Bruker2Dicom, Dicom2Nifti docker image](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-Bruker2Dicom-and-Dicom2Nifti)
 
 ## Deployment
 * [Deployment](https://github.com/fli-iam/shanoir-ng/wiki/Deployment)
