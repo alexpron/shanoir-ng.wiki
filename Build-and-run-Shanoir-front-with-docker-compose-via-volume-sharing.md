@@ -12,4 +12,4 @@ So when the nginx container is created, we tell Docker to mount a local director
 
 3.5 Take a coffee but a short one :)
 
-4. F5 in your favorite navigator and you see your changes here!
+4. Shift + F5 in your favorite navigator and you see your changes here!
