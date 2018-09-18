@@ -22,7 +22,7 @@
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
 * [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 * [Installation of Bruker2Dicom, Dicom2Nifti docker image](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-Bruker2Dicom-and-Dicom2Nifti)
-* [How redeploy a single container using docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/recompile_redeploy_dockercompose)
+* [How redeploy a single container using docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/How-to-redeploy-a-single-micro-service-using-docker-compose)
 
 ## Deployment
 * [Deployment](https://github.com/fli-iam/shanoir-ng/wiki/Deployment)
