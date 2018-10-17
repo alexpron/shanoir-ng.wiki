@@ -9,7 +9,7 @@ docker run --name selenium-firefox --network=shanoir_ng_network --privileged --r
 ````
 or  
 ````md
-docker run --name selenium-chrome --network=shanoir_ng_network --privileged --restart=always -p 4444:4444 -d selenium/standalone-chrome
+docker run --name selenium-chrome --network=shanoir-ng_shanoir_ng_network --privileged --restart=always -p 4444:4444 -d selenium/standalone-chrome
 ````
   
 You can acces Selenium hub on **http://localhost:4444/wd/hub**  
