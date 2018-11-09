@@ -39,77 +39,9 @@ There are two possible configurations:
 
 ## API Resctrictions
 
-<table>
-    <tr>
-        <th>API</th>
-        <th>unauthentified</th>
-        <th>GUEST</th>
-        <th>USER</th>
-        <th>EXPERT</th>
-        <th>ADMIN</th>
-    </tr>
-    <tr><th colspan="6">STUDIES</th></tr>
-    <tr>
-        <td>
-            /studies [GET]<br/>
-            /studies/names [GET]<br/>
-            /studies/listwithcards [POST]<br/>
-            /studies/{id} [GET]
-        </td>
-        <td>No</td>
-        <td colspan="3">only studies for which user has a role</td>
-        <td>All</td>
-    </tr>
-    <tr>
-        <td>/studies [POST]</td>
-        <td colspan="3">Never</td>
-        <td colspan="2">Always</td>
-    </tr>
-    <tr>
-        <td>/studies/{id} [PUT]<br/>
-            /studies/{id} [DELETE]</td>
-        <td colspan="3">Never</td>
-        <td>If responsible of the study </td>
-        <td>Always</td>
-    </tr>
-    <tr><th colspan="6">DATASETS</th></tr>
-    <tr>
-        <td>
-            /datasets [GET]<br/>
-            /datasets/{id} [GET]<br/>
-            /datasets/download/{datasetId} [GET]
-        </td>
-        <td>No</td>
-        <td colspan="3">if dataset in a study for which user has a role</td>
-        <td>All</td>
-    </tr>
-    <tr>
-        <td>/datasets/{id} [PUT]<br/>
-            /datasets/{id} [DELETE]</td>
-        <td colspan="3">Never</td>
-        <td>If responsible of the study of the dataset</td>
-        <td>Always</td>
-    </tr>
-    <tr><th colspan="6">SUBJECTS</th></tr>
-    <tr>
-        <td>
-            /subjects [GET]<br/>
-            /subjects/{id} [GET]
-        </td>
-        <td>No</td>
-        <td>?</td>
-        <td>?</td>
-        <td>?</td>
-        <td>All</td>
-    </tr>
-    <tr>
-        <td>/subjects/{id} [PUT]<br/>
-            /subjects/{id} [DELETE]</td>
-        <td>Never</td>
-        <td>?</td>
-        <td>?</td>
-        <td>?</td>
-        <td>Always</td>
-    </tr>
-</table>
+## Notes
+
+### To be deleted ?
+
+* studies > CommonApi.java
 
