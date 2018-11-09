@@ -44,4 +44,5 @@ There are two possible configurations:
 ### To be deleted ?
 
 * studies > CommonApi.java
+* datasets > DatasetAcquisitionApi.java
 
