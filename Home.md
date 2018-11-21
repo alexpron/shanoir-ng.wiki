@@ -26,7 +26,7 @@
 * [Shanoir-NG Workflow based on forking workflow: The steps to follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
 
 ## Deployment
-* [Deployment](https://github.com/fli-iam/shanoir-ng/readme.md)
+* [Deployment] see readme.md (https://github.com/fli-iam/shanoir-ng/)
 
 ## Testing
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
