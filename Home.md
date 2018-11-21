@@ -29,7 +29,7 @@
 * [Deployment](https://github.com/fli-iam/shanoir-ng/wiki/Deployment)
 
 ## Testing
-### [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
+* [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
 
 ## Project preparation
 ### Technological watch
