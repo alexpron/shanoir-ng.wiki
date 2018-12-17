@@ -14,7 +14,7 @@
 * [[Part 6: Dockers for other MS|Installation-guide-6)-Dockers-for-other-MS]]
 * [[Part 7: Docker Nginx with statics|Installation-guide-7)-Docker-Nginx-with-statics]]
 * [[Part 8: Selenium tests|Installation-guide-8)-Selenium-tests]]
-* [[Part 9: Connect to web interface of dcm4chee archive 5]](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
+* [Part 9: Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
 ## Development
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
