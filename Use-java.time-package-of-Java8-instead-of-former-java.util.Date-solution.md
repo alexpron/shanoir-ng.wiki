@@ -19,7 +19,8 @@ Here is a table that shows quickly the differences between each Date and Time so
 
 * How to implement LocalDate in shanoir-ng?
 The shanoir-ng project is based on java 8, jpa 2.1. Since the jpa 2.1 came out before the java 8, we should use the support of java8 in hibernate5 as configured in the pom.xml of shanoir-ng-ms-common:
-> 		<!-- DateTime -->
+> 
+		<!-- DateTime -->
 		<dependency>
 			<groupId>org.hibernate</groupId>
 			<artifactId>hibernate-java8</artifactId>
@@ -28,5 +29,5 @@ The shanoir-ng project is based on java 8, jpa 2.1. Since the jpa 2.1 came out b
 			<groupId>com.fasterxml.jackson.datatype</groupId>
 			<artifactId>jackson-datatype-jsr310</artifactId>
 		</dependency>
-> 
-
+>
+This hibernate specific support of java 8 avoid development of custom codes to convert java 8 classes into hibernate supported ones. You can find examples of implementation in MS datasets or import with the jackson annotations.
