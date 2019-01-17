@@ -36,6 +36,16 @@ The shanoir-ng project is based on spring boot 1.4.1(java 8, jpa 2.1). Since the
 >
 This hibernate specific support of java 8 avoid development of custom codes to convert java 8 classes into hibernate supported ones. You can find examples of implementation in MS datasets or import with the jackson annotations.
 
+Just to avoid the repetition work for LocalDate objects in the project, I created an annotation **@LocalDateAnnotations** in shanoir-ng-ms-common:
+
+> 
+@JsonSerialize(using = LocalDateSerializer.class)
+
+@JsonDeserialize(using = LocalDateDeserializer.class)
+
+@JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd")
+> 
+
 
 * ZonedDateTime reflection and beyond
 
