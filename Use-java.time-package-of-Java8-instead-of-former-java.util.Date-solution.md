@@ -38,8 +38,8 @@ This hibernate specific support of java 8 avoid development of custom codes to c
 
 ## Utils for Date and Time in shanoir-ng-ms-common:
 To avoid the repetition work dealing with Date, LocalDate, conversion, format, etc, I created several methodes and annotations to be reused in the projet. There is what could interest you in the **org.shanoir.ng.shared.dateTime** package:
-1. One annotation **@LocalDateAnnotations** which groups the LocalDate Serializer, Deserialize and format.
-2. Conversions between Date and LocalDate
+1. One annotation **@LocalDateAnnotations** which groups the LocalDate Serializer, Deserialize and format annotations.
+2. Conversions between Date and LocalDate, LocalDateTime, etc..
 3. Formatter to deal with pacs data with yyyyMMdd format
 
 
