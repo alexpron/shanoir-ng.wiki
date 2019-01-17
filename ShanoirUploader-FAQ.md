@@ -11,12 +11,13 @@ PACS and enter it into ShUp, to have the most precise query.
 ## Error during startup of DcmRcv: Cannot assign requested address: JVM_Bind
 In case of this error ShUp terminates during startup.
 This error can occur if the fix IP address of the machine has changed, where ShUp is installed.
-This config can be found in the file dicom_server.properties. To solve the issue on using e.g.
-_ipconfig_ the new IP address will have to be organized and put into the dicom_server.properties
+This config can be found in the file _dicom_server.properties_. To solve the issue on using e.g.
+_ipconfig_ the new IP address will have to be organized and put into the _dicom_server.properties_
 file. Furthermore the AET, configured in the PACS, will have to be changed for the new IP address.
 Therefore the local PACS admin will have to be contacted to do this change. If the IP address is
 changed only dicom_server.properties, but not in the PACS C-FIND will work, but not C-MOVE: the
 following error will appear in the logs:
+
 2019-01-16 15:15:22 ERROR [org.dcm4che2.tool.dcmqr.DcmQR] [1249] At least one object couldn't be transfered
 java.io.IOException: At least one object couldn't be transfered
 	at org.dcm4che2.tool.dcmqr.DcmQR.query(DcmQR.java:1228)
@@ -25,6 +26,7 @@ java.io.IOException: At least one object couldn't be transfered
 	at org.shanoir.uploader.dicom.DicomServerClient.retrieveDicomFiles(DicomServerClient.java:109)
 	at org.shanoir.uploader.action.ProcessDicomActionListener$3.run(ProcessDicomActionListener.java:243)
 	at java.lang.Thread.run(Unknown Source)
+
 2019-01-16 15:15:22 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [184] 
 2019-01-16 15:15:22 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [135] 
 Download of 0 DICOM files for serie 1.3.12.2.1107.5.2.36.40296.2017111013000447788260208.0.0.0 has failed.
