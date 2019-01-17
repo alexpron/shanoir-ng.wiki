@@ -1,6 +1,6 @@
 # **Welcome to the shanoir-ng wiki!**
 
-## Pre requisites
+## Setup
 * [Part 1: Git install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Git-install)
 * [Part 2: Java update](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Java-update)
 * [Part 3: Maven install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Maven-install)
@@ -29,6 +29,9 @@
 
 ## Deployment
 * [Deployment] see readme.md (https://github.com/fli-iam/shanoir-ng/)
+
+## ShanoirUploader
+* [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/shanoir-uploader-faq)
 
 ## Testing
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
