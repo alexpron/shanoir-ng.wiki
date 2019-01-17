@@ -4,7 +4,7 @@ A new package java.time came out since the release of Java 8. This package conta
 
 Here is a table that shows quickly the differences between each Date and Time solution, in DB, in Java classes, in Json sent between the front and the back end and in Javascript which is used to display the Date in the front end.
 
-|            | date       | date + time + timezone  | date + time            | former solution |
+|            | date       | date + time + tz  | date + time            | former solution |
 |------------|------------|-------------------------|------------------------|-----------------|
 | MYSQL      | DATE       | TIMESTAMP               | TIMESTAMP              | ~~TIMESTAMP~~   | 
 | JAVA       | LocalDate  | ZonedDateTime           | LocalDateTime          | ~~Date~~        |
