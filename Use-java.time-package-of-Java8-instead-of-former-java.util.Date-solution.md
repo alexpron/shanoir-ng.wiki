@@ -12,10 +12,10 @@ Here is a table that shows quickly the differences between each Date and Time so
 | Javascript | Date       | Date                    | Date                   | ~~Date~~        |
 
 * Why replace the former solution?
-* * Date is sent in the json files as an instant in time (timestamp), which is not readable.  The timestamp doesn't have a time zone, neither a format or a calendar system.
-* * Many bugs and problems have been reported by java developer about the former package.
-* * In the context of shanoir, LocalDate class could be enough in most of the situations. We do not need to save the timezone and we could avoid bugs coming from bad calculation of timezone.
-* * In the future, ZonedDateTime class could be a good choix for saving information like date and time of import. Timezone configuration should be done in the server side to save the zoned date and time as a timestamp in the DB. Timezone could be one of the user's preferences to be selected in the front.
+1. Date is sent in the json files as an instant in time (timestamp), which is not readable.  The timestamp doesn't have a time zone, neither a format or a calendar system.
+2. Many bugs and problems have been reported by java developer about the former package.
+3. In the context of shanoir, LocalDate class could be enough in most of the situations. We do not need to save the timezone and we could avoid bugs coming from bad calculation of timezone.
+4. In the future, ZonedDateTime class could be a good choix for saving information like date and time of import. Timezone configuration should be done in the server side to save the zoned date and time as a timestamp in the DB. Timezone could be one of the user's preferences to be selected in the front.
 
 * How to implement LocalDate in shanoir-ng?
 The shanoir-ng project is based on java 8, jpa 2.1. Since the jpa 2.1 came out before the java 8, we should use the support of java8 in hibernate5 as configured in the pom.xml of shanoir-ng-ms-common:
