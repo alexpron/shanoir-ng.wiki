@@ -31,7 +31,7 @@
 * [Deployment] see readme.md (https://github.com/fli-iam/shanoir-ng/)
 
 ## ShanoirUploader
-* [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/shanoir-uploader-faq)
+* [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 
 ## Testing
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
