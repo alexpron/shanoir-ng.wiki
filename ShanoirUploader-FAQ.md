@@ -45,3 +45,8 @@ Caused by: java.io.IOException: error=13, Permission denied
 
 --- Solution:
 chmod 755 PseudonymusShanoir
+
+## Dynamic IP address of machine, configure PACS
+I am wondering how this can work in an environment with dynamic IP address, so I think host names should be used.
+E.g. when the AET in the PACS is configured for wifi-laptop-nantes.chu-xxx.fr and the same host name is in the
+dicom_server.properties it could work as well. This could be possible depending on each PACS or maybe all of them...
