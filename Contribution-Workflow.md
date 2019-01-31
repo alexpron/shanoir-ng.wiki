@@ -26,16 +26,16 @@ Regular contributors are invited to ask to become committers if they wish. Any r
 
 ## Rules beetween the commiters
 
-1 - Code quality requirements
+### 1 - Code quality requirements
 
 This section is under construction.
 
 
-2 - Automatic tests
+### 2 - Automatic tests
 
 This section is under construction.
 
 
-3 - Manual tests
+### 3 - Manual tests
 
 This section is under construction.
