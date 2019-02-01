@@ -1,5 +1,5 @@
 Connect to web interface of dcm4che archive 5:
-* http://localhost:8081/dcm4cheearc/ui2/#/device/devicelist
+* http://localhost:8081/dcm4chee-arc/ui2/#/device/devicelist
 * Click configuration in the left menu bar
 * And create 2 AET titles:
 * * Click on AE list and click on create/plus
