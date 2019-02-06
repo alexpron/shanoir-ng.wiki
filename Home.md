@@ -29,6 +29,7 @@
 
 ## Deployment
 * [Deployment] see readme.md (https://github.com/fli-iam/shanoir-ng/)
+* [Deployment of shanoir-ng-dev] see installation notes (https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
 
 ## ShanoirUploader
 * [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
