@@ -42,7 +42,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
 * [Tests configuration](https://github.com/fli-iam/shanoir-ng/wiki/Tests-configuration)
-
+* [Security Integration Tests](https://github.com/fli-iam/shanoir-ng/wiki/Security-Integration-Tests-%5BDRAFT%5D)
 
 ## Project organization
 * [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
