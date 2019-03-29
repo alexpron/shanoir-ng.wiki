@@ -30,18 +30,15 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)* [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 ### Coding
 * [Use LocalDate of Java 8 for back developments](https://github.com/fli-iam/shanoir-ng/wiki/Use-java.time-package-of-Java8-instead-of-former-java.util.Date-solution)
-
-## ShanoirUploader
+### Microservices
+* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
+* [List of microservices](https://github.com/fli-iam/shanoir-ng/wiki/List-of-microservices)
+### ShanoirUploader
 * [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
-
-## Testing
+### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
 
-### Project organization
+## Project organization
 * [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
 * [Tools](https://github.com/fli-iam/shanoir-ng/wiki/Tools)
-
-## Microservices
-* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
-* [List of microservices](https://github.com/fli-iam/shanoir-ng/wiki/List-of-microservices)
