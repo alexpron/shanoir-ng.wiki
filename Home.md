@@ -7,7 +7,6 @@ of view, please go to https://project.inria.fr/shanoir.
 
 ## Setup your development environment
 * [Installations](https://github.com/fli-iam/shanoir-ng/wiki/installations)
-* [Part 3: Maven install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Maven-install)
 
 ## Dockers installation guide
 * [[Part 1: Docker installation and network configuration|Installation-guide-1)-Docker-installation-and-network-configuration]]
