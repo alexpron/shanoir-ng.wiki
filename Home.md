@@ -29,6 +29,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### DCM4CHEE
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)* [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 ### Coding
+* [Coding conventions](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 * [Use LocalDate of Java 8 for back developments](https://github.com/fli-iam/shanoir-ng/wiki/Use-java.time-package-of-Java8-instead-of-former-java.util.Date-solution)
 ### Microservices
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
