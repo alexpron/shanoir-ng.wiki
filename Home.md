@@ -5,12 +5,12 @@ From this Wiki all additional resources will be linked.
 If you are interested in Shanoir in general, e.g. from an user's point
 of view, please go to https://project.inria.fr/shanoir.
 
+## Architecture
+
 ## Setup your development environment
 * [Installations: GIT Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 * [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
-
-## Architecture
 
 ## Development informations
 ### Docker + Docker Compose
