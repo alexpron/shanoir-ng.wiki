@@ -6,7 +6,7 @@ If you are interested in Shanoir in general, e.g. from an user's point
 of view, please go to https://project.inria.fr/shanoir.
 
 ## Setup your development environment
-* [Installations](https://github.com/fli-iam/shanoir-ng/wiki/installations)
+* [Installations](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 
 ## Dockers installation guide
 * [[Part 1: Docker installation and network configuration|Installation-guide-1)-Docker-installation-and-network-configuration]]
