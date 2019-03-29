@@ -5,6 +5,9 @@ From this Wiki all additional resources will be linked.
 If you are interested in Shanoir in general, e.g. from an user's point
 of view, please go to https://project.inria.fr/shanoir.
 
+Some additional documentations can be found in /shanoir-ng/docs folder.
+We will soon link these extra documentations to this wiki.
+
 ## Architecture
 
 ## Deployment/installation of Shanoir-NG
