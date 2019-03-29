@@ -6,7 +6,6 @@ If you are interested in Shanoir in general, e.g. from an user's point
 of view, please go to https://project.inria.fr/shanoir.
 
 ## Architecture
-* [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
 
 ## Deployment/installation of Shanoir-NG
 What do I have to do to install Shanoir-NG on a new server?
