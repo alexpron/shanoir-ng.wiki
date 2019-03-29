@@ -1,6 +1,11 @@
-# **Welcome to the shanoir-ng wiki!**
+# **Welcome to the Shanoir-NG Wiki!**
 
-## Setup
+The Shanoir-NG Wiki is the first source of information for developers.
+From this Wiki all additional resources will be linked.
+If you are interested in Shanoir in general, e.g. from an user's point
+of view, please go to https://project.inria.fr/shanoir.
+
+## Setup your development environment
 * [Part 1: Git install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Git-install)
 * [Part 2: Java update](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Java-update)
 * [Part 3: Maven install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Maven-install)
