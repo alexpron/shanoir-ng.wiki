@@ -30,7 +30,7 @@ of view, please go to https://project.inria.fr/shanoir.
 * [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 
 ## Testing
-* [[Automated testing: Selenium tests|Installation-guide-8)-Selenium-tests]]
+* [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
 
 
