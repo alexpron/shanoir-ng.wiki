@@ -7,16 +7,8 @@ of view, please go to https://project.inria.fr/shanoir.
 
 ## Setup your development environment
 * [Installations: GIT Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
+* [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
 
-## Dockers installation guide
-* [[Part 1: Docker installation and network configuration|Installation-guide-1)-Docker-installation-and-network-configuration]]
-* [[Part 2: Docker RabbitMQ|Installation-guide-2)-Docker-RabbitMQ]]
-* [[Part 3: Build the base images|Installation-guide-3)-Docker-base-images]]
-* [[Part 4: Docker Keycloak|Installation-guide-4)-Docker-Keycloak]]
-* [[Part 5: Docker shanoir ng users|Installation-guide-5)-Docker-shanoir-ng-users]]
-* [[Part 6: Dockers for other MS|Installation-guide-6)-Dockers-for-other-MS]]
-* [[Part 7: Docker Nginx with statics|Installation-guide-7)-Docker-Nginx-with-statics]]
-* [[Part 8: Selenium tests|Installation-guide-8)-Selenium-tests]]
 * [Part 9: Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
 ## Development
@@ -38,17 +30,11 @@ of view, please go to https://project.inria.fr/shanoir.
 * [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 
 ## Testing
+* [[Automated testing: Selenium tests|Installation-guide-8)-Selenium-tests]]
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
 
-## Project preparation
-### Technological watch
-* [Microservice frameworks](https://github.com/fli-iam/shanoir-ng/wiki/MS-frameworks)
-* [Javascript frameworks](https://github.com/fli-iam/shanoir-ng/wiki/Javascript-frameworks)
-* [Web Components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
-* [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 
 ### Project organization
-* [Redmine](https://github.com/fli-iam/shanoir-ng/wiki/Redmine-usage-guide)
 * [Architecture thinking](https://github.com/fli-iam/shanoir-ng/wiki/Architecture)
 * [Tools](https://github.com/fli-iam/shanoir-ng/wiki/Tools)
 
