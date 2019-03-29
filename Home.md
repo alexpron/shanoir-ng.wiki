@@ -27,10 +27,12 @@ What do I have to do to install Shanoir-NG on a new server?
 ### GIT
 * [Shanoir-NG Workflow based on forking workflow: The steps to follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
 ### DCM4CHEE
-* [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)* [Code convention](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
+* [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 ### Coding
 * [Coding conventions](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 * [Use LocalDate of Java 8 for back developments](https://github.com/fli-iam/shanoir-ng/wiki/Use-java.time-package-of-Java8-instead-of-former-java.util.Date-solution)
+### Angular frontend
+* [Web components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
 ### Microservices
 * [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
