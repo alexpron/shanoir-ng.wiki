@@ -6,7 +6,7 @@ If you are interested in Shanoir in general, e.g. from an user's point
 of view, please go to https://project.inria.fr/shanoir.
 
 ## Setup your development environment
-* [Part 1: Git install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Git-install)
+* [Installations](https://github.com/fli-iam/shanoir-ng/wiki/installations)
 * [Part 2: Java update](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Java-update)
 * [Part 3: Maven install](https://github.com/fli-iam/shanoir-ng/wiki/Pre-requisites---Maven-install)
 
