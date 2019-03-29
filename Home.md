@@ -32,8 +32,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Coding conventions](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 * [Use LocalDate of Java 8 for back developments](https://github.com/fli-iam/shanoir-ng/wiki/Use-java.time-package-of-Java8-instead-of-former-java.util.Date-solution)
 ### Microservices
-* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 * [List of microservices](https://github.com/fli-iam/shanoir-ng/wiki/List-of-microservices)
+* [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
+* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 ### ShanoirUploader
 * [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 ### Testing
