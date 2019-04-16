@@ -3,16 +3,12 @@ Developing the front with your favorite IDE on the host machine is much easier. 
 
 **#COPY webapp/ /etc/nginx/html/**
 
-**(To be tested: For linux: **chown yyao:yyao /etc/nginx/html/**)**
-
 2. In the docker-compose.yml file, in the Nginx part, add the following line in the "volumes" part:
 
 **- "C:/Users/yyao/git/shanoir-ng/shanoir-ng-front/dist:/etc/nginx/html:ro"**
 So when the nginx container is created, we tell Docker to mount a local directory of the front on the host side to the nginx container. Now any changes made to the files in the local directory "/dist" are reflected in the nginx container.
 
-**(To be tested: For linux: **- "/home/yyao/git/shanoir-ng/shanoir-ng-front/mnt-dist:/etc/nginx/html"** and **sudo cp -r dist/. mnt-dist/**)**
-
-3. Make some changes in the front and run "npm run build". 
+3. Make some changes in the front and run "npm run build:dev". 
 
 3.5 Take a coffee but a short one :)
 
