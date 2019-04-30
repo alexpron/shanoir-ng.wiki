@@ -1,8 +1,19 @@
-| Tool              | Type         | Format | Input                                   | Comment         |
-| ----------------- | ------------ | ------ | --------------------------------------- | ----------------|
-| Web GUI (Angular) | From file    |  DICOM | ZIP with DICOMDIR                       ||
-| Web GUI (Angular) | From file    |  DICOM | ZIP with DICOM files, no DICOMDIR       | not existing yet|
-| Web GUI (Angular) | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
-| ShanoirUploader   | From file    |  DICOM | Directory with DICOMDIR                 ||
-| ShanoirUploader   | From file    |  DICOM | Directory with DICOM files, no DICOMDIR | not existing yet|
-| ShanoirUploader   | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
+| No.| Tool              | Type         | Format | Input                                   | Comment         |
+|----| ----------------- | ------------ | ------ | --------------------------------------- | ----------------|
+| 1. | Web GUI (Angular) | From file    |  DICOM | ZIP with DICOMDIR                       ||
+| 2. | Web GUI (Angular) | From file    |  DICOM | ZIP with DICOM files, no DICOMDIR       | not existing yet|
+| 3. | Web GUI (Angular) | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
+| 4. | ShanoirUploader   | From file    |  DICOM | Directory with DICOMDIR                 ||
+| 5. | ShanoirUploader   | From file    |  DICOM | Directory with DICOM files, no DICOMDIR | not existing yet|
+| 6. | ShanoirUploader   | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
+
+Today in ShanoirUploader the imports 4. + 6. exist in two different implementations:
+**4.1 Manual import**: user copies DICOM files from the directory and uploads the DICOM files to Shanoir server;
+The import itself is done using the Web GUI of Shanoir-old.
+**4.2 Auto-import**: user copies DICOM files from the directory and uploads the DICOM files to Shanoir server;
+The import itself is done in ShUp as well, no connection to the Web GUI anymore.
+
+**6.1 Manual import**: user downloads DICOM files from the PACS and uploads the DICOM files to Shanoir server;
+The import itself is done using the Web GUI of Shanoir-old.
+* 6.2 Auto-import: user downloads DICOM files from the PACS and uploads the DICOM files to Shanoir server;
+The import itself is done in ShUp as well, no connection to the Web GUI anymore.
