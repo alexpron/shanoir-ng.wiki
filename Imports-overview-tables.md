@@ -21,3 +21,5 @@ the import itself is done using the Web GUI of Shanoir-old.
 
 **6.2 Auto-import**: user downloads DICOM files from the PACS and uploads the DICOM files to Shanoir server;
 the import itself is done in ShUp as well, no connection to the Web GUI anymore.
+
+The manual imports 4.1 and 6.1 will soon be deprecated and not supported anymore.
