@@ -1,3 +1,4 @@
+# DICOM imports:
 | No.| Tool              | Type         | Format | Input                                   | Comment         |
 |----| ----------------- | ------------ | ------ | --------------------------------------- | ----------------|
 | 1. | Web GUI (Angular) | From file    |  DICOM | ZIP with DICOMDIR                       ||
