@@ -8,12 +8,15 @@
 | 6. | ShanoirUploader   | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
 
 Today in ShanoirUploader the imports 4. + 6. exist in two different implementations:
+
 **4.1 Manual import**: user copies DICOM files from the directory and uploads the DICOM files to Shanoir server;
-The import itself is done using the Web GUI of Shanoir-old.
+the import itself is done using the Web GUI of Shanoir-old.
+
 **4.2 Auto-import**: user copies DICOM files from the directory and uploads the DICOM files to Shanoir server;
-The import itself is done in ShUp as well, no connection to the Web GUI anymore.
+the import itself is done in ShUp as well, no connection to the Web GUI anymore.
 
 **6.1 Manual import**: user downloads DICOM files from the PACS and uploads the DICOM files to Shanoir server;
-The import itself is done using the Web GUI of Shanoir-old.
-* 6.2 Auto-import: user downloads DICOM files from the PACS and uploads the DICOM files to Shanoir server;
-The import itself is done in ShUp as well, no connection to the Web GUI anymore.
+the import itself is done using the Web GUI of Shanoir-old.
+
+**6.2 Auto-import**: user downloads DICOM files from the PACS and uploads the DICOM files to Shanoir server;
+the import itself is done in ShUp as well, no connection to the Web GUI anymore.
