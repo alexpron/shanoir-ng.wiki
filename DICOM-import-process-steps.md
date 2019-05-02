@@ -18,6 +18,7 @@
 2. Conversion DICOM to NIfTI (datasets)
 3. Create entities (acquisition, protocol, dataset, ...)
 4. Apply studycard
+5. Copy NIfTI files (into persitent disk space, BIDS structure in the best case)
 5. Send DICOM files to backup PACS
 6. Clean import
 
