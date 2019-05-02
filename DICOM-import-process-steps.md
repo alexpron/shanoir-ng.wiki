@@ -1,9 +1,11 @@
 # Overview
 ## A. Import preparation
 1. Init import
-2. Data transfer (downloadOrCopy: PACS or CD/DVD, upload: ZIP file)
-3. Conversion Bruker to DICOM
-4. Check studycard compatibility
+2. Data provisioning
+* Query PACS, Select Series and Download from PACS (ShUp + Web GUI)
+* Open DICOM folder (ShUp) or upload DICOM ZIP (Web GUI), Select Series and Copy (ShUp)
+* Upload Bruker ZIP (Web GUI), Conversion Bruker to DICOM, Select Series and Copy
+3. Check studycard compatibility
 * Get list of studies and studycards for user
 * Read values from first DICOM file of each serie
 * Compare values from studycard with DICOM file values
@@ -18,6 +20,54 @@
 4. Apply studycard
 5. Send DICOM files to backup PACS
 6. Clean import
+
+## 4. Check studycard compatibility
+For all imports of DICOM files (imports with ShanoirUploader, from PACS or from ZIP, or imports with the Web GUI, from PACS or from ZIP) the compatibility of the StudyCard has to be assured/checked.
+
+**3 information sources/models** give us the base to calculate that compatibility:
+1. Import from PACS: **DIMSE or query & retrieve** informations. When we query the PACS on its different levels: patient, study, serie, instance, we can ask for additional informations and try to use these information to check the compatibility. A tree is constructed combining the information received on different levels.
+2. Import from ZIP (CD/DVD): **DICOMDIR** informations. Normally on a CD/DVD we find a DICOMDIR with information we can try to use to check the compatibility. The DICOMDIR is a structured tree as well.
+3. From the **DICOM file(s)** itself (after download from PACS or copy from CD/DVD).
+
+3 fields are used to check the compatibility: **Manufacturer** (0008,0070), **ManufacturerModelName** (0008,1090) and **DeviceSerialNumber** (0018,1000). For a match all 3 fields are configured in Shanoir: the StudyCard references an acquisition equipment and all three fields are in the acquisition equipment. Furthermore each studycard references one center.
+
+Unfortunately our tests show, that e.g. the DeviceSerialNumber is not returned by the PACS (source 1)) and is neither available in the DICOMDIR (source 2)). So to calculate the compatibility precisely, when we use all 3 fields, we will need access to the DICOM files itself to do this job. Normally all 3 fields should be present in the dicom files, what is not guaranteed, but quite probable.
+
+The consequence of this is, that after the selection of the series either in ShUp or in the WebGUI, we will have to download (Import from PACS) or copy (Import from ZIP) all dicom files to have access to them and read the first dicom file of each serie to access the 3 fields. In case of the import from PACS (ShUp or Web GUI) the download of all dicom files from the PACS can take some time, what is the negative side of this solution. If in the future we would like to propose as well an import only based on a folder containing dicom files (no DICOMDIR) we consider the current solution (always download or copy first) as the most stable.
+
+For ShUp the idea is to download one patient (or multiple patients with their series later) and change the button to download. Then ShUp starts to download all dicom files for one or multiple patients and adds one row to the "current downloads/imports" table, one for each patient. When the download for one patient is finished, an import (or send) button appears, which opens the ImportDialog (clinical context window), where the user can choose study, studycard, subject and examination.
+
+For the Web GUI at first a synchronous solution can be imagined. After the select series the user waits for some time until all dicoms have been downloaded and then continues the import with the clinical context. This solution can be extended to an asynchronous solution, similar to the solution in ShUp, where the user gets a notification if the download is finished and can finish the import beginning from an import history overview table.
+One more advantage of this solution (not downloading or copying after the user has entered his informations) is, that the compatibility check is already finally done during the import and not when the backend tries to import already the data.
+
+We consider a valid compatibility only in the case of all 3 fields match:
+0 == present, 1 == missing
+DicomTag	        0/1	0/1	0/1	0/1	0/1	0/1	0/1	0/1
+Manufacturer	        0	1	1	1	1	0	0	0
+ManufacturerModelName	0	1	1	1	0	0	1	1
+DeviceSerialNumber	0	1	0	1	1	1	0	1
+Result compatibility check	Warning	Check if valid	Warning	Warning	Warning	Warning	Warning	Warning
+
+The warning will show a message, that at least one field is missing or does not match. In case all 3 fields match a compatibility signal/message will be displayed. Furthermore if one studycard or multiple are checked as compatible, they will be automatically preselected, same for the study with this or these studycard(s). If multiple studies or studycards are compatible, always the first study and the first studycard will be preselected.
+In case of a warning the import should still be possible to finish. Sometimes as DummyRuns are not directly available, the creation of a StudyCard can be delayed, but we have to encourage the people to import the data. In this case the already imported (unclean) data can manually be corrected to have the right sequence name. In Shanoir-NG in this case the reapplication of a studycard will be the right solution for this.
+In any case during all imports we will display the content of 6 fields to the user:
+1. Manufacturer (0008,0070)
+2. ManufacturerModelName (0008,1090)
+3. DeviceSerialNumber (0018,1000)
+4. StationName (0008,1010)
+5. InstitutionName (0008,0082)
+6. InstitutionAddress (0008,0081)
+
+If one of the fields is not present in the dicom files, the user will directly see it. Furthermore InstitutionName and -Address should help the user to link the current import to the right center.
+
+Functional steps:
+1. Query PACS
+2. Select series
+3. Download files
+4. Check compatibility of StudyCard
+5. Clinical context (if download finished)
+
+How does this impact on mass data imports, e.g. 5 patients import?
 
 ## Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
