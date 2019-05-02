@@ -1,5 +1,22 @@
-# Process steps
-### Anonymization
+# Overview
+## A. Import preparation
+1. Init import
+2. Data transfer
+3. Conversion Bruker to DICOM
+4. Check studycard compatibility
+5. Calculate subjectIdentifier + hash values
+6. Check subject existance
+7. Create entities (subject, rel_subject_study, examination)
+8. Anonymization
+## B. Import
+1. Calculate datasets from DICOM series
+2. Conversion DICOM to NIfTI (datasets)
+3. Create entities (acquisition, protocol, dataset, ...)
+4. Apply studycard
+5. Send DICOM files to backup PACS
+6. Clean import
+
+## Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
 We took the decision to use an Excel file, that it could be seen, extended and edited easily by everybody.
