@@ -32,4 +32,4 @@ Different profiles are available (Column 1.+2. List the tags):
 * Basic Profile
 * MR Profile
 * Shanoir Profile (default)
-* OFSEP Profile (currently not included)
+* OFSEP Profile (check if similar to Shanoir)
