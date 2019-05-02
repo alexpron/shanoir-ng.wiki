@@ -9,7 +9,7 @@
 * Get list of studies and studycards for user
 * Read values from first DICOM file of each serie
 * Compare values from studycard with DICOM file values
-4. Calculate subjectIdentifier + hash values
+4. Calculate subjectIdentifier + hash values (pseudonymus mode or not)
 5. Check subject existance
 6. Create entities (subject, rel_subject_study, examination)
 7. Anonymization
