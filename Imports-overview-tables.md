@@ -1,12 +1,13 @@
-# DICOM imports:
-| No.| Tool              | Type         | Format | Input                                   | Comment         |
-|----| ----------------- | ------------ | ------ | --------------------------------------- | ----------------|
-| 1. | Web GUI (Angular) | From file    |  DICOM | ZIP with DICOMDIR                       ||
-| 2. | Web GUI (Angular) | From file    |  DICOM | ZIP with DICOM files, no DICOMDIR       | not existing yet|
-| 3. | Web GUI (Angular) | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
-| 4. | ShanoirUploader   | From file    |  DICOM | Directory with DICOMDIR                 ||
-| 5. | ShanoirUploader   | From file    |  DICOM | Directory with DICOM files, no DICOMDIR | not existing yet|
-| 6. | ShanoirUploader   | From PACS    |  DICOM | DICOM Q/R to PACS                       | c-move activated|
+# DICOM/Bruker imports:
+| No.| Tool              | Type         | Format  | Input                                   | Comment         |
+|----| ----------------- | ------------ | ------- | --------------------------------------- | ----------------|
+| 1. | Web GUI (Angular) | From file    |  DICOM  | ZIP with DICOMDIR                       ||
+| 2. | Web GUI (Angular) | From file    |  DICOM  | ZIP with DICOM files, no DICOMDIR       | not existing yet|
+| 3. | Web GUI (Angular) | From PACS    |  DICOM  | DICOM Q/R to PACS                       | c-move activated|
+| 4. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOMDIR                 ||
+| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR | not existing yet|
+| 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS                       | c-move activated|
+| 7. | Web GUI (Angular) | From Bruker  |  Bruker | ZIP with Bruker structure               | small animal    |
 
 Today in ShanoirUploader the imports 4. + 6. exist in two different implementations:
 
@@ -23,3 +24,6 @@ the import itself is done using the Web GUI of Shanoir-old.
 the import itself is done in ShUp as well, no connection to the Web GUI anymore.
 
 The manual imports 4.1 and 6.1 will soon be deprecated and not supported anymore.
+
+The Bruker file import is a special case of the DICOM import, where a Bruker ZIP file is uploaded and converted
+into DICOM format. After the conversion the import is a normal 1. import.
