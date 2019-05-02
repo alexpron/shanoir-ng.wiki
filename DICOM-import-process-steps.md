@@ -22,7 +22,10 @@
 5. Send DICOM files to backup PACS
 6. Clean import
 
-## 3. Check studycard compatibility
+## C. Mass data import
+
+
+# 3. Check studycard compatibility
 For all imports of DICOM files (imports with ShanoirUploader, from PACS or from ZIP, or imports with the Web GUI, from PACS or from ZIP) the compatibility of the StudyCard has to be assured/checked.
 
 **3 information sources/models** give us the base to calculate that compatibility:
@@ -65,7 +68,7 @@ If one of the fields is not present in the dicom files, the user will directly s
 
 How does this impact on mass data imports, e.g. 5 patients import?
 
-## 7. Anonymization
+# 7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
 We took the decision to use an Excel file, that it could be seen, extended and edited easily by everybody.
