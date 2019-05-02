@@ -30,7 +30,7 @@ Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
 3. SubjectId (== patient DICOM)
 4. RelSubjectStudyId (put subject into one study)
 5. ExaminationId (== study DICOM)
-6. ConverterId
+6. ConverterId (not necessary if StudyCardId is linked to one specific converter)
 
 
 ## C. Mass data import
