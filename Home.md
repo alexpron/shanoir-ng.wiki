@@ -21,28 +21,38 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
 
 ## Developer documentation
+
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
 * [Docker compose with Shanoir front on host-machine](https://github.com/fli-iam/shanoir-ng/wiki/Docker-compose-with-Shanoir-front-on-host-machine)
 * [Build and run Shanoir front with docker-compose via volume sharing](https://github.com/fli-iam/shanoir-ng/wiki/build-and-run-shanoir-front-with-docker-compose-via-volume-sharing)
 * [Installation of Bruker2Dicom, Dicom2Nifti docker image](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-Bruker2Dicom-and-Dicom2Nifti)
 * [How redeploy a single container using docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/How-to-redeploy-a-single-micro-service-using-docker-compose)
+
 ### GIT
 * [Shanoir-NG Workflow based on forking workflow: The steps to follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
-### DCM4CHEE
-* [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
+
 ### Imports and exports
 * [Imports overview tables](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
+* [DICOM import process steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-import-process-steps)
+
+### DCM4CHEE
+* [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
+
 ### Coding
 * [Coding conventions](https://github.com/fli-iam/shanoir-ng/wiki/Code-convention-and-best-practices)
 * [Use LocalDate of Java 8 for back developments](https://github.com/fli-iam/shanoir-ng/wiki/Use-java.time-package-of-Java8-instead-of-former-java.util.Date-solution)
+
 ### Angular frontend
 * [Web components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
+
 ### Microservices
 * [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
+
 ### ShanoirUploader
 * [FAQ] (https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
+
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
