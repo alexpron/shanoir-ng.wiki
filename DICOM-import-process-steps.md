@@ -42,11 +42,13 @@ One more advantage of this solution (not downloading or copying after the user h
 
 We consider a valid compatibility only in the case of all 3 fields match:
 0 == present, 1 == missing
-DicomTag	        0/1	0/1	0/1	0/1	0/1	0/1	0/1	0/1
-Manufacturer	        0	1	1	1	1	0	0	0
-ManufacturerModelName	0	1	1	1	0	0	1	1
-DeviceSerialNumber	0	1	0	1	1	1	0	1
-Result compatibility check	Warning	Check if valid	Warning	Warning	Warning	Warning	Warning	Warning
+
+| DicomTag	               |0/1	|0/1	        |0/1	|0/1	|0/1	|0/1	|0/1	|0/1|
+| ------------------------------|--------|---------------|-------|-------|-------|-------|-------|---|
+| Manufacturer	               |0	|1	        |1	|1	|1	|0	|0	|0|
+| ManufacturerModelName	       |0	|1	        |1	|1	|0	|0	|1	|1|
+| DeviceSerialNumber	       |0	|1	        |0	|1	|1	|1	|0	|1|
+| Result compatibility check    |Warning	|Check if valid	|Warning|Warning|Warning|Warning|Warning|Warning|
 
 The warning will show a message, that at least one field is missing or does not match. In case all 3 fields match a compatibility signal/message will be displayed. Furthermore if one studycard or multiple are checked as compatible, they will be automatically preselected, same for the study with this or these studycard(s). If multiple studies or studycards are compatible, always the first study and the first studycard will be preselected.
 In case of a warning the import should still be possible to finish. Sometimes as DummyRuns are not directly available, the creation of a StudyCard can be delayed, but we have to encourage the people to import the data. In this case the already imported (unclean) data can manually be corrected to have the right sequence name. In Shanoir-NG in this case the reapplication of a studycard will be the right solution for this.
@@ -59,13 +61,6 @@ In any case during all imports we will display the content of 6 fields to the us
 6. InstitutionAddress (0008,0081)
 
 If one of the fields is not present in the dicom files, the user will directly see it. Furthermore InstitutionName and -Address should help the user to link the current import to the right center.
-
-Functional steps:
-1. Query PACS
-2. Select series
-3. Download files
-4. Check compatibility of StudyCard
-5. Clinical context (if download finished)
 
 How does this impact on mass data imports, e.g. 5 patients import?
 
