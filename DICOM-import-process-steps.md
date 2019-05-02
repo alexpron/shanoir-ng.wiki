@@ -4,6 +4,9 @@
 2. Data transfer (downloadOrCopy: PACS or CD/DVD, upload: ZIP file)
 3. Conversion Bruker to DICOM
 4. Check studycard compatibility
+* Get list of studies and studycards for user
+* Read values from first DICOM file of each serie
+* Compare values from studycard with DICOM file values
 5. Calculate subjectIdentifier + hash values
 6. Check subject existance
 7. Create entities (subject, rel_subject_study, examination)
