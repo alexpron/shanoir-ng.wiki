@@ -23,6 +23,9 @@
 6. Clean import
 
 ## C. Mass data import
+Mass data import in this context means importing multiple patients (DICOM) with multiple studies (DICOM)
+and multiple series (DICOM) on using the same study and studycard.
+For mass data import the studycard compatibility will have to be checked on each serie of the import.
 
 
 # 3. Check studycard compatibility
