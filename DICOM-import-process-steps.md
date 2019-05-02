@@ -9,10 +9,10 @@
 * Get list of studies and studycards for user
 * Read values from first DICOM file of each serie
 * Compare values from studycard with DICOM file values
-5. Calculate subjectIdentifier + hash values
-6. Check subject existance
-7. Create entities (subject, rel_subject_study, examination)
-8. Anonymization
+4. Calculate subjectIdentifier + hash values
+5. Check subject existance
+6. Create entities (subject, rel_subject_study, examination)
+7. Anonymization
 ## B. Import
 1. Calculate datasets from DICOM series
 2. Conversion DICOM to NIfTI (datasets)
@@ -21,7 +21,7 @@
 5. Send DICOM files to backup PACS
 6. Clean import
 
-## 4. Check studycard compatibility
+## 3. Check studycard compatibility
 For all imports of DICOM files (imports with ShanoirUploader, from PACS or from ZIP, or imports with the Web GUI, from PACS or from ZIP) the compatibility of the StudyCard has to be assured/checked.
 
 **3 information sources/models** give us the base to calculate that compatibility:
@@ -64,7 +64,7 @@ If one of the fields is not present in the dicom files, the user will directly s
 
 How does this impact on mass data imports, e.g. 5 patients import?
 
-## Anonymization
+## 7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
 We took the decision to use an Excel file, that it could be seen, extended and edited easily by everybody.
