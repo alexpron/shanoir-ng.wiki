@@ -1,7 +1,7 @@
 # Overview
 ## A. Import preparation
 1. Init import
-2. Data transfer
+2. Data transfer (downloadOrCopy: PACS or CD/DVD, upload: ZIP file)
 3. Conversion Bruker to DICOM
 4. Check studycard compatibility
 5. Calculate subjectIdentifier + hash values
