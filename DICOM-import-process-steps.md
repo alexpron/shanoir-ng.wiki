@@ -14,6 +14,7 @@
 6. Create entities (subject, rel_subject_study, examination)
 7. Anonymization
 ## B. Import
+Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
 1. Calculate datasets from DICOM series
 2. Conversion DICOM to NIfTI (datasets)
 3. Create entities (acquisition, protocol, dataset, ...)
@@ -21,6 +22,16 @@
 5. Copy NIfTI files (into persistent disk space, BIDS structure in the best case)
 5. Send DICOM files to backup PACS
 6. Clean import
+
+**Import parameters:**
+6 IDs are important to finish one import DICOM: 1 patient + 1 study + 1..n serie(s)
+1. StudyId
+2. StudyCardId
+3. SubjectId (== patient DICOM)
+4. RelSubjectStudyId (put subject into one study)
+5. ExaminationId (== study DICOM)
+6. ConverterId
+
 
 ## C. Mass data import
 Mass data import in this context means importing multiple patients (DICOM) with multiple studies (DICOM)
