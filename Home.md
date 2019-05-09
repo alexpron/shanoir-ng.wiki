@@ -36,6 +36,10 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Imports overview tables](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
 * [DICOM import process steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-import-process-steps)
 
+### Roles and rights
+
+* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
+
 ### DCM4CHEE
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
