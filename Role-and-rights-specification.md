@@ -21,7 +21,7 @@ In order to interract with a study, a user must be a member of it. His membershi
 * CAN_IMPORT : The member can import data in this study. Must come with CAN_SEE_ALL otherwise the user cannot see the data he has imported.
 * CAN_ADMINISTRATE : The member can edit the study's parameters, the study's members and their rights and protocol files for this study.
 
-Note : The Shanoir UI may check automatically some rights when selecting certains rights. For instance CAN_MANAGE_MEMBERS will check every other right.
+Note : The Shanoir UI may check automatically some rights when selecting certains rights. For instance CAN_ADMINISTRATE will check every other right.
 
 
 ## General roles and study rights compatibility
