@@ -40,7 +40,7 @@ We assume that an ADMIN has every right (except editing datasets)
 
 |                  |                   |                   USER                   |                   EXPERT                   |
 |------------------|-------------------|------------------------------------------|--------------------------------------------|
-|                  | View details      | CAN_VIEW                                 | CAN_VIEW                                   |
+|                  | View details      | CAN_SEE_ALL                                 | CAN_SEE_ALL                                   |
 |      STUDY       | Create            | ✗                                                           | ✔                                                              |
 | (incl. protocol) | Edit / Delete     | ✗                                                           | CAN_ADMINISTRATE                           |
 |||||
@@ -49,12 +49,12 @@ We assume that an ADMIN has every right (except editing datasets)
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Edit / Delete     | ✗                                                           | CAN_ADMINISTRATE                           |              |
 |||||
-|                  | View details      | CAN_VIEW                                 | CAN_VIEW                                   |
+|                  | View details      | CAN_SEE_ALL                                 | CAN_SEE_ALL                                   |
 |     SUBJECT      | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
 |   EXAMINATION    | Edit              | ✗                                                           | ✗                                                              |
 |                  | Delete            | ✗                                                           | CAN_ADMINISTRATE                           |
 |||||
-|                  | View details      | CAN_VIEW                                 | CAN_VIEW                                   |
+|                  | View details      | CAN_SEE_ALL                                 | CAN_SEE_ALL                                   |
 |  SUBJECT-STUDY   | Create            | CAN_IMPORT           | CAN_IMPORT \|\| CAN_ADMINISTRATE             |
 |                  | Edit              | CAN_IMPORT           | CAN_IMPORT \|\| CAN_ADMINISTRATE             |
 |                  | Delete            | ✗                                                           | CAN_ADMINISTRATE                           |
