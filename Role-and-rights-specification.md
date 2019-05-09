@@ -44,9 +44,10 @@ We assume that an ADMIN has every right (except editing datasets)
 |      STUDY       | Create            | ✗                                                           | ✔                                                              |
 | (incl. protocol) | Edit / Delete     | ✗                                                           | CAN_ADMINISTRATE                           |
 |||||
-|     DATASET      | View details      | CAN_VIEW                                 | CAN_VIEW                                   |
-|   DATASET ACQ    | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
-|                  | Edit / Delete     | ✗                                                           | CAN_ADMINISTRATE                           |
+|                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
+|     DATASET      | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
+|   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
+|                  | Edit / Delete     | ✗                                                           | CAN_ADMINISTRATE                           |              |
 |||||
 |                  | View details      | CAN_VIEW                                 | CAN_VIEW                                   |
 |     SUBJECT      | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
