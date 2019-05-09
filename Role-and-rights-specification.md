@@ -54,8 +54,8 @@ We assume that an ADMIN has every right (except editing datasets)
 |                  | Delete            | ✗                                                           | CAN_ADMINISTRATE                           |
 |||||
 |                  | View details      | CAN_VIEW                                 | CAN_VIEW                                   |
-|  SUBJECT-STUDY   | Create            | CAN_IMPORT           | CAN_IMPORT \|| CAN_ADMINISTRATE             |
-|                  | Edit              | CAN_IMPORT           | CAN_IMPORT \|| CAN_ADMINISTRATE             |
+|  SUBJECT-STUDY   | Create            | CAN_IMPORT           | CAN_IMPORT \|\| CAN_ADMINISTRATE             |
+|                  | Edit              | CAN_IMPORT           | CAN_IMPORT \|\| CAN_ADMINISTRATE             |
 |                  | Delete            | ✗                                                           | CAN_ADMINISTRATE                           |
 |||||
 |                  | View details      | ✔                                                           | ✔                                                              |
