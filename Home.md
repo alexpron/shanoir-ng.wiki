@@ -8,19 +8,19 @@ of view, please go to https://project.inria.fr/shanoir.
 Some additional documentations can be found in /shanoir-ng/docs folder.
 We will soon link these extra documentations to this wiki.
 
-## Architecture
+## Project management
+* [Sprints] Development sprints (https://github.com/fli-iam/shanoir-ng/Sprints)
 
-## Deployment/installation of Shanoir-NG
+## Deployment and installation (administration)
 What do I have to do to install Shanoir-NG on a new server?
 * [Deployment] see readme.md (https://github.com/fli-iam/shanoir-ng/)
 * [Deployment of shanoir-ng-dev] see installation notes (https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
 
-## Setup your development environment
+## Developer documentation
+### Setup your development environment
 * [Installations: GIT Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 * [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
 * [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
-
-## Developer documentation
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
@@ -37,7 +37,6 @@ What do I have to do to install Shanoir-NG on a new server?
 * [DICOM import process steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-import-process-steps)
 
 ### Roles and rights
-
 * [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
 
 ### DCM4CHEE
