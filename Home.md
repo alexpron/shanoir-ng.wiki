@@ -9,7 +9,7 @@ Some additional documentations can be found in /shanoir-ng/docs folder.
 We will soon link these extra documentations to this wiki.
 
 ## Project management
-* [Sprints] Development sprints (https://github.com/fli-iam/shanoir-ng/Sprints)
+* [Sprints] Development sprints (https://github.com/fli-iam/shanoir-ng/wiki/Sprints)
 
 ## Deployment and installation (administration)
 What do I have to do to install Shanoir-NG on a new server?
