@@ -82,6 +82,28 @@ If one of the fields is not present in the dicom files, the user will directly s
 
 How does this impact on mass data imports, e.g. 5 patients import?
 
+# 3. Check subject existance
+While importing DICOM files for one or multiple patients, Shanoir-NG checks, if the currently
+importing patient is already contained in the database or not. For this reason a hash value
+is calculated, called **subjectIdentifier**. Two algorithms are currently used to calculate hash
+values of different lengths:
+
+* Hash 1 (pseudonymus mode, called double hash as well)
+= SHA256(hashP1(firstName)||hashP1(birthName)||hashP1(birthDate))
+
+Where «SHA256» is the standard hash function of the family SHA-2, that produces an hash of 256 bits,
+«hashP1» is the first hash of Pseudonymus, and «||» means concatenation.
+
+* Hash 2 (not pseudonymus mode, called single hash as well)
+
+
+| DicomTag	               |0/1	|0/1	        |0/1	|0/1	|0/1	|0/1	|0/1	|0/1|
+| ------------------------------|--------|---------------|-------|-------|-------|-------|-------|---|
+| Manufacturer	               |0	|1	        |1	|1	|1	|0	|0	|0|
+| ManufacturerModelName	       |0	|1	        |1	|1	|0	|0	|1	|1|
+| DeviceSerialNumber	       |0	|1	        |0	|1	|1	|1	|0	|1|
+| Result compatibility check    |Warning	|Check if valid	|Warning|Warning|Warning|Warning|Warning|Warning|
+
 # 7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
