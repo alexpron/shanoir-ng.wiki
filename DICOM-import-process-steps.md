@@ -97,13 +97,16 @@ Where «SHA256» is the standard hash function of the family SHA-2, that produce
 = SHA(firstName||lastName||birthDate)
 String length: 14 chars.
 
+During the import the hash is calculated and used to search in the database, if a subject already
+exists with the same hash value/subjectIdentifier.
 
-| DicomTag	               |0/1	|0/1	        |0/1	|0/1	|0/1	|0/1	|0/1	|0/1|
-| ------------------------------|--------|---------------|-------|-------|-------|-------|-------|---|
-| Manufacturer	               |0	|1	        |1	|1	|1	|0	|0	|0|
-| ManufacturerModelName	       |0	|1	        |1	|1	|0	|0	|1	|1|
-| DeviceSerialNumber	       |0	|1	        |0	|1	|1	|1	|0	|1|
-| Result compatibility check    |Warning	|Check if valid	|Warning|Warning|Warning|Warning|Warning|Warning|
+| Case Number | Case 1	| Case 2 |
+| ----------- | ------- | ------ |
+| Description | No existing subject found with the same hash |
+| Resulting behaviour | Preselect creation of a new subject, but allow selection of other subjects from the same study -1- |
+
+-1- assuming that an error has been made while creating the DICOM files, but the
+importing user knows it better (or avoid this in case of Hash 1 usage?)
 
 # 7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
