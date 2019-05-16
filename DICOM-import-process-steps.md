@@ -98,15 +98,24 @@ Where «SHA256» is the standard hash function of the family SHA-2, that produce
 String length: 14 chars.
 
 During the import the hash is calculated and used to search in the database, if a subject already
-exists with the same hash value/subjectIdentifier.
+exists with the same hash value/subjectIdentifier. Depending on the hash used, 1 or 2, the behaviour
+of Shanoir-NG is not the same. As Hash 1 is much more precise, two behaviours are implemented:
+* Hash 1 (pseudonymus mode):
 
-| Case Number | Case 1	| Case 2 |
-| ----------- | ------- | ------ |
-| Description | No existing subject found with the same hash |
-| Resulting behaviour | Preselect creation of a new subject, but allow selection of other subjects from the same study -1- |
+| Case Number     | Case 1 | Case 2 | Case 3 | Case 4 |
+| --------------- | ------ | ------ | ------ | ------ |
+| Found with H1   | No     | Yes    | Yes    | Yes    |
+| In import study | -      | Yes    | No     | No     |
+| User is member  | -      | Yes    | Yes    | No     |
+
+Resulting behaviour for each case:
+1. Preselect creation of a new subject
+2. Preselect this subject and block selection of other subjects
+3. Preselect this subject, add it to the current study and block selection of other subjects
+4. Preselect this subject, add it to the current study and block selection of other subjects
 
 -1- assuming that an error has been made while creating the DICOM files, but the
-importing user knows it better (or avoid this in case of Hash 1 usage?)
+importing user knows it better
 
 # 7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
