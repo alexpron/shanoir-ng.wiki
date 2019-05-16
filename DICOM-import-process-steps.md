@@ -98,15 +98,16 @@ Where «SHA256» is the standard hash function of the family SHA-2, that produce
 String length: 14 chars.
 
 During the import the hash is calculated and used to search in the database, if a subject already
-exists with the same hash value/subjectIdentifier. Depending on the hash used, 1 or 2, the behaviour
-of Shanoir-NG is not the same. As Hash 1 is much more precise, two behaviours are implemented for the
-four cases:
+exists with the same hash value/subjectIdentifier.
 
 | Case Number     | Case 1 | Case 2 | Case 3 | Case 4 |
 | --------------- | ------ | ------ | ------ | ------ |
 | Found with H1/2 | No     | Yes    | Yes    | Yes    |
 | In import study | -      | Yes    | No     | No     |
 | User is member  | -      | Yes    | Yes    | No     |
+
+Depending on the hash used, 1 or 2, the behaviour of Shanoir-NG is not the same. As Hash 1 is much
+more precise, two different behaviours are implemented for the four cases:
 
 * Hash 1 (pseudonymus mode), resulting behaviour for each case:
 1. Preselect creation of a new subject and block selection of other subjects
