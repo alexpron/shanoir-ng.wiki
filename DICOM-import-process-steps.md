@@ -99,21 +99,31 @@ String length: 14 chars.
 
 During the import the hash is calculated and used to search in the database, if a subject already
 exists with the same hash value/subjectIdentifier. Depending on the hash used, 1 or 2, the behaviour
-of Shanoir-NG is not the same. As Hash 1 is much more precise, two behaviours are implemented:
-* Hash 1 (pseudonymus mode):
+of Shanoir-NG is not the same. As Hash 1 is much more precise, two behaviours are implemented for the
+four cases:
 
 | Case Number     | Case 1 | Case 2 | Case 3 | Case 4 |
 | --------------- | ------ | ------ | ------ | ------ |
-| Found with H1   | No     | Yes    | Yes    | Yes    |
+| Found with H1/2 | No     | Yes    | Yes    | Yes    |
 | In import study | -      | Yes    | No     | No     |
 | User is member  | -      | Yes    | Yes    | No     |
 
-Resulting behaviour for each case:
-1. Preselect creation of a new subject
+* Hash 1 (pseudonymus mode), resulting behaviour for each case:
+1. Preselect creation of a new subject and block selection of other subjects
 2. Preselect this subject and block selection of other subjects
 3. Preselect this subject, add it to the current study and block selection of other subjects
 4. Preselect this subject, add it to the current study and block selection of other subjects
 
+In the case of Hash 1 the importing users, normally using ShanoirUploader, verify before the
+import, that all credentials are valid, nevertheless what is in the DICOM files.
+
+* Hash 2 (not pseudonymus mode), resulting behaviour for each case (see -1-):
+1. Preselect creation of a new subject and allow selection of other subjects
+2. Preselect this subject and allow selection of other subjects
+3. Preselect this subject, add it to the current study and allow selection of other subjects
+4. Preselect this subject, add it to the current study and allow selection of other subjects
+
+In case of Hash 2, this check is not regularly done.
 -1- assuming that an error has been made while creating the DICOM files, but the
 importing user knows it better
 
