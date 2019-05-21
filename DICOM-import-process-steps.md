@@ -71,12 +71,12 @@ We consider a valid compatibility only in the case of all 3 fields match:
 The warning will show a message, that at least one field is missing or does not match. In case all 3 fields match a compatibility signal/message will be displayed. Furthermore if one studycard or multiple are checked as compatible, they will be automatically preselected, same for the study with this or these studycard(s). If multiple studies or studycards are compatible, always the first study and the first studycard will be preselected.
 In case of a warning the import should still be possible to finish. Sometimes as DummyRuns are not directly available, the creation of a StudyCard can be delayed, but we have to encourage the people to import the data. In this case the already imported (unclean) data can manually be corrected to have the right sequence name. In Shanoir-NG in this case the reapplication of a studycard will be the right solution for this.
 In any case during all imports we will display the content of 6 fields to the user:
-1. Manufacturer (0008,0070)
-2. ManufacturerModelName (0008,1090)
-3. DeviceSerialNumber (0018,1000)
-4. StationName (0008,1010)
-5. InstitutionName (0008,0082)
-6. InstitutionAddress (0008,0081)
+1. InstitutionName (0008,0082)
+2. InstitutionAddress (0008,0081)
+3. StationName (0008,1010)
+4. Manufacturer (0008,0070)
+5. ManufacturerModelName (0008,1090)
+6. DeviceSerialNumber (0018,1000)
 
 If one of the fields is not present in the dicom files, the user will directly see it. Furthermore InstitutionName and -Address should help the user to link the current import to the right center.
 
