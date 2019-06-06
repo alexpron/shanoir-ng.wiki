@@ -1,12 +1,32 @@
 This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
+***
+## C-MOVE does not work, PACS can be queried, but images are not downloaded
+In the su.log the following can be found:
 
+2019-03-21 16:24:37 ERROR [org.dcm4che2.tool.dcmqr.DcmQR] [1249] At least one object couldn't be transfered
+java.io.IOException: At least one object couldn't be transfered
+	at org.dcm4che2.tool.dcmqr.DcmQR.query(DcmQR.java:1228)
+	at org.shanoir.uploader.dicom.query.DcmQR.query(DcmQR.java:26)
+	at org.shanoir.uploader.dicom.DicomServerClient.getFilesFromServer(DicomServerClient.java:181)
+	at org.shanoir.uploader.dicom.DicomServerClient.retrieveDicomFiles(DicomServerClient.java:109)
+	at org.shanoir.uploader.action.ProcessDicomActionListener$3.run(ProcessDicomActionListener.java:243)
+	at java.lang.Thread.run(Unknown Source)
+2019-03-21 16:24:37 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [184] 
+2019-03-21 16:24:37 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [135] 
+ Download of 0 DICOM files for serie 1.3.12.2.1107.5.2.18.41987.2019021819573618144318661.0.0.0 has failed.
+
+**Solution:** for the c-move send to the dcmrcv the port configured in the PACS and the address IP of ShUp need
+to match. That the upload works the flag auto_import in server.properties for ShUp V5.2 needs to be "false" too.
+***
 ## PACS Telemis
 The PACS Telemis does not support, see its DICOM conformance statement the Patient Root Query Level.
 Therefore PACS queries have to be done on the Study Root Query Level. For ShUp this means, that in
 the GUI to query Telemis only Study Description and Study Date should be used and both together in
 the best way. The ShUp user will have to look up the study description and the study date in the
 PACS and enter it into ShUp, to have the most precise query.
+
+***
 
 ## Error during startup of DcmRcv: Cannot assign requested address: JVM_Bind
 In case of this error ShUp terminates during startup.
@@ -31,6 +51,10 @@ java.io.IOException: At least one object couldn't be transfered
 2019-01-16 15:15:22 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [135] 
 Download of 0 DICOM files for serie 1.3.12.2.1107.5.2.36.40296.2017111013000447788260208.0.0.0 has failed.
 
+
+***
+
+
 ## MacOSX or maybe Linux: error=13, Permission denied
 --- Error:
 
@@ -43,10 +67,11 @@ Caused by: java.io.IOException: error=13, Permission denied
 	at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
 	... 44 more
 
---- Solution:
-chmod 755 PseudonymusShanoir
+**Solution:** chmod 755 PseudonymusShanoir
+
+***
 
 ## Dynamic IP address of machine, configure PACS
 I am wondering how this can work in an environment with dynamic IP address, so I think host names should be used.
 E.g. when the AET in the PACS is configured for wifi-laptop-nantes.chu-xxx.fr and the same host name is in the
-dicom_server.properties it could work as well. This could be possible depending on each PACS or maybe all of them...
+dicom_server.properties it could work as well. This could be possible depending on each PACS or maybe all of them..
