@@ -8,18 +8,18 @@ There are two levels of rights in Shanoir :
 
 There are four categories of persons that uses Shanoir. Depending of their functions, they may view or edit some data while some other data should not be accessible or editable for them. Here is the list of those roles and their descriptions.
 
-* USER : Depending on his rights on a study a user can be a researcher that want to use the collected data or an MRI operator / doctor that collects and organize the data in Shanoir. The main reason for this role is that despite his rights on any study, he is prevented from doing some operations in Shanoir that could alter the data quality (he cannot create studies or edit datasets, centers, coils, manufacturers, equipements, etc).
-* EXPERT : The expert works with operators and doctors and administrate his studies. He is a trusted user that can create new studies, configure them and can edit the imported data more precisely. He can also create new entities like centers, coils, etc.
-* ADMIN : This role is reserved to the technical support memebers and give the possibility to do almost everything in Shanoir.
+* **USER :** Depending on his rights on a study a user can be a researcher that want to use the collected data or an MRI operator / doctor that collects and organize the data in Shanoir. The main reason for this role is that despite his rights on any study, he is prevented from doing some operations in Shanoir that could alter the data quality (he cannot create studies or edit datasets, centers, coils, manufacturers, equipements, etc).
+* **EXPERT :** The expert works with operators and doctors and administrate his studies. He is a trusted user that can create new studies, configure them and can edit the imported data more precisely. He can also create new entities like centers, coils, etc.
+* **ADMIN :** This role is reserved to the technical support memebers and give the possibility to do almost everything in Shanoir.
 
 ## Study rights
 
 In order to interract with a study, a user must be a member of it. His membership comes with certain rights.
 
-* CAN_SEE_ALL : The member can see all the study's data.
-* CAN_DOWNLOAD : The member can downlad data from this study.
-* CAN_IMPORT : The member can import data in this study. Must come with CAN_SEE_ALL otherwise the user cannot see the data he has imported.
-* CAN_ADMINISTRATE : The member can edit the study's parameters, the study's members and their rights and protocol files for this study.
+* **CAN_SEE_ALL** : The member can see all the study's data.
+* **CAN_DOWNLOAD** : The member can downlad data from this study.
+* **CAN_IMPORT** : The member can import data in this study. Must come with CAN_SEE_ALL otherwise the user cannot see the data he has imported.
+* **CAN_ADMINISTRATE** : The member can edit the study's parameters, the study's members and their rights and protocol files for this study.
 
 Note : The Shanoir UI may check automatically some rights when selecting certains rights. For instance CAN_ADMINISTRATE will check every other right.
 
