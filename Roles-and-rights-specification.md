@@ -70,5 +70,5 @@ We assume that an ADMIN has every right (except editing datasets)
 |                  | Edit              | Only me - Only email / name / pwd        | Only me - Only email / name / pwd          |
 |                  | Approve / Refuse  | ✗                                                           | ✗                                                              |
 |||||
-| NIFTI CONVERTER  | View              | ✗                                                           | ✗                                                              |
+| NIFTI CONVERTER  | View              | ✔                                                           | ✔                                                              |
 |||||
