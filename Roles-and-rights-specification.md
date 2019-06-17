@@ -49,7 +49,7 @@ We assume that an ADMIN has every right (except editing datasets)
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Edit / Delete     | ✗                                                           | CAN_ADMINISTRATE                           |              |
 |||||
-|                  | View details      | CAN_SEE_ALL                                 | CAN_SEE_ALL                                   |
+|                  | View details      | CAN_SEE_ALL                                 | CAN_SEE_ALL or only names                     |
 |     SUBJECT      | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
 |   EXAMINATION    | Edit              | ✗                                                           | ✗                                                              |
 |                  | Delete            | ✗                                                           | CAN_ADMINISTRATE                           |
