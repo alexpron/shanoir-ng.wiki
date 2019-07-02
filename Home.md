@@ -21,7 +21,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Setup your development environment
 * [Installations: Git Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 * [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
-* [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment)
+* [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment) **where the link is gone?**
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
@@ -36,6 +36,9 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Imports and exports
 * [Imports overview tables](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
 * [DICOM import process steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-import-process-steps)
+
+### Solr search
+* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 
 ### Roles and rights
 * [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
