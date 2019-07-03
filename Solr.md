@@ -9,7 +9,7 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 # Solr search in shanoir-ng
 ## Facet fields
 ## Facet search
-## Text search
+## Full Text search
 
 # Results layout
 
