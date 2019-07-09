@@ -4,7 +4,20 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 
 # Solr indexing in shanoir-ng
 ## Data to be indexed
+One document Solr corresponds to one dataset in Shanoir. We need to index information about dataset, examination, subject and study into Solr, so that Solr could better perform the search.
+For one document Solr, here are the fields which will be indexed:  
+* datasetId
+* datasetName
+* datasetType
+* datasetCreationDate
+* examinationComment
+* examinationDate
+* subjectName
+* studyId
+* studyName
+
 ## Indexing schedule
+The total indexing (remove all + index all) will be done each day at 6am.
 
 # Solr search in shanoir-ng
 ## Facet fields
@@ -18,6 +31,7 @@ Solr is highly reliable, scalable and fault tolerant, providing distributed inde
 ## Download dataset
 ## Download datasets in lot
 
-# Access rights depending on Shanoir's roles and rights
+# Access rights
+The access rights to the Solr documents should be based on Shanoir's roles and rights specification. One user is allowed to see datasets on which he has the right. For the download rights, it depends totally on his role and rights in Shanoir. 
 
 
