@@ -16,6 +16,8 @@ For one document Solr, here are the fields which will be indexed:
 * studyId
 * studyName
 
+Since Shanoir-ng is based on micro services architecture, the information about dataset and examination could be found directly from the datasets micro service; the information about study and subject needs to be received from the studies micro service. As solr focus on the document/dataset level, we will implement the Solr indexer inside the datasets micro service. Information that we need from studies service will be replicated into the datasets micro service via message queue. 
+
 ## Indexing schedule
 The total indexing (remove all + index all) will be done each day at 6am.
 
