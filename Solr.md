@@ -23,6 +23,11 @@ The total indexing (remove all + index all) will be done each day at 6am.
 
 # Solr search in shanoir-ng
 ## Facet fields
+* studyName
+* subjectName?
+* datasetName?
+* datasetCreationDate
+* examinationComment?
 ## Facet search
 ## Full Text search
 
@@ -30,6 +35,7 @@ The total indexing (remove all + index all) will be done each day at 6am.
 
 # Actions
 ## See dataset details
+Dataset details page can be accessed by clicking on the datasetName.  
 ## Download dataset
 ## Download datasets in lot
 
