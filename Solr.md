@@ -18,20 +18,28 @@ For one document Solr, here are the fields which will be indexed:
 
 Since Shanoir-ng is based on micro services architecture, the information about dataset and examination could be found directly from the datasets micro service; the information about study and subject needs to be received from the studies micro service. As solr focus on the document/dataset level, we will implement the Solr indexer inside the datasets micro service. Information that we need from studies service will be replicated into the datasets micro service via message queue. 
 
+datasetId could be defined as uniqueKey in the Solr schema design, so that the updates will be easier.
+studyId is indexed here to add Shanoir's access rights into the Solr search.
+
 ## Indexing schedule
 The total indexing (remove all + index all) will be done each day at 6am.
 
 # Solr search in shanoir-ng
+The Solr page is accessible with one menu. At the left side, some facet fields will be displayed to configure the search and to refine the results.
 ## Facet fields
 * studyName
-* subjectName?
-* datasetName?
+* subjectName
+* datasetName
 * datasetCreationDate
-* examinationComment?
+* examinationComment
 ## Facet search
+studyName field helps to refine the results according to one study selected in the whole study list.
+The other facet fields will also refine the results, with text field since many results will present in each list.
 ## Full Text search
+Maybe not required?
 
 # Results layout
+The results will be presented at the right side of the Solr page. The results are displayed in a tree, with the structure of studyName - subjectName - examinationComment and examinationDate - datasetName.
 
 # Actions
 ## See dataset details
