@@ -8,7 +8,8 @@ One document Solr corresponds to one dataset in Shanoir. We need to index inform
 For one document Solr, here are the fields which will be indexed:  
 * datasetId
 * datasetName
-* datasetType
+* datasetType? MR CT PET?
+* datasetNature? T1, T2, Diff, etc..
 * datasetCreationDate
 * examinationComment
 * examinationDate
