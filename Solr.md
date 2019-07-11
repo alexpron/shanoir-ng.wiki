@@ -8,8 +8,8 @@ One document Solr corresponds to one dataset in Shanoir. We need to index inform
 For one document Solr, here are the fields which will be indexed:  
 * datasetId
 * datasetName
-* datasetType? MR CT PET?
-* datasetNature? T1, T2, Diff, etc..
+* datasetType**? MR CT PET?**
+* datasetNature**? T1, T2, Diff, etc..**
 * datasetCreationDate
 * examinationComment
 * examinationDate
@@ -19,7 +19,7 @@ For one document Solr, here are the fields which will be indexed:
 
 Since Shanoir-ng is based on micro services architecture, the information about dataset and examination could be found directly from the datasets micro service; the information about study and subject needs to be received from the studies micro service. As solr focus on the document/dataset level, we will implement the Solr indexer inside the datasets micro service. Information that we need from studies service will be replicated into the datasets micro service via message queue. 
 
-datasetId could be defined as uniqueKey in the Solr schema design, so that the updates will be easier.
+DatasetId could be defined as uniqueKey in the Solr schema design, so that the updates will be easier.
 studyId is indexed here to add Shanoir's access rights into the Solr search.
 
 ## Indexing schedule
@@ -34,7 +34,7 @@ The Solr page is accessible with one menu. At the left side, some facet fields w
 * datasetCreationDate
 * examinationComment
 ## Facet search
-studyName field helps to refine the results according to one study selected in the whole study list.
+StudyName field helps to refine the results according to one study selected in the whole study list.
 The other facet fields will also refine the results, with text field since many results will present in each list.
 ## Full Text search
 Maybe not required?
