@@ -22,6 +22,11 @@ For the OFSEP project some changes have to be applied:
 - On Linux/MacOS add execution flag to the corrsponding file (chmod)
 - Copy the pseudonymus key into /.su/pseudonymus/.key in the format
 key=key_value
+- Change the URLs to the OFSEP server shanoir-ofsep.irisa.fr:
+  1) shanoir_server.properties:
+shanoir.server.uploader.service.url=https\://shanoir-ofsep.irisa.fr/Shanoir-Shanoir/ShanoirUploaderService?wsdl
+  2) proxy.properties:
+proxy.test.url=https://shanoir-ofsep.irisa.fr/Shanoir/login.seam
 
 Now you can use the GUI of ShUp to configure your connection to the PACS or
 configure your Shanoir account, or your language preference.
@@ -73,3 +78,8 @@ For the OFSEP project some changes have to be applied:
   2) mode.subject.common.name=auto-increment
 - Copy the pseudonymus key into /.su/pseudonymus/.key in the format
 key=key_value
+- Change the URLs to the OFSEP server shanoir-ofsep.irisa.fr:
+  1) shanoir_server.properties:
+shanoir.server.uploader.service.url=https\://shanoir-ofsep.irisa.fr/Shanoir-Shanoir/ShanoirUploaderService?wsdl
+  2) proxy.properties:
+proxy.test.url=https://shanoir-ofsep.irisa.fr/Shanoir/login.seam
