@@ -1,4 +1,4 @@
-Release notes ShanoirUploader, version 6.0 (2019-08-08)
+**Release notes ShanoirUploader, version 6.0 (2019-08-08)**
 
 - Big feature: auto-import added (no need for browser anymore to finish import)
 - Big feature: refactoring into two steps: download or copy and import (auto) added
