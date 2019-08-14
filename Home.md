@@ -61,6 +61,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [v6.0 - Release notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-6-0-Release-Notes)
 * [v6.0 - Installation and migration notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-6-0-Installation)
 * [FAQ](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
+* [Test scenarios](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Test-Scenarios)
 
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
