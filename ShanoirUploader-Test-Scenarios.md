@@ -19,7 +19,10 @@
 | 1. | true             | manual      | false | ZIP      | sample1.zip  | 1,mprage| Y, T01      | Y        | Success    |
 | 2. | true             | manual      | false | PACS     | 01-02225     | all 6   | N, T01      | N,5657   | Success    |
 | 3. | true             | manual      | false | ZIP      | sample1.zip  | 1,mprage| N, T01      | Y,T01    | Success    |
-| 4. | true             | auto-inc    | false | PACS     | 01-02225     | 1,loc   | Y, T02      | Y        |            |
+| 4. | true             | auto-inc    | false | PACS     | 01-02225     | 1,loc   | Y, T02      | Y        | Success    |
+| 5. | false            | auto-inc    | false | PACS     | 01-02225     | 1,loc   | Y, T03      | Y, T03   | Success    |
+| 6. | false            | manual      | false | PACS     | 01-02225     | 1,loc   | N, T03      | N, T03   | Success    |
+| 7. | false            | manual      | false | PACS     | 01-02225     | 1,loc   | Y, T04      | Y, T04   | Success    |
 
 ## Notes to test No.1:
 1. Error: config error, prearchive folder not correctly configured on server, restart and retest: now upload finished
