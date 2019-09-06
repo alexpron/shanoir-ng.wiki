@@ -128,6 +128,25 @@ In case of Hash 2, this check is not regularly done.
 -1- assuming that an error has been made while creating the DICOM files, but the
 importing user knows it better
 
+# 6. Create entities (subject, rel_subject_study, examination)
+To prepare the import some entities are created, that are required for the actual import to work.
+## 6.1 Create subject
+Each subject in Shanoir-NG has a common name, that is unique and used to find and store a subject.
+During the import, using the subject identifier, see chapter 5., Shanoir finds an existing subject.
+If an existing subject could not be found a new subject will have to be created during the import.
+Two "modes" exist for that concerning the allocation of the common name.
+### 6.1.1 Manual
+On using the GUI of ShUp or the web GUI the user itself enters a common name on his own choice, and
+tries if this common name already exists.
+### 6.1.2 Auto-increment
+The user can not choose a common name. Shanoir-NG allocates them with the following pattern:
+"0010001", where 001 is the centerId and 0001 is the id in Shanoir-NG db for this subject.
+Shanoir-NG uses the studyCardId selected for the import to access to the id of the center,
+where the data is coming from. The centerId is then used to create a three digit string:
+e.g. "001" if centerId == 1 or e.g. "012" if centerId == 12. On using this string all subjects
+of one study are searched in the db and the subject with the highest number for the subjectId
+is selected. Then this number, e.g. "0001" is counted up to -> 0010002 and used as common name.
+
 # 7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
