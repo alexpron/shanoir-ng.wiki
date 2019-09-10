@@ -28,7 +28,7 @@ PACS and enter it into ShUp, to have the most precise query.
 
 ***
 
-## Error during startup of DcmRcv: Cannot assign requested address: JVM_Bind
+## Error during startup of DcmRcv: Cannot assign requested address: JVM_Bind (Damien)
 In case that this error happens, ShUp terminates during startup.
 This error can occur if the IP address of the machine has changed, where ShUp is installed.
 To solve the problem the following steps have to be done (in that case on a Windows machine):
