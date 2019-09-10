@@ -29,11 +29,24 @@ PACS and enter it into ShUp, to have the most precise query.
 ***
 
 ## Error during startup of DcmRcv: Cannot assign requested address: JVM_Bind
-In case of this error ShUp terminates during startup.
-This error can occur if the fix IP address of the machine has changed, where ShUp is installed.
-This config can be found in the file _dicom_server.properties_. To solve the issue on using e.g.
-_ipconfig_ the new IP address will have to be organized and put into the _dicom_server.properties_
-file. Furthermore the AET, configured in the PACS, will have to be changed for the new IP address.
+In case that this error happens, ShUp terminates during startup.
+This error can occur if the IP address of the machine has changed, where ShUp is installed.
+To solve the problem the following steps have to be done (in that case on a Windows machine):
+### English:
+1) Open the command prompt (cmd)
+2) Type the command _ipconfig_
+3) Check Ethernet (normaly) IPv4 address and copy the IP address
+4) Open {user_home}/.su/_dicom_server.properties_
+5) Copy the new IP address as value for local.dicom.server.host and save
+6) Call the PACS admin to change for the AET (defined in local.dicom.server.aet.calling) the IP address
+### French:
+1) Ouvrir invite de commande (cmd)
+2) Entre la commande _ipconfig_
+3) Analyser Ethernet (normalement) IPv4 address et copier l'address IP
+4) Ouvrir {user_home}/.su/_dicom_server.properties_
+5) Copier la nouvelle address IP comme valeur pour local.dicom.server.host et enregistre
+6) Appeler l'administrateur du PACS pour changer pour l'AET (definé dans local.dicom.server.aet.calling) l'address IP
+
 Therefore the local PACS admin will have to be contacted to do this change. If the IP address is
 changed only dicom_server.properties, but not in the PACS C-FIND will work, but not C-MOVE: the
 following error will appear in the logs:
