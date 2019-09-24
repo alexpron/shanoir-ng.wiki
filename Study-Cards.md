@@ -1,0 +1,196 @@
+# Shanoir Study Cards
+
+## Goals
+
+The main goal of Shanoir study cards is to enrich the imported datasets metadata so it can accessed by Shanoir users and indexed to improve the Shanoir search engine features and performance.
+
+
+## Serial number check
+
+In the first version of Shanoir, as any import had to go trough a study card, they were also used to check the equipment serial number in the datasets DICOM metadata. This feature is now a systematic behaviour, independant of the study cards.
+
+Therefore, as soon as a serial number mismatch is detected, an importing user should not be allow to proceed further into the import process. If so, a clear information will be displayed and the user will have the possibility of contacting the administrator(s) of the study with a prefilled mail that will contain the two mismatching serial numbers.
+
+Moreover, the serial number check must discar zeros at the beginning of ther serial.
+
+
+## Rights an roles
+
+An EXPERT should be able to create and edit study cards as long as he has the CAN_IMPORT right.
+
+
+## CT implementation
+
+The CT modality must be implemented.
+
+
+## Updated import page
+
+* Study
+* Study Card
+    - optional
+    - filtered on the study
+    - only study cards compatible with the equipment
+* Acquisition equipment
+    - if study card set -> not editable, forced to the equipment linked to the study card
+    - if not -> filtered on the study
+* Subject
+* Examination
+* Nifti converter
+
+
+## Reversible study cards
+
+One flaw of the former study cards system is that the enrichment cannot be reversed. The advantage of reversible study cards is the possibility of editing the study card on any time of the study lifetime.
+
+In the UI, the re-apply functionalities could be accessible through the study card page.
+In the backend, two solution must be examinate :
+
+1 - The dataset entity would have two metadata dependencies : originalMetadata and updatedMetadata. A downloaded or displayed dataset should then shows the updated metadata. This implementation has already been started.
+
+* Pros : 
+    - Updated metadata can be immediately fetched
+* Cons :
+    - How can we know on wich dataset we want to re-apply an updated study card ? Even if we link a dataset to the last applied study card, we wouldn't know if the study card has been updated since application. I think it will end up in re-applying the study card on the entire study at each study card update.
+    - Do we really need to fetch the updated metadata this quickely ? I see two cases of a user getting dataset metadata :
+        1 - He displays a dataset details in Shanoir : not very costly to apply a study card for one dataset?
+        2 - He downloads many datasets in one batch : it is not a problem if it takes more time, as the user already expects to wait here.
+
+2 - The dataset have only one metadata dependency and study cards are applied everytime metadata are needed.
+
+* Pros :
+    - Model simplification
+    - No need to re-compute datasets at each studycard update
+* Cons :
+    - Need to apply studycards at each :
+        - Single dataset metadata display in front-end
+        - Asynchronous dataset mass download
+
+## Copy a rule
+
+The rule copy functionality is clumsy : all the study card rules of the database are listed in a single dropdown list.
+We should limit it to the study's rules.
+
+
+## Enrichable dataset metadata
+
+* **Dataset modality type** : Actuellement seuls les équipements MR et PET sont définis. Voir à raccorder tout ça : laisser CT pour les CT déclarés en tant que MR? Quid de EEG, MEG et SPECT? A ma connaissance les seuls EEG importés viennent de chez nous et le sont en tant qu'extra data.
+* **Cardinality of related subjects** : Pas de connaissance d'utilisation de multiple subject. Un import DICOM = un sujet. Les éventuels templates sont en nifti.
+* **Protocol name** : A garder
+* **Protocol comment** : Revoir définition Ontologie
+* **Transmitting coil** : A garder (mais permettre de déclarer les coils dans Shanoir old)
+* **Receiving coil** : A garder (mais permettre de déclarer les coils dans Shanoir old)
+* **Explored entity** : Peu utilisé. Redondant avec MR sequence application.
+* **Acquisition contrast** : A garder
+* **MR sequence application** : A garder (plus précis que Explored Entity).
+* **MR dataset nature** : Pas sur que ce soit très utile - Information sur l'agent de contraste en plus de Acquisition contrast et MR sequence application
+* **MR sequence physics** : Ca dit vraiment quelle séquence a été faite et on peut récupérer l'information dans les champs DICOMs (0018,0020 pour tous les constructeurs, 0018, 0024 en langage Siemens) mais ca parle seulement aux MR Physics et quelque radiologues/chercheurs je pense
+* **MR Sequence k-space fill** : Pas utile aujourd'hui
+* **Processed dataset type** : Revoir définition Ontologie - Tout est reconstruit aujourd'hui pour moi
+* **New name for the dataset** : A utiliser davantage pour harmoniser le nommage d'un site à l'autre (e.g. 3D T1, 3D T1 MPRAGE, 3D T1 NEURONAV, sont tous des 3D T1)
+* **Dataset comment** : Pas trop utilisé
+* **MR sequence name** : Revoir définition Ontologie
+* **Contrast agent** : Liste des agents de contraste à mettre à jour. Ou bien se contenter d'un oui/non.
+* **Magnetization transfer** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - information non contenue dans les champs DICOMs par contre
+* **Parallel acquisition** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - information contenue dans les champs DICOMs 0051,1011 pour Siemens (p2)
+* **Slice orientation at acquisition** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études via Shanoir - contenu dans series description le plus souvent
+* **Axis orientation at acquisition** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - risque d'erreur d'indexation si dans la study card car non vérifiable
+* **Slice order** : Pas utile aujourd'hui
+
+
+## Model imperfection : Study / Center / AcquisitionEquipment
+
+Today we have :
+
+Study (*) -------- (*) Center (1) -------- (*) AcqEq
+
+But in reality a study does not use every acquisition equipment of a center, only a limited and identified part of it.
+So the model should look like that :
+
+Study (*) -------- (*) AcqEq (*) -------- (1) Center
+
+Having an accurate model can only lead to simplifications, for instance no longer would have useless options when selecting an acquisition equipment for an import. But this evolution would also allow us to design a finer control on the data a Shanoir user has access to.
+
+
+## Rights related to an equipment
+
+Today, an "importer" can display every dataset from the study he imports in, unless he hasn't the CAN_SEE_ALL right resulting him no being able to check the data he has imported himself. 
+ 
+To improve that we could have, as a default behaviour without CAN_SEE_ALL, that would allow a user to see only the datasets acquired with an equipment he is explicitely linked with.
+
+The impact on the UI would be an optional list of equipements to set in the user edit page.
+The impact on the backend model would be the creation of a n/n relationship between User and AcquisitionEquipment. That's a "cross microservices" relationship as User and AcquisitionEquipment are not in the same microservice. The implementaion would take the relationship between User and Study as an exemple.
+
+
+## Rights on hardware for experts
+
+The question is : should expert users be allowed to create centers, coils, equipments, etc or should it be restricted to administrators ?
+Today they can, but it seems to have led to inconsistencies in the data due to unaware experts.
+
+
+# Technical specifications
+
+## Old data model
+
+```
+                                            Center     NiftiConverter
+                                               (1)     (1)
+                                                |       |
+                                                |       |
+                                               (*)     (*)
+                     Study (1) ------------ (*) StudyCard (*) AcquisitionEquipment
+                                               (1)     (1)
+                                                |       |
+                                                |       |
+-----------------------                        (*)     (*) 
+| StudyCardAssignment | (*) ----- (1) StudyCardRule    StudyCardElement (1) --- (*) StudyCardDicomCondition
+-----------------------                  (1)                                                (*)
+|- id                 |                   |                                                  |
+|- className          |                   |                                                  |
+|- field              |                  (*)                                                 |
+|- fieldClassName     |         ----------------------                                      (1)
+|- value              |         | StudyCardCondition | (*) ----------------------- (1) ComparisonSign
+-----------------------         ----------------------
+                                |- id                |
+                                |- dicomTag          |
+                                |- dicomValue        |
+                                ----------------------
+```
+
+## Evolutions
+
+* StudyCardElement and StudyCardDicomCondition were not used and seem useless. They will be removed.
+* The link with center may be useless as well, as the center is linked through AcquisitionEquipment.
+* The comparison sign can be stored as a simple integer, like any other enum in Shanoir NG. We will call it 'operation'.
+* StudyCardAssignment 'className' and 'fieldClassName' may be there to resolve Java reflection difficulties, hopefully we will get rid of them.
+
+## New data model
+```
+                                    NiftiConverter
+                                         (1)
+                                          |
+                                          |
+                                         (*)
+           Study (1) ------------ (*) StudyCard (*) AcquisitionEquipment
+                                         (1)  
+                                          |    
+                                          |  
+-----------------------                  (*) 
+| StudyCardAssignment | (*) ----- (1) StudyCardRule    
+-----------------------                  (1)                                                
+|- id                 |                   |                                                  
+|- field              |                   |                                                  
+|- value              |                  (*)                                             
+-----------------------         ----------------------                                     
+                                | StudyCardCondition |
+                                ----------------------
+                                |- id                |
+                                |- dicomTag          |
+                                |- dicomValue        |
+                                |- operation         |
+                                ----------------------
+```
+## Migration script
+
+* Just copy the remaining fields, the other ones are not needed.
+* The comparison sign is now an enum but the ids are the same. So now its not a fk but a simple number, just copy it into 'StudyCardCondition.operation'.
