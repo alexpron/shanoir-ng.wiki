@@ -138,7 +138,7 @@ Today they can, but it seems to have led to inconsistencies in the data due to u
                                                 |       |
                                                 |       |
                                                (*)     (*)
-                     Study (1) ------------ (*) StudyCard (*) AcquisitionEquipment
+                     Study (1) ------------ (*) StudyCard (*) ------------ (1) AcquisitionEquipment
                                                (1)     (1)
                                                 |       |
                                                 |       |
@@ -171,7 +171,7 @@ Today they can, but it seems to have led to inconsistencies in the data due to u
                                           |
                                           |
                                          (*)
-           Study (1) ------------ (*) StudyCard (*) AcquisitionEquipment
+           Study (1) ------------ (*) StudyCard (*) ------------ (1) AcquisitionEquipment
                                          (1)  
                                           |    
                                           |  
