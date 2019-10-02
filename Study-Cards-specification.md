@@ -43,34 +43,26 @@ The CT modality must be implemented.
 
 One flaw of the former study cards system is that the enrichment cannot be reversed. The advantage of reversible study cards is the possibility of editing the study card on any time of the study lifetime.
 
-In the UI, the re-apply functionalities could be accessible through the study card page.
-In the backend, two solution must be examinate :
+* In the UI, the re-apply functionalities could be accessible through the study card page.
+* In the backend,
+    - the dataset entity would have two metadata dependencies : originalMetadata and updatedMetadata. A downloaded or displayed dataset should then shows the updated metadata.
+    - a StudyCard dependency must be added to DatasetAcquisition so we know where to re-apply a study card.
 
-1 - The dataset entity would have two metadata dependencies : originalMetadata and updatedMetadata. A downloaded or displayed dataset should then shows the updated metadata. This implementation has already been started.
+## Apply study cards on pre-migration data
 
-* Pros : 
-    - Updated metadata can be immediately fetched
-* Cons :
-    - How can we know on wich dataset we want to re-apply an updated study card ? Even if we link a dataset to the last applied study card, we wouldn't know if the study card has been updated since application. I think it will end up in re-applying the study card on the entire study at each study card update.
-    - Do we really need to fetch the updated metadata this quickely ? I see two cases of a user getting dataset metadata :
-        1 - He displays a dataset details in Shanoir : not very costly to apply a study card for one dataset?
-        2 - He downloads many datasets in one batch : it is not a problem if it takes more time, as the user already expects to wait here.
+As the former model does not store which study card was applied to a given acquisition, the re-apply functionality will not be available for datasets imported before the migration to the new version.
 
-2 - The dataset have only one metadata dependency and study cards are applied everytime metadata are needed.
-
-* Pros :
-    - Model simplification
-    - No need to re-compute datasets at each studycard update
-* Cons :
-    - Need to apply studycards at each :
-        - Single dataset metadata display in front-end
-        - Asynchronous dataset mass download
+However, a future feature will allow an administrator to select a list of acquisitions and apply a study card to all of them.
 
 ## Copy a rule
 
 The rule copy functionality is clumsy : all the study card rules of the database are listed in a single dropdown list.
 We should limit it to the study's rules.
 
+## Mandatory MrDatasetNature
+
+For datasets to be compatible with BIDS, all study cards must implement a rule for setting MrDatasetNature.
+That rule could be mandatory to implement in the shanoir front or there could be a warning saying the study card is not BIDS compatible until you set that kind of rule.
 
 ## Enrichable dataset metadata
 
