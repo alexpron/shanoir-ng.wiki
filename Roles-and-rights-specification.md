@@ -43,36 +43,35 @@ We assume that an ADMIN has every right (except editing datasets)
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |      STUDY       | Create            | ✗                                        | ✔                                          |
 | (incl. protocol) | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           |
-|||||
+|                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |     DATASET      | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           | 
-|||||
+|                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL or only names                  |
 |     SUBJECT      | Create            | CAN_IMPORT                               | CAN_IMPORT                                 |
 |   EXAMINATION    | Edit              | ✗                                        | ✗                                          |
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
-|||||
+|                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |  SUBJECT-STUDY   | Create            | CAN_IMPORT                               | CAN_IMPORT \|\| CAN_ADMINISTRATE           |
 |                  | Edit              | CAN_IMPORT                               | CAN_IMPORT \|\| CAN_ADMINISTRATE           |
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
-|||||
+|                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
 |    equipment     | Create            | ✗                                        | ✔                                          |
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
-|||||
-|                  | View details      | ✔                                        | CAN_SEE_ALL (linked study)                 |
-|   STUDY CARDS    | Create            | ✗                                        | ✔                                          |
-|                  | Edit / Delete     | ✗                                        | ✔                                          |
-|||||
+|                  |                   |                                          |                                            |
+|                  | View details      | ✔                                        | CAN_SEE_ALL                                |
+|   STUDY CARDS    | Create            | ✗                                        | CAN_ADMINISTRATE                           |
+|                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           |
+|                  |                   |                                          |                                            |
 |     IMPORT       | Import            | CAN_IMPORT                               | CAN_IMPORT                                 |
-|||||
+|                  |                   |                                          |                                            |
 |                  | View              | Only names                               | Only names                                 |
 |      USERS       | Create / Delete   | ✗                                        | ✗                                          |
 |                  | Edit              | Only me - Only email / name / pwd        | Only me - Only email / name / pwd          |
 |                  | Approve / Refuse  | ✗                                        | ✗                                          |
-|||||
+|                  |                   |                                          |                                            |
 | NIFTI CONVERTER  | View              | ✔                                        | ✔                                          |
-|||||
