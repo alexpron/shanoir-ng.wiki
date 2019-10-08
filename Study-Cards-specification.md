@@ -155,14 +155,15 @@ Today they can, but it seems to have led to inconsistencies in the data due to u
 * The link with center may be useless as well, as the center is linked through AcquisitionEquipment.
 * The comparison sign can be stored as a simple integer, like any other enum in Shanoir NG. We will call it 'operation'.
 * StudyCardAssignment 'className' and 'fieldClassName' may be there to resolve Java reflection difficulties, hopefully we will get rid of them.
+* DatasetAcquisition has a new StudyCard dependency.
 
 ## New data model
 ```
-                                    NiftiConverter
-                                         (1)
-                                          |
-                                          |
-                                         (*)
+                          NiftiConverter      DatasetAcquisition
+                                     (1)      (*)
+                                      |        |
+                                      |        |
+                                     (*)      (1)
            Study (1) ------------ (*) StudyCard (*) ------------ (1) AcquisitionEquipment
                                          (1)  
                                           |    
@@ -185,4 +186,5 @@ Today they can, but it seems to have led to inconsistencies in the data due to u
 ## Migration script
 
 * Just copy the remaining fields, the other ones are not needed.
+* DatasetAcquisition.studyCard will be null on migration.
 * The comparison sign is now an enum but the ids are the same. So now its not a fk but a simple number, just copy it into 'StudyCardCondition.operation'.
