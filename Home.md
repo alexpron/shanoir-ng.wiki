@@ -9,8 +9,7 @@ Some additional documentations can be found in /shanoir-ng/docs folder.
 We will soon link these extra documentations to this wiki.
 
 ## Project management
-* [Roadmap: ZenHub installation](https://github.com/fli-iam/shanoir-ng/wiki/zenhub-installation)
-* [Development sprints](https://github.com/fli-iam/shanoir-ng/wiki/Sprints)
+see ZenHub
 
 ## Deployment and installation (administration)
 What do I have to do to install Shanoir-NG on a new server?
