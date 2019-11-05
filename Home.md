@@ -55,6 +55,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Microservices
 * [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
+* [How to add a new micro-service](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-microservice-to-shanoir-ng)
 
 ### ShanoirUploader
 * [v6.0 - Release notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-6-0-Release-Notes)
