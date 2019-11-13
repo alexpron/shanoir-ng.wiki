@@ -188,3 +188,43 @@ Today they can, but it seems to have led to inconsistencies in the data due to u
 * Just copy the remaining fields, the other ones are not needed.
 * DatasetAcquisition.studyCard will be null on migration.
 * The comparison sign is now an enum but the ids are the same. So now its not a fk but a simple number, just copy it into 'StudyCardCondition.operation'.
+
+## Alternate data model
+
+This would permit to manage complex condition expressions (with AND and OR).
+
+```
+                          NiftiConverter      DatasetAcquisition
+                                     (1)      (*)
+                                      |        |
+                                      |        |
+                                     (*)      (1)
+           Study (1) ------------ (*) StudyCard (*) ------------ (1) AcquisitionEquipment
+                                         (1)  
+                                          |    
+                                          |  
+-----------------------                  (*) 
+| StudyCardAssignment | (*) ----- (1) StudyCardRule    
+-----------------------                  (1)                                                
+|- id                 |                   |                                                  
+|- field              |                   |                                                  
+|- value              |                  (*)                                             
+-----------------------         ----------------------                                     
+                                | StudyCardCondition |
+                                ----------------------
+                                |- id                |
+                                |- dicomTag          |
+                                |- dicomValue        |
+                                |- operation         |
+                                ----------------------
+                                     (0-1)|
+                                          |        ----------------
+                                          |       |                |
+                                       (1)|       |(*)             |
+                                      ----------------------       |
+                                      |   ConditionGroup   |       |
+                                      ----------------------       |
+                                      | - id               |-------
+                                      | - groupType        |
+                                      -----------------------
+```
