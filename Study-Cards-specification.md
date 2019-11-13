@@ -226,5 +226,6 @@ This would permit to manage complex condition expressions (with AND and OR).
                                       ----------------------       |
                                       | - id               |-------
                                       | - groupType        |
-                                      -----------------------
+                                      | - reverse          |
+                                      ----------------------
 ```
