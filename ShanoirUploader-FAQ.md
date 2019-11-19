@@ -103,7 +103,7 @@ In the su.log the following can be found:
 **Solution:** ShUp has maybe been started with Webstart, what is not supported anymore.
 
 ***
-## ShUp does not start up (v5.2)
+## ShUp upload does not work, exception during startup, but credentials are correct (v5.2)
 In the su.log the following can be found:
 
 -- Error: URL ShanoirUploaderService is not correct (exception)
