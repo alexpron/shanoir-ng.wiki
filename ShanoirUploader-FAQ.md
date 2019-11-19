@@ -88,3 +88,16 @@ Caused by: java.io.IOException: error=13, Permission denied
 I am wondering how this can work in an environment with dynamic IP address, so I think host names should be used.
 E.g. when the AET in the PACS is configured for wifi-laptop-nantes.chu-xxx.fr and the same host name is in the
 dicom_server.properties it could work as well. This could be possible depending on each PACS or maybe all of them..
+
+***
+## ShUp does not start up (v5.2)
+In the su.log the following can be found:
+
+2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [88] DicomServer properties successfully initialized.
+2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [90] ShanoirServer properties successfully initialized.
+2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [92] Auto Import properties successfully initialized.
+2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [94] Shanoir Uploader properties successfully initialized.
+2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [96] Shanoir Uploader proxy properties successfully initialized.
+2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [103] Language properties successfully initialized.
+
+Solution: ShUp has maybe been started with Webstart, what is not supported anymore.
