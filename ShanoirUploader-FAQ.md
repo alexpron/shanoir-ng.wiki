@@ -101,3 +101,11 @@ In the su.log the following can be found:
 2019-11-06 15:43:11 INFO  [org.shanoir.uploader.action.init.InitialStartupState] [103] Language properties successfully initialized.
 
 Solution: ShUp has maybe been started with Webstart, what is not supported anymore.
+
+***
+## ShUp does not start up (v5.2)
+In the su.log the following can be found:
+
+-- Error: URL ShanoirUploaderService is not correct (exception)
+
+Solution: shanoir.server.upload.service.qname.local.part=UploadFileService (remove "2" at the end)
