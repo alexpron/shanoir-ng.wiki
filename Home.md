@@ -17,6 +17,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
 
 ## Developer documentation
+### Architecture (Macro + Micro)
+* [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
+
 ### Setup your development environment
 * [Installations: Git Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 * [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
