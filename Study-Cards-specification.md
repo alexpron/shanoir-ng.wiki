@@ -68,31 +68,31 @@ For datasets to be compatible with BIDS, all study cards must implement a rule f
 That rule could be mandatory to implement in the shanoir front or there could be a warning saying the study card is not BIDS compatible until you set that kind of rule.
 
 ## Enrichable dataset metadata
-(OLD list + Elise's comments)
 
-* :purple_heart: **Dataset modality type** : Actuellement seuls les équipements MR et PET sont définis. Voir à raccorder tout ça : laisser CT pour les CT déclarés en tant que MR? Quid de EEG, MEG et SPECT? A ma connaissance les seuls EEG importés viennent de chez nous et le sont en tant qu'extra data.
-* :broken_heart: **Cardinality of related subjects** : Pas de connaissance d'utilisation de multiple subject. Un import DICOM = un sujet. Les éventuels templates sont en nifti.
-* :green_heart: **Protocol name** : A garder
-* :purple_heart: **Protocol comment** : Revoir définition Ontologie
-* :green_heart: **Transmitting coil** : A garder (mais permettre de déclarer les coils dans Shanoir old)
-* :green_heart: **Receiving coil** : A garder (mais permettre de déclarer les coils dans Shanoir old)
-* :green_heart: **Explored entity** : Peu utilisé. Redondant avec MR sequence application.
-* :green_heart: **Acquisition contrast** : A garder
-* :green_heart: **MR sequence application** : A garder (plus précis que Explored Entity).
-* :broken_heart: **MR dataset nature** : Pas sur que ce soit très utile - Information sur l'agent de contraste en plus de Acquisition contrast et MR sequence application
-* :green_heart: **MR sequence physics** : Ca dit vraiment quelle séquence a été faite et on peut récupérer l'information dans les champs DICOMs (0018,0020 pour tous les constructeurs, 0018, 0024 en langage Siemens) mais ca parle seulement aux MR Physics et quelque radiologues/chercheurs je pense
-* :broken_heart: **MR Sequence k-space fill** : Pas utile aujourd'hui
-* :purple_heart: **Processed dataset type** : Revoir définition Ontologie - Tout est reconstruit aujourd'hui pour moi
-* :green_heart: **New name for the dataset** : A utiliser davantage pour harmoniser le nommage d'un site à l'autre (e.g. 3D T1, 3D T1 MPRAGE, 3D T1 NEURONAV, sont tous des 3D T1)
-* :green_heart: **Dataset comment** : Pas trop utilisé
-* :purple_heart: **MR sequence name** : Revoir définition Ontologie
-* :purple_heart: **Contrast agent** : Liste des agents de contraste à mettre à jour. Ou bien se contenter d'un oui/non.
-* :broken_heart: **Magnetization transfer** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - information non contenue dans les champs DICOMs par contre
-* :broken_heart: **Parallel acquisition** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - information contenue dans les champs DICOMs 0051,1011 pour Siemens (p2)
-* :broken_heart: **Slice orientation at acquisition** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études via Shanoir - contenu dans series description le plus souvent
-* :broken_heart: **Axis orientation at acquisition** : Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - risque d'erreur d'indexation si dans la study card car non vérifiable
-* :broken_heart: **Slice order** : Pas utile aujourd'hui
-
+| Field                              | OLD -> NG  | NG filename                | Elise's comment                                                                         |
+|------------------------------------|------------|----------------------------|-----------------------------------------------------------------------------------------|
+| Dataset modality type              | :question: | DatasetMetadata            | Actuellement seuls les équipements MR et PET sont définis. Voir à raccorder tout ça : laisser CT pour les CT déclarés en tant que MR? Quid de EEG, MEG et SPECT? A ma connaissance les seuls EEG importés viennent de chez nous et le sont en tant qu'extra data. |
+| Cardinality of related subjects    | :skull:    |                            | Pas de connaissance d'utilisation de multiple subject. Un import DICOM = un sujet. Les éventuels templates sont en nifti. |
+| Protocol name                      | :star:     | MrProtocolMetadata         | A garder                                                                                |
+| Protocol comment                   | :question: | none                       | Revoir définition Ontologie                                                             |
+| Transmitting coil                  | :star:     | MrProtocolMetadata         | A garder (mais permettre de déclarer les coils dans Shanoir old)                        |
+| Receiving coil                     | :star:     | MrProtocolMetadata         | A garder (mais permettre de déclarer les coils dans Shanoir old)                        |
+| Explored entity                    | :star:     | DatasetMetadata            | Peu utilisé. Redondant avec MR sequence application.                                    |
+| Acquisition contrast               | :star:     | MrProtocolMetadata         | A garder                                                                                |
+| MR sequence application            | :star:     | MrProtocolSCMetadata       | A garder (plus précis que Explored Entity).                                             |
+| MR dataset nature                  | :skull:    |                            | Pas sur que ce soit très utile - Information sur l'agent de contraste en plus de Acquisition contrast et MR sequence application |
+| MR sequence physics                | :star:     | MrProtocolSCMetadata       | Ca dit vraiment quelle séquence a été faite et on peut récupérer l'information dans les champs DICOMs (0018,0020 pour tous les constructeurs, 0018, 0024 en langage Siemens) mais ca parle seulement aux MR Physics et quelque radiologues/chercheurs je pense |
+| MR Sequence k-space fill           | :skull:    |                            | Pas utile aujourd'hui                                                                   |
+| Processed dataset type             | :question: | MrProtocolMetadata         | Revoir définition Ontologie - Tout est reconstruit aujourd'hui pour moi                 |
+| New name for the dataset           | :star:     | DatasetMetadata            | A utiliser davantage pour harmoniser le nommage d'un site à l'autre (e.g. 3D T1, 3D T1 MPRAGE, 3D T1 NEURONAV, sont tous des 3D T1) |
+| Dataset comment                    | :star:     | DatasetMetadata            | Pas trop utilisé                                                                        |
+| MR sequence name                   | :question: | MrProtocolMetadata         | Revoir définition Ontologie                                                             |
+| Contrast agent (contrastAgentUsed) | :question: | MrProtocolMetadata         | Liste des agents de contraste à mettre à jour. Ou bien se contenter d'un oui/non.       |
+| Magnetization transfer             | :skull:    |                            | Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - information non contenue dans les champs DICOMs par contre |
+| Parallel acquisition               | :skull:    |                            | Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - information contenue dans les champs DICOMs 0051,1011 pour Siemens (p2) |
+| Slice orientation at acquisition   | :skull:    |                            | Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études via Shanoir - contenu dans series description le plus souvent |
+| Axis orientation at acquisition    | :skull:    |                            | Pas utile aujourd'hui - je ne vois pas pourquoi on ferait une requete là dessus à travers plusieurs études - risque d'erreur d'indexation si dans la study card car non vérifiable |
+| Slice order                        | :skull:    |                            | Pas utile aujourd'hui                                                                   |
 
 ## Model imperfection : Study / Center / AcquisitionEquipment
 
