@@ -10,8 +10,9 @@ This page details the format.
 
 # Subject
 BIDS: participants.tsv (will list all patients and their relevant data, hash values etc.)
-participants.tsv:
-participant_id	sex	"birth date"	age	hashs... 
+
+**participant_id sex birth_date age hashs...**
+
 sub-0d2047861c37b5883cf6cb546ff2436808fbd708b63cb45b9c8b49ae62c7230b	M	25 23423...
 (sub-xxx contains the subjectIdentifier)
 
