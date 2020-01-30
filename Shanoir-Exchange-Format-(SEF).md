@@ -11,11 +11,11 @@ This page details the format.
 # Subject
 BIDS: participants.tsv (will list all patients and their relevant data, hash values etc.)
 
-**participant_id sex birth_date age hashs...**
+**participant_id common_name sex birth_date age languageHemisphericDominance manualHemisphericDominance imagedObjectCategory personal_comments hashs...**
 
 sub-0d2047861c37b5883cf6cb546ff2436808fbd708b63cb45b9c8b49ae62c7230b	M	25 23423...
 
-(sub-xxx contains the subjectIdentifier)
+(sub-xxx contains the subjectIdentifier == hash generated with pseudonymus or algo Neurinfo)
 
 All these infos go into that file coming from ShUp:
 * patientBirthDate 01/01/2011
