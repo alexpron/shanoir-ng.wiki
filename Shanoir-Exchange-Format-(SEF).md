@@ -54,3 +54,5 @@ We can add a mandatory field with the CODE/HASH/NAME of the study we are working
 
 # Dataset
 All datas are more or less in the data we are importing/exporting.
+One question remains: How to split one file (DICOM) in multiple datasets (in case of multiple datasets for one examination) => Export and import
+Also, if we have a DICOM file in entry, we have to convert it to nifti when exporting.
