@@ -8,6 +8,9 @@ separate library to be used by ShanoirUploader and Shanoir servers in the future
 
 This page details the format.
 
+In a general manner, we could add a "CODE"/hash attribute for every entity, different from ID but still unique for every entity (at least inside a study) to define them. (could be the name ?)
+As we do this, the user doesn't have to know the ID of the subject/center/study/[...] which can differ and can be generated automatically.
+
 # Subject
 BIDS: participants.tsv (will list all patients and their relevant data, hash values etc.)
 
@@ -29,3 +32,25 @@ All these infos go into that file coming from ShUp:
 * birthNameHash2 345...
 * birthNameHash3 345...
 * birthDateHash 345...
+
+# Examination
+
+Quite some informations are missing in BIDS format to be able to export/import an examination.
+We can add a "examination_description.json" file with following informations:
+- Center (CODE)
+- Examination_Date
+- Comment
+- Subject_weight
+- Link_to_other_files[]
+- (+ potentially pre-clinical fields to be defined)
+
+# Study
+We also need to add information about which study we are working on.
+Use dataset_description.json
+We can add a mandatory field with the CODE/HASH/NAME of the study we are working on.
+
+# StudyCard
+?
+
+# Dataset
+All datas are more or less in the data we are importing/exporting.
