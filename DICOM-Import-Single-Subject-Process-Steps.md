@@ -1,4 +1,4 @@
-# Import Steps Overview
+# DICOM Import Single-Subject Steps Overview
 ## A. Import preparation
 1. Init import
 2. Data provisioning
