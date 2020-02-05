@@ -3,6 +3,8 @@
 ShanoirUploader imports data into a Shanoir server. It is a desktop client based on Java and Java Swing.
 Auto-import means, that only ShUp is used to finish data imports. No need to open the Web GUI to finish an import.
 
+## A. Import Preparation
+
 ShanoirUploader currently supports only DICOM imports, with 2 import types: From PACS and From folder with DICOMDIR.
 The selection of the DICOM series in the tree view, for the import into Shanoir server, is either started by the user
 with its queries to the PACS or with the selection of a folder, which contains a DICOMDIR on the disk.
@@ -26,7 +28,9 @@ ShUp then (DownloadOrCopyActionListener + DownloadOrCopyRunnable):
 - study instance UID, description and date
 - list of series objects
 
-If the download or copy is finished a new line is added to the table in second tab: Current downloads/uploads.
+If the download or copy is finished a new line is added to the table in second tab: Imports.
+
+## B. Import
 
 User can now open the import dialog (ImportStartActionListener):
 1. The user is logged in again into the server (check if already logged in, in case session closed)
