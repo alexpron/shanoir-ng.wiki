@@ -1,4 +1,4 @@
-# Overview
+# Import Steps Overview
 ## A. Import preparation
 1. Init import
 2. Data provisioning
@@ -32,14 +32,16 @@ Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
 5. ExaminationId (== study DICOM)
 6. ConverterId (not necessary if StudyCardId is linked to one specific converter)
 
-
 ## C. Mass data import
 Mass data import in this context means importing multiple patients (DICOM) with multiple studies (DICOM)
 and multiple series (DICOM) on using the same study and studycard.
 For mass data import the studycard compatibility will have to be checked on each serie of the import.
 
+# Import step: A.2. Data provisioning
+## 2.1 ShanoirUploader
 
-# 3. Check studycard compatibility
+
+# Import step: A.3. Check studycard compatibility
 For all imports of DICOM files (imports with ShanoirUploader, from PACS or from ZIP, or imports with the Web GUI, from PACS or from ZIP) the compatibility of the StudyCard has to be assured/checked.
 
 **3 information sources/models** give us the base to calculate that compatibility:
@@ -82,7 +84,7 @@ If one of the fields is not present in the dicom files, the user will directly s
 
 How does this impact on mass data imports, e.g. 5 patients import?
 
-# 5. Check subject existance
+# Import step: A.5. Check subject existance
 While importing DICOM files for one or multiple patients, Shanoir-NG checks, if the currently
 importing patient is already contained in the database or not. For this reason a hash value
 is calculated, called **subjectIdentifier**. Two algorithms are currently used to calculate hash
@@ -128,7 +130,7 @@ In case of Hash 2, this check is not regularly done.
 -1- assuming that an error has been made while creating the DICOM files, but the
 importing user knows it better
 
-# 6. Create entities (subject, rel_subject_study, examination)
+# Import step: A.6. Create entities (subject, rel_subject_study, examination)
 To prepare the import some entities are created, that are required for the actual import to work.
 ## 6.1 Create subject
 Each subject in Shanoir-NG has a common name, that is unique and used to find and store a subject.
@@ -147,7 +149,7 @@ e.g. "001" if centerId == 1 or e.g. "012" if centerId == 12. On using this strin
 of one study are searched in the db and the subject with the highest number for the subjectId
 is selected. Then this number, e.g. "0001" is counted up to -> 0010002 and used as common name.
 
-# 7. Anonymization
+# Import step: A.7. Anonymization
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
 We took the decision to use an Excel file, that it could be seen, extended and edited easily by everybody.
