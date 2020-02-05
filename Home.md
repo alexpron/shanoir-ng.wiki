@@ -38,7 +38,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Imports and exports
 * [Imports overview tables](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
-* [DICOM import process steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-import-process-steps)
+* [DICOM Import Single-Subject Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Single-Subject-Process-Steps)
 
 ### Solr search
 * [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
