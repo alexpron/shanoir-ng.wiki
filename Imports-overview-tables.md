@@ -1,4 +1,14 @@
-# DICOM/Bruker imports:
+# Import file formats
+1. DICOM (raw or anonymised) + DICOM Enhanced: MR, PET
+2. NIfTI (1. + 2.)
+3. Analyze
+4. Spectrography
+5. Extra data (simple files): like .pdf, .doc, .txt, etc.
+6. EEG specific formats: European data format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
+7. BIDS
+
+# Import types
+## DICOM/Bruker
 | No.| Tool              | Type         | Format  | Input                                   | Comment         |
 |----| ----------------- | ------------ | ------- | --------------------------------------- | ----------------|
 | 1. | Web GUI (Angular) | From file    |  DICOM  | ZIP with DICOMDIR                       ||
