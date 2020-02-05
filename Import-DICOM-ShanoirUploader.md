@@ -15,8 +15,11 @@ ShUp then (DownloadOrCopyActionListener + DownloadOrCopyRunnable):
 1. Reads and validates values from GUI, entered by user
 2. Generates subject identifier and hash values (two modes: pseudonymus or not)
 3. Downloads from PACS or copies from CD/DVD and writes upload-job.xml + nominative-data-job.xml (DownloadOrCopyRunnable)
+
 3.1 Download or copy
+
 3.2 Reads for each serie the equipment infos, necessary for StudyCard compatibility check
+
 3.3 Writes into upload-job.xml:
 - subject identifier, patient birth date (first day of year, conversion happens here), patient sex
 - 10 hash values for pseudonymus mode or not
