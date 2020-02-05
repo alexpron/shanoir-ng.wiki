@@ -36,8 +36,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Shanoir-NG Workflow based on forking workflow: The steps to follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
 
 ### Imports and exports
-* [Imports overview tables](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
-* [DICOM Import Single-Subject Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Single-Subject-Process-Steps)
+* [Imports overview](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
+* [Import DICOM Single-Subject Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Single-Subject-Process-Steps)
+* [Import DICOM ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/Import-DICOM-ShanoirUploader)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
 
 ### Solr search
