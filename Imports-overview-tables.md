@@ -1,5 +1,5 @@
 # Import file formats
-1. DICOM (raw or anonymised) + DICOM Enhanced: MR, PET
+1. DICOM (raw or anonymised) + DICOM Enhanced: MR, CT, PET
 2. NIfTI (1. + 2.)
 3. Analyze
 4. Spectrography
