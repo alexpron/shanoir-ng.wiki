@@ -37,6 +37,7 @@ All these infos go into that file coming from ShUp:
 
 Quite some informations are missing in BIDS format to be able to export/import an examination.
 We can add a "examination_description.json" file with following informations:
+EDIT: could be scans file enriched with specific field https://bids-specification.readthedocs.io/en/latest/03-modality-agnostic-files.html#scans-file
 - Center (CODE)
 - Examination_Date
 - Comment
