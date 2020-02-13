@@ -68,6 +68,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [FAQ](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 * [Test scenarios](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Test-Scenarios)
 
+### ShanoirToolKit (ShanoirTK)
+* [Configure proxy](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirTK-configure-proxy)
+
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
