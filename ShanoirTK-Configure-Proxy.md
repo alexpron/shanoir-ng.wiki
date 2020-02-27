@@ -12,10 +12,17 @@ When calling for example downloadDataset (.sh or .bat) the variable **$JAVA_OPTS
 Alternatively you can modify individually each script, e.g. **downloadDataset.bat**:
  
 L80         set CP=%CP%;%SHANOIR_TK_HOME%\lib\%MAIN_JAR%
+
 L81
+
 L82         set JAVA_OPTS=%JAVA_OPTS% -Dhttps.proxyHost=proxy
+
 L83         set JAVA_OPTS=%JAVA_OPTS% -Dhttps.proxyPort=port
+
 L84         set JAVA_OPTS=%JAVA_OPTS% -Dhttps.proxyUser=login_proxy
+
 L85         set JAVA_OPTS=%JAVA_OPTS% -Dhttps.proxyPassword=password_proxy
+
 L86
+
 L87         "%JAVA%" %JAVA_OPTS% -cp "%CP%" %MAIN_CLASS% %ARGS%
