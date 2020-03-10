@@ -70,6 +70,7 @@ For the OFSEP project some changes have to be applied:
 - Change in **{user_dir}/.su_v6.0.1/general.properties** and save the file
   1) **mode.pseudonymus=true** (to activate the usage of pseudonymus)
   2) **mode.subject.common.name=auto-increment**
+- Copy folder of /pseudonymus into /.su_v6.0.x
 
 - Make an import with the version v6.0.x and verify, that everything runs well.
 
