@@ -127,9 +127,9 @@ import, that all credentials are valid, nevertheless what is in the DICOM files.
 
 * Hash 2 (not pseudonymus mode), resulting behaviour for each case (see -1-):
 1. Preselect creation of a new subject and allow selection of other subjects
-2. Preselect this subject and allow selection of other subjects
-3. Preselect this subject, add it to the current study and allow selection of other subjects
-4. Preselect this subject, add it to the current study and allow selection of other subjects
+2. Preselect this subject and allow selection/creation of other subjects/new subject
+3. Preselect this subject, add it to the current study and allow selection/creation of other subjects/new subject
+4. Preselect this subject, add it to the current study and allow selection/creation of other subjects/new subject
 
 In case of Hash 2, this check is not regularly done.
 -1- assuming that an error has been made while creating the DICOM files, but the
