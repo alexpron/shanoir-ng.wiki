@@ -128,7 +128,10 @@ import, that all credentials are valid, nevertheless what is in the DICOM files.
 
 * Hash 2 (not pseudonymus mode, Neurinfo), today behaviour for each case (see -1-):
 1. Case: User choses between creation of a new subject and selection of an existing subject
-2. +3. +4. Case: User choses between creation of a new subject and selection of an existing subject,
+2. Case: User choses between creation of a new subject and selection of an existing subject,
+but during creation he can not create the same subject twice, he is informed of the existing subject.
+The existing subject is NOT pre-selected, the user has to chose it (what is not so good).
+3. +4. Case: User choses between creation of a new subject and selection of an existing subject,
 but during creation he can not create the same subject twice, he is informed of the existing subject.
 The existing subject is NOT pre-selected, the user has to chose it (what is not so good).
 Attention: today Case 3.+4. force the user to errors: he can not select the existing subject
