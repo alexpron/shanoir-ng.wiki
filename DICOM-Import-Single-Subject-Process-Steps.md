@@ -108,11 +108,11 @@ is used, calculated in the previous step, called **subjectIdentifier**.
 The hash is used to search in the database, if a subject already
 exists with the same hash value/subjectIdentifier.
 
-| Case Number                  | 1.Case | 2.Case | 3.Case | 4.Case |
-| ---------------------------- | ------ | ------ | ------ | ------ |
-| Found with H1/2              | No     | Yes    | Yes    | Yes    |
-| In study selected for import | -      | Yes    | No     | No     |
-| User is member               | -      | Yes    | Yes    | No     |
+| Case Number                  | 1. Case | 2. Case | 3. Case | 4. Case |
+| ---------------------------- | ------- | ------- | ------- | ------- |
+| Found with H1/2              | No      | Yes     | Yes     | Yes     |
+| In study selected for import | -       | Yes     | No      | No      |
+| User is member               | -       | Yes     | Yes     | No      |
 
 Depending on the hash used, 1 or 2, the behaviour of Shanoir-NG is not the same. As Hash 1 is much
 more precise, two different behaviours are implemented for the four cases:
