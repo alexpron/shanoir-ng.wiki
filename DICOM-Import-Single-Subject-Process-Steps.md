@@ -97,7 +97,9 @@ For this hash an external software library called **pseudonymus** is required, w
 
 * Hash 2 (not pseudonymus mode, called single hash as well, Neurinfo)
 = SHA(firstName||lastName||birthDate) (isAnonymised=false)
+
 or
+
 = SHA(commonName||birthDate) (isAnonymised=true)
 String length: 14 chars.
 
