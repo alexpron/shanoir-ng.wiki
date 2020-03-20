@@ -108,7 +108,7 @@ is used, calculated in the previous step, called **subjectIdentifier**.
 The hash is used to search in the database, if a subject already
 exists with the same hash value/subjectIdentifier.
 
-| Case Number                  | Case 1 | Case 2 | Case 3 | Case 4 |
+| Case Number                  | 1.Case | 2.Case | 3.Case | 4.Case |
 | ---------------------------- | ------ | ------ | ------ | ------ |
 | Found with H1/2              | No     | Yes    | Yes    | Yes    |
 | In study selected for import | -      | Yes    | No     | No     |
@@ -118,17 +118,17 @@ Depending on the hash used, 1 or 2, the behaviour of Shanoir-NG is not the same.
 more precise, two different behaviours are implemented for the four cases:
 
 * Hash 1 (pseudonymus mode), today behaviour for each case:
-Case 1. Preselect creation of a new subject and block selection of other subjects
-Case 2. Preselect this subject and block selection of other subjects
-Case 3. Preselect this subject, add it to the current study and block selection of other subjects
-Case 4. Preselect this subject, add it to the current study and block selection of other subjects
+1. Case: Preselect creation of a new subject and block selection of other subjects
+2. Case: Preselect this subject and block selection of other subjects
+3. Case: Preselect this subject, add it to the current study and block selection of other subjects
+4. Case: Preselect this subject, add it to the current study and block selection of other subjects
 
 In the case of Hash 1 the importing users, normally using ShanoirUploader, verify before the
 import, that all credentials are valid, nevertheless what is in the DICOM files.
 
 * Hash 2 (not pseudonymus mode, Neurinfo), today behaviour for each case (see -1-):
-Case 1. User choses between creation of a new subject and selection of an existing subject
-Case 2+3+4. User choses between creation of a new subject and selection of an existing subject,
+1. Case: User choses between creation of a new subject and selection of an existing subject
+2. +3. +4. Case: User choses between creation of a new subject and selection of an existing subject,
 but during creation he can not create the same subject twice, he is informed of the existing subject
 
 In the case of Hash 2 the importing users, normally using the WebGUI, verify before the
