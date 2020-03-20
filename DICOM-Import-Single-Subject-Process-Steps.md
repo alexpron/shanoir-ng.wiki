@@ -90,17 +90,14 @@ This hash does not allow to find back a subject (one-way-hash), but does allow t
 Two algorithms are currently used to calculate hash values of different lengths:
 
 * Hash 1 (pseudonymus mode, called double hash as well)
-= SHA256(hashP1(firstName)||hashP1(birthName)||hashP1(birthDate))
+**= SHA256(hashP1(firstName)||hashP1(birthName)||hashP(birthDate))**
 Where «SHA256» is the standard hash function of the family SHA-2, that produces a hash of 256 bits,
 «hashP1» is the first hash of Pseudonymus, and «||» means concatenation. String length: 64 chars.
 For this hash an external software library called **pseudonymus** is required, where OFSEP is the owner.
 
 * Hash 2 (not pseudonymus mode, called single hash as well, Neurinfo)
-= SHA(firstName||lastName||birthDate) (isAnonymised=false)
-
-or
-
-= SHA(commonName||birthDate) (isAnonymised=true)
+= **SHA(firstName||lastName||birthDate)** (isAnonymised=false)
+or = **SHA(commonName||birthDate)** (isAnonymised=true)
 String length: 14 chars.
 
 # Import step: A.5. Check subject existance
@@ -130,11 +127,12 @@ In the case of Hash 1 the importing users, normally using ShanoirUploader, verif
 import, that all credentials are valid, nevertheless what is in the DICOM files.
 
 * Hash 2 (not pseudonymus mode, Neurinfo), today behaviour for each case (see -1-):
-Case 1. User choses between creation of a new subject and selection of existing subjects
-Case 2+3+4. User choses between creation of a new subject and selection of existing subjects,
+Case 1. User choses between creation of a new subject and selection of an existing subject
+Case 2+3+4. User choses between creation of a new subject and selection of an existing subject,
 but during creation he can not create the same subject twice, he is informed of the existing subject
 
-In case of Hash 2, this check is not regularly done.
+In the case of Hash 2 the importing users, normally using the WebGUI, verify before the
+import, that all credentials are valid, nevertheless what is in the DICOM files.
 -1- assuming that an error has been made while creating the DICOM files, but the
 importing user knows it better
 
