@@ -1,8 +1,13 @@
 # Overview
+
+We assume here that one import is done for one specific study, not cross-study.
+
 ## A. Import preparation
 1. Modality Selection
 2. Series Selection
-3. Check studycard compatibility
+3. Data Download/Copy
+4. Preview Images
+5. Check studycard compatibility
 * Get list of studies and studycards for user
 * Read values from first DICOM file of each serie
 * Compare values from studycard with DICOM file values
@@ -62,7 +67,20 @@ PACS queries are done using PatientRootLevel or StudyRootLevel.
 The current implementation allows only the selection of multiple series of one patient, not multi-patient data.
 We will think about how to manage multi-patient data.
 
-# Import step: A.3. Check studycard compatibility
+# Import step: A.3. Data Download/Copy
+In this step, in the case of the import from a PACS, Shanoir-NG actually downloads the images from the PACS,
+as before an access to the images is not given as they have not been downloaded, neither to ShUp nor to the
+Shanoir-NG server. In case of the import from folder, only the images of the selected series are copied from
+the CD/DVD/folder for further processing. One folder for each serie is created on the disk in a folder called
+tmp_folder_for_this_import/SERIES/{serieId}/ dicom files.
+
+# Import step: A.4. Preview Images
+This step will be implemented in the future. An images preview will be unified and only be possible after the
+images have been downloaded/copied before. Today in the Web GUI the preview is possible for folder/zip file
+imports, but not for PACS imports, what is strange, but logic as the PACS images have not been downloaded before.
+ShUp today does not allow images preview, users can use the PACS interface for this purpose.
+
+# Import step: A.5. Check studycard compatibility
 For all imports of DICOM files (imports with ShanoirUploader, from PACS or from ZIP, or imports with the Web GUI, from PACS or from ZIP) the compatibility of the StudyCard has to be assured/checked.
 
 **3 information sources/models** give us the base to calculate that compatibility:
