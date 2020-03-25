@@ -204,6 +204,8 @@ of one study are searched in the db and the subject with the highest number for 
 is selected. Then this number, e.g. "0001" is counted up to -> 0010002 and used as common name.
 
 # Import step: A.7. Anonymization
+@TODO: each study will require a configuration of an anonymization profile to be used.
+
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
 anonymises DICOM tags according to the Excel file: **/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx**.
 We took the decision to use an Excel file, that it could be seen, extended and edited easily by everybody.
