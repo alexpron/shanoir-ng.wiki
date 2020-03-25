@@ -1,6 +1,8 @@
 # Overview
 
 We assume here that one import is done for one specific study, not cross-study.
+We assume that only one study card is used for multi-patient import, what means
+the list of patients to import come all from the same machine -> same study card.
 
 ## A. Import preparation
 1. Modality Selection
