@@ -16,7 +16,6 @@ the list of patients to import come all from the same machine -> same study card
 9. Anonymization
 
 ## B. Import
-Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
 1. Translate instances to images and read infos from first dicom file of each serie
 2. Calculate datasets from DICOM series (images -> datasets)
 3. Conversion DICOM to NIfTI (datasets)
