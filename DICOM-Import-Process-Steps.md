@@ -1,6 +1,6 @@
 # Overview
 ## A. Import preparation
-1. Init import
+1. Modality selection
 2. Data provisioning
 * Query PACS, Select Series and Download from PACS (ShUp + Web GUI)
 * Open DICOM folder (ShUp) or upload DICOM ZIP (Web GUI), Select Series and Copy (ShUp)
@@ -36,6 +36,23 @@ Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
 Mass data import in this context means importing multiple patients (DICOM) with multiple studies (DICOM)
 and multiple series (DICOM) on using the same study and studycard.
 For mass data import the studycard compatibility will have to be checked on each serie of the import.
+
+# Import step: A.1. Modality Selection
+The user can select a DICOM imaging modality for his current import.
+The following selections shall be possible in the future and are therefore prepared in the spec here:
+* All modalities (no restriction)
+* MR (default for the moment)
+* CT
+* PT
+* Spectroscopy
+The selection of a DICOM imaging modality filters, what series the user can select afterwards and
+what results are displayed to him. If MR is the default, only MR series will be searched in the PACS
+(DICOM Query with filter "MR") and displayed or only MR series will be shown when reading the DICOMDIR.
+All means no filter is applied and the user sees all results. Attention: in the daily life with all the
+data in a PACS this can be very time consuming, when searched without filter (so careful usage).
+
+The current implementations of ShanoirUploader or the Web GUI of Shanoir-NG do implicitly filter by MR,
+what will be changed in the near future to extend the usage of Shanoir-NG.
 
 # Import step: A.2. Data provisioning
 ## 2.1 ShanoirUploader
