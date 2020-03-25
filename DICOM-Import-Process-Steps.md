@@ -72,7 +72,8 @@ In this step, in the case of the import from a PACS, Shanoir-NG actually downloa
 as before an access to the images is not given as they have not been downloaded, neither to ShUp nor to the
 Shanoir-NG server. In case of the import from folder, only the images of the selected series are copied from
 the CD/DVD/folder for further processing. One folder for each serie is created on the disk in a folder called
-tmp_folder_for_this_import/SERIES/{serieId}/ dicom files.
+tmp_folder_for_this_import/SERIES/{serieId}/ dicom files. This shall be done by Shanoir Exchange Format (SEF)
+to /sourcedata/sub1-toto/SERIES/{serieId}/ dicom files.
 
 # Import step: A.4. Preview Images
 This step will be implemented in the future. An images preview will be unified and only be possible after the
