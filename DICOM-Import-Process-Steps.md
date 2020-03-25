@@ -8,13 +8,11 @@ We assume here that one import is done for one specific study, not cross-study.
 3. Data Download/Copy
 4. Preview Images
 5. Check studycard compatibility
-* Get list of studies and studycards for user
-* Read values from first DICOM file of each serie
-* Compare values from studycard with DICOM file values
-4. Calculate subjectIdentifier + hash values (pseudonymus mode or not)
-5. Check subject existance
-6. Create entities (subject, rel_subject_study, examination)
-7. Anonymization
+6. Calculate subjectIdentifier + hash values (pseudonymus mode or not)
+7. Check subject existance
+8. Create entities (subject, rel_subject_study, examination)
+9. Anonymization
+
 ## B. Import
 Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
 1. Calculate datasets from DICOM series
@@ -126,7 +124,7 @@ If one of the fields is not present in the dicom files, the user will directly s
 
 How does this impact on mass data imports, e.g. 5 patients import?
 
-# Import step: A.4. Calculate subjectIdentifier
+# Import step: A.6. Calculate subjectIdentifier
 During the import a hash value is calculated for each subject, called subjectIdentifier.
 This hash does not allow to find back a subject (one-way-hash), but does allow to identify the same subject.
 Two algorithms are currently used to calculate hash values of different lengths:
@@ -142,7 +140,7 @@ For this hash an external software library called **pseudonymus** is required, w
 or = **SHA(commonName||birthDate)** (isAnonymised=true)
 String length: 14 chars.
 
-# Import step: A.5. Check subject existance
+# Import step: A.7. Check subject existance
 While importing DICOM files for one or multiple patients, Shanoir-NG checks, if the currently
 importing patient is already contained in the database or not. For this reason a hash value
 is used, calculated in the previous step, called **subjectIdentifier**. 
@@ -184,7 +182,7 @@ import, that all credentials are valid, nevertheless what is in the DICOM files.
 -1- assuming that an error has been made while creating the DICOM files, but the
 importing user knows it better
 
-# Import step: A.6. Create entities (subject, rel_subject_study, examination)
+# Import step: A.8. Create entities (subject, rel_subject_study, examination)
 To prepare the import some entities are created, that are required for the actual import to work.
 ## 6.1 Create subject
 Each subject in Shanoir-NG has a common name, that is unique and used to find and store a subject.
@@ -203,7 +201,7 @@ e.g. "001" if centerId == 1 or e.g. "012" if centerId == 12. On using this strin
 of one study are searched in the db and the subject with the highest number for the subjectId
 is selected. Then this number, e.g. "0001" is counted up to -> 0010002 and used as common name.
 
-# Import step: A.7. Anonymization
+# Import step: A.9. Anonymization
 @TODO: each study will require a configuration of an anonymization profile to be used.
 
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
