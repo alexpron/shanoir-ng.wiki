@@ -1,10 +1,7 @@
 # Overview
 ## A. Import preparation
-1. Modality selection
-2. Data provisioning
-* Query PACS, Select Series and Download from PACS (ShUp + Web GUI)
-* Open DICOM folder (ShUp) or upload DICOM ZIP (Web GUI), Select Series and Copy (ShUp)
-* Upload Bruker ZIP (Web GUI), Conversion Bruker to DICOM, Select Series and Copy
+1. Modality Selection
+2. Series Selection
 3. Check studycard compatibility
 * Get list of studies and studycards for user
 * Read values from first DICOM file of each serie
@@ -55,9 +52,15 @@ data in a PACS this can be very time consuming, when searched without filter (so
 The current implementations of ShanoirUploader or the Web GUI of Shanoir-NG do implicitly filter by MR,
 what will be changed in the near future to extend the usage of Shanoir-NG.
 
-# Import step: A.2. Data provisioning
-## 2.1 ShanoirUploader
+# Import step: A.2. Series Selection
+* Query PACS and select series (ShUp + Web GUI)
+PACS queries are done using PatientRootLevel or StudyRootLevel.
+* Open folder with DICOMDIR (ShUp) or upload ZIP file with DICOMDIR (Web GUI) and select series
+* Open folder without DICOMDIR (ShUp) or upload ZIP file with only DICOM files (Web GUI) and select series
+* Upload Bruker(MR) ZIP (Web GUI, to come in ShUp), Conversion Bruker to DICOM and select series
 
+The current implementation allows only the selection of multiple series of one patient, not multi-patient data.
+We will think about how to manage multi-patient data.
 
 # Import step: A.3. Check studycard compatibility
 For all imports of DICOM files (imports with ShanoirUploader, from PACS or from ZIP, or imports with the Web GUI, from PACS or from ZIP) the compatibility of the StudyCard has to be assured/checked.
