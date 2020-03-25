@@ -75,6 +75,8 @@ the CD/DVD/folder for further processing. One folder for each serie is created o
 tmp_folder_for_this_import/SERIES/{serieId}/ dicom files. This shall be done by Shanoir Exchange Format (SEF)
 to /sourcedata/sub1-toto/SERIES/{serieId}/ dicom files.
 
+The DICOM instances attached to the series will be used to download/copy the files as they contain the file names.
+
 # Import step: A.4. Preview Images
 This step will be implemented in the future. An images preview will be unified and only be possible after the
 images have been downloaded/copied before. Today in the Web GUI the preview is possible for folder/zip file
