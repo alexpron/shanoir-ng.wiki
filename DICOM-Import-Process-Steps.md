@@ -17,13 +17,14 @@ the list of patients to import come all from the same machine -> same study card
 
 ## B. Import
 Today 1 patient (subject) - 1 study (exam) - multiple series (datasets) import:
-1. Calculate datasets from DICOM series
-2. Conversion DICOM to NIfTI (datasets)
-3. Create entities (acquisition, protocol, dataset, ...)
-4. Apply studycard
-5. Copy NIfTI files (into persistent disk space, BIDS structure in the best case)
-5. Send DICOM files to backup PACS
-6. Clean import
+1. Translate instances to images and read infos from first dicom file of each serie
+2. Calculate datasets from DICOM series (images -> datasets)
+3. Conversion DICOM to NIfTI (datasets)
+4. Create entities (acquisition, protocol, dataset, ...)
+5. Apply studycard
+6. Copy NIfTI files (into persistent disk space, BIDS structure in the best case)
+7. Send DICOM files to backup PACS
+8. Clean import
 
 **Import parameters:**
 6 IDs are important to finish one import DICOM: 1 patient + 1 study + 1..n serie(s)
