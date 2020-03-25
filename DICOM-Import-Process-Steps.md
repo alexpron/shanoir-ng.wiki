@@ -45,6 +45,7 @@ The following selections shall be possible in the future and are therefore prepa
 * CT
 * PT
 * Spectroscopy
+
 The selection of a DICOM imaging modality filters, what series the user can select afterwards and
 what results are displayed to him. If MR is the default, only MR series will be searched in the PACS
 (DICOM Query with filter "MR") and displayed or only MR series will be shown when reading the DICOMDIR.
