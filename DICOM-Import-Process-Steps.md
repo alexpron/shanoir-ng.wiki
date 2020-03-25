@@ -9,7 +9,7 @@ the list of patients to import come all from the same machine -> same study card
 2. Series Selection
 3. Data Download/Copy
 4. Preview Images
-5. Check studycard compatibility
+5. Check studycard compatibility (read infos from first dicom file of first selected serie)
 6. Calculate subjectIdentifier + hash values (pseudonymus mode or not)
 7. Check subject existance
 8. Create entities (subject, rel_subject_study, examination)
