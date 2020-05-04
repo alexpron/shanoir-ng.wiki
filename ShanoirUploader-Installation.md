@@ -48,11 +48,23 @@ Please enter your proxy properties and click on save.
 ## Profile Selection
 <img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-3-EN.png" width="320">
 
+Profile OFSEP: https://shanoir-ofsep.irisa.fr
+Profile Neurinfo: https://shanoir.irisa.fr
+
 ## Shanoir Server
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-4-EN.png" width="320">
+
+Please enter the login and password of your Shanoir server account depending on the profile selected.
+Now ShUp is up and running and you will see the full window.
 
 ## PACS
+If you want to connect to the PACS use the following steps:
 
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-5-EN.png" width="320">
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-6-EN.png" width="320">
 
+Your PACS admin will have to enter a new AET on using either your IP address OR the name of your local machine.
+The name of the local machine is better in case of dynamic IP usage.
 
 # Guide d'installation
 Cette page décrit l'installation de ShanoirUploader,
@@ -103,6 +115,20 @@ Veuillez entrer vos propriétés de proxy et cliquez sur enregistrer.
 ## Selection de profile
 <img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-3-FR.png" width="320">
 
+Profile OFSEP: https://shanoir-ofsep.irisa.fr
+Profile Neurinfo: https://shanoir.irisa.fr
+
 ## Shanoir Server
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-4-FR.png" width="320">
+
+Veuillez saisir l'identifiant et le mot de passe de votre compte serveur Shanoir en fonction du profil sélectionné.
+Maintenant, ShUp est opérationnel et vous verrez la fenêtre complète.
 
 ## PACS
+Si vous souhaitez vous connecter au PACS, procédez comme suit:
+
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-5-FR.png" width="320">
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-6-FR.png" width="320">
+
+Votre administrateur PACS devra entrer un nouvel AET en utilisant soit votre adresse IP OU le nom de votre machine locale.
+Le nom de la machine locale est meilleur en cas d'utilisation IP dynamique.
