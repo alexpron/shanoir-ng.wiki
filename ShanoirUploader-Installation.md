@@ -19,6 +19,7 @@ ShanoirUploader is shared in the file: **shanoir-uploader-v6.0.3.zip**. The zip 
 * shanoir-uploader-6.0.3-jar-with-dependencies.jar
 * start-shup-**linux-mac**-java.sh
 * start-shup-**windows**-java.bat
+![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install_1.png)
 
 ## Installation Procedure
 The installation procedure is very easy and does normally not require administration rights.
@@ -64,6 +65,7 @@ ShanoirUploader est envoyé dans le fichier: **shanoir-uploader-v6.0.3.zip**. Le
 * shanoir-uploader-6.0.3-jar-with-dependencies.jar
 * start-shup-**linux-mac**-java.sh
 * start-shup-**windows**-java.bat
+![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install_1.png)
 
 ## Procédure d'installation
 La procédure d'installation est très simple et ne nécessite normalement pas de droits d'administration.
