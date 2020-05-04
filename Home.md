@@ -63,10 +63,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [How to add a new micro-service](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-microservice-to-shanoir-ng)
 
 ### ShanoirUploader
-* [v6.0 - Release notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-6-0-Release-Notes)
-* [v6.0.x - Installation and migration notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-6.0.x-Installation)
-* [FAQ](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
-* [Test scenarios](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Test-Scenarios)
+* [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### ShanoirToolKit (ShanoirTK)
 * [Configure proxy](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirTK-configure-proxy)
