@@ -39,8 +39,9 @@ All configurations for ShUp can be done using the graphical user interface.
 
 ## Proxy
 While starting ShUp tries to reach an outside URL, e.g. https://shanoir-ofsep.irisa.fr to access to
-Shanoir server. If this access fails the proxy configuration window appears:
-![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-EN.png)
+Shanoir server. If this access fails (error found) the proxy configuration window appears:
+
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-EN.png" width="320">
 
 Please enter your proxy properties and click on save.
 
@@ -92,8 +93,10 @@ Toutes les configurations pour ShUp peuvent être effectuées à l'aide de l'int
 
 ## Proxy
 Lors du démarrage de ShUp, il essaie d'atteindre une URL externe, par ex. https://shanoir-ofsep.irisa.fr pour accéder à
-Serveur Shanoir. Si cet accès échoue, la fenêtre de configuration du proxy apparaît:
-![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-FR.png)
+Serveur Shanoir. Si cet accès échoue (erreur trouvé), la fenêtre de configuration du proxy apparaît:
+
+
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-FR.png" width="320">
 
 Veuillez entrer vos propriétés de proxy et cliquez sur enregistrer.
 
