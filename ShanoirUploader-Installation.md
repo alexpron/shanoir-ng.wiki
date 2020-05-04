@@ -36,6 +36,8 @@ configuration starts.
 
 ## Proxy
 
+## Profile Selection
+
 ## Shanoir Server
 
 ## PACS
@@ -77,6 +79,8 @@ la configuration démarre.
 # Configuration
 
 ## Proxy
+
+## Selection de profile
 
 ## Shanoir Server
 
