@@ -35,8 +35,15 @@ Now you should see the StartupDialog of ShanoirUploader. The installation is fin
 configuration starts.
 
 # Configuration
+All configurations for ShUp can be done using the graphical user interface.
 
 ## Proxy
+While starting ShUp tries to reach an outside URL, e.g. https://shanoir-ofsep.irisa.fr to access to
+Shanoir server. If this access fails the proxy configuration window appears:
+![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-EN.png)
+
+Please enter your proxy properties and click on save.
+
 
 ## Profile Selection
 
@@ -81,8 +88,14 @@ Vous devriez maintenant voir le StartupDialog de ShanoirUploader. L'installation
 la configuration démarre.
 
 # Configuration
+Toutes les configurations pour ShUp peuvent être effectuées à l'aide de l'interface utilisateur graphique.
 
 ## Proxy
+Lors du démarrage de ShUp, il essaie d'atteindre une URL externe, par ex. https://shanoir-ofsep.irisa.fr pour accéder à
+Serveur Shanoir. Si cet accès échoue, la fenêtre de configuration du proxy apparaît:
+![](https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-2-FR.png)
+
+Veuillez entrer vos propriétés de proxy et cliquez sur enregistrer.
 
 ## Selection de profile
 
