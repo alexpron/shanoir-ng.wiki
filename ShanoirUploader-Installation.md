@@ -20,6 +20,26 @@ ShanoirUploader is shared in the file: **shanoir-uploader-v6.0.3.zip**. The zip 
 * start-shup-**windows**-java.bat
 
 ## Installation Procedure
+The installation procedure is very easy and does normally not require administration rights.
+Just copy the folder with the 3 files to any place on your machine, as examples:
+- Windows: _**C:∖Users∖your_user∖**_
+- MacOS: _**/Applications**_
+
+Depending on your operating system you can now run ShanoirUploader using either:
+- Windows: start-shup-**windows**-java.bat
+- MacOS/Linux: start-shup-**linux-mac**-java.sh
+
+Now you should see the StartupDialog of ShanoirUploader. The installation is finished, now the
+configuration starts.
+
+# Configuration
+
+## Proxy
+
+## Shanoir Server
+
+## PACS
+
 
 
 # Guide d'installation
@@ -40,3 +60,24 @@ ShanoirUploader est envoyé dans le fichier: **shanoir-uploader-v6.0.3.zip**. Le
 * shanoir-uploader-6.0.3-jar-with-dependencies.jar
 * start-shup-**linux-mac**-java.sh
 * start-shup-**windows**-java.bat
+
+## Procédure d'installation
+La procédure d'installation est très simple et ne nécessite normalement pas de droits d'administration.
+Copiez simplement le dossier contenant les 3 fichiers à n'importe quel endroit de votre machine, comme exemples:
+- Windows: _**C:∖Users∖your_user∖**_
+- MacOS: _**/Applications**_
+
+En fonction de votre système d'exploitation, vous pouvez désormais exécuter ShanoirUploader en utilisant:
+- Windows: start-shup-**windows**-java.bat
+- MacOS/Linux: start-shup-**linux-mac**-java.sh
+
+Vous devriez maintenant voir le StartupDialog de ShanoirUploader. L'installation est terminée, maintenant
+la configuration démarre.
+
+# Configuration
+
+## Proxy
+
+## Shanoir Server
+
+## PACS
