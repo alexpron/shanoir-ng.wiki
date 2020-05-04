@@ -45,8 +45,8 @@ Shanoir server. If this access fails (error found) the proxy configuration windo
 
 Please enter your proxy properties and click on save.
 
-
 ## Profile Selection
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-3-EN.png" width="320">
 
 ## Shanoir Server
 
@@ -101,6 +101,7 @@ Serveur Shanoir. Si cet accès échoue (erreur trouvé), la fenêtre de configur
 Veuillez entrer vos propriétés de proxy et cliquez sur enregistrer.
 
 ## Selection de profile
+<img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-3-FR.png" width="320">
 
 ## Shanoir Server
 
