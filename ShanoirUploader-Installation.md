@@ -13,11 +13,13 @@ ShanoirUploader requires **Java 8 (1.8)** installed. Until today the choice of t
 Environment (JRE) of one specific vendor did not make a difference. See here an example how to
 install: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
 
-## Installation package
+## Installation Package
 ShanoirUploader is shared in the file: **shanoir-uploader-v6.0.3.zip**. The zip file contains 3 files:
 * shanoir-uploader-6.0.3-jar-with-dependencies.jar
 * start-shup-**linux-mac**-java.sh
 * start-shup-**windows**-java.bat
+
+## Installation Procedure
 
 
 # Guide d'installation
@@ -36,5 +38,5 @@ installer: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes
 ## Package d'installation
 ShanoirUploader est envoyé dans le fichier: **shanoir-uploader-v6.0.3.zip**. Le fichier zip contient 3 fichiers:
 * shanoir-uploader-6.0.3-jar-with-dependencies.jar
-* démarrage-shup-**linux-mac**-java.sh
-* démarrage-shup-**windows**-java.bat
+* start-shup-**linux-mac**-java.sh
+* start-shup-**windows**-java.bat
