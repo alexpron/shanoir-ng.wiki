@@ -66,7 +66,7 @@ ShanoirUploader est envoyé dans le fichier: **shanoir-uploader-v6.0.3.zip**. Le
 ## Procédure d'installation
 La procédure d'installation est très simple et ne nécessite normalement pas de droits d'administration.
 Copiez simplement le dossier contenant les 3 fichiers à n'importe quel endroit de votre machine, comme exemples:
-- Windows: _**C:∖Users∖your_user∖**_
+- Windows: _**C:∖Users∖nom_de_utilisateur∖**_
 - MacOS: _**/Applications**_
 
 En fonction de votre système d'exploitation, vous pouvez désormais exécuter ShanoirUploader en utilisant:
