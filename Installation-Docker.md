@@ -1,7 +1,10 @@
 # **Docker**
   Install docker on your machine (https://docs.docker.com/)
+
+  Make sure docker has enough memory to run Shanoir (6Gb should be enough)!
     
   if you are using a Windows version below Windows 10, please read first Docker installation on Windows X < Windows 10
+
 
 ## **Docker installation on Linux (Ubuntu):**
 
