@@ -99,6 +99,10 @@ For more examples and ideas, visit:
 $ sudo usermod -aG docker shanoir-ng
 $ sudo systemctl enable docker
 
+**MAKE SURE DOCKER HAS ENOUGH MEMORY TO RUN SHANOIR: 6Gb should be enough**
+
+On mac: docker dashboard > preferences > resources > increase the memory and the number of CPU cores.
+
 
 # Install DOCKER-COMPOSE
 $ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
