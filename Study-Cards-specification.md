@@ -215,6 +215,10 @@ MySQL [shanoirdb]> select distinct(FIELD), CLASS_NAME from STUDY_CARD_ASSIGNMENT
 | refContrastAgentUsed                      |  13 |
 +-------------------------------------------+-----+
 ```
+### Operation
+
+STUDY_CARD_CONDITION.REF_COMPARISON_SIGN_ID will be copied into STUDY_CARD_CONDITION.OPERATION
+
 
 ## Alternate data model
 
