@@ -193,6 +193,29 @@ Today they can, but it seems to have led to inconsistencies in the data due to u
 * DatasetAcquisition.studyCard will be null on migration.
 * The comparison sign is now an enum but the ids are the same. So now its not a fk but a simple number, just copy it into 'StudyCardCondition.operation'.
 
+### Assignment fields
+
+Assignment fields are now an enum. Here the conversion table from OLD to NG. The mentioned field from OLD refers to STUDY_CARD_ASSIGNMENT.FIELD in the OLD database.
+```
+MySQL [shanoirdb]> select distinct(FIELD), CLASS_NAME from STUDY_CARD_ASSIGNMENT;
++-------------------------------------------+-----+
+| OLD                                       | NG  |
++-------------------------------------------+-----+
+| refDatasetModalityType                    |   1 |
+| protocolName                              |   2 |
+| transmittingCoil                          |   4 |
+| receivingCoil                             |   5 |
+| refExploredEntity                         |   6 |
+| refAcquisitionContrast                    |   7 |
+| refMrSequenceApplication                  |   8 |
+| refMrSequencePhysics                      |   9 |
+| name                                      |  10 |
+| comment                                   |  11 |
+| mrSequenceName                            |  12 |
+| refContrastAgentUsed                      |  13 |
++-------------------------------------------+-----+
+```
+
 ## Alternate data model
 
 This would permit to manage complex condition expressions (with AND and OR).
