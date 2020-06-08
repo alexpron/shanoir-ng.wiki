@@ -65,6 +65,7 @@ If you want to connect to the PACS use the following steps:
 
 Your PACS admin will have to enter a new AET on using either your IP address OR the name of your local machine.
 The name of the local machine is better in case of dynamic IP usage.
+Please do not forget to activate "c-move", that ShanoirUploader can actually download the images from the Pacs.
 
 # Guide d'installation
 Cette page décrit l'installation de ShanoirUploader,
@@ -132,3 +133,4 @@ Si vous souhaitez vous connecter au PACS, procédez comme suit:
 
 Votre administrateur PACS devra entrer un nouvel AET en utilisant soit votre adresse IP OU le nom de votre machine locale.
 Le nom de la machine locale est meilleur en cas d'utilisation IP dynamique.
+N'oubliez pas d'activer "c-move" pour que ShanoirUploader puisse réellement télécharger les images depuis les Pacs.
