@@ -21,7 +21,7 @@ Verify, that all used redirect URIs are as specific as possible within the autho
 
 ## Enable SSL for all requests
 * Realm settings - Login - Require SSL -> all requests
-* Shanoir-NG: has this enabled by default
+* Shanoir-NG: has this enabled by default "sslRequired": "all"
 
 ## Timeouts: Session and Token
 * Keycloak gives you fine grain control of session, cookie, and token timeouts.
