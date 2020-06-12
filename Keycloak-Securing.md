@@ -22,3 +22,8 @@ Verify, that all used redirect URIs are as specific as possible within the autho
 ## Enable SSL for all requests
 * Realm settings - Login - Require SSL -> all requests
 * Shanoir-NG: has this enabled by default
+
+## Timeouts: Session and Token
+* Keycloak gives you fine grain control of session, cookie, and token timeouts.
+This is all done on the Tokens tab in the Realm Settings left menu item.
+* Shanoir-NG: Access Token Lifespan is 5 minutes
