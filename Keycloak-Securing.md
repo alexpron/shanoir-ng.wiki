@@ -16,3 +16,9 @@ use with standard options, but switch on
   "maxDeltaTimeSeconds": 43200,
   "failureFactor": 30
 
+## Specific Redirect URIs
+Verify, that all used redirect URIs are as specific as possible within the authorization code flow.
+
+## Enable SSL for all requests
+* Realm settings - Login - Require SSL -> all requests
+* Shanoir-NG: has this enabled by default
