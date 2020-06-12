@@ -1,5 +1,6 @@
 ## Admin Console
 * Protect /auth/admin from the outside
+* Shanoir-NG: in the **nginx.conf** the outside access to the admin console is blocked in line 75
 
 ## Enable Brut Force Detection
 * Switch on BFD: Configure Realm Settings - Security Defenses - Brut Force Detection - Enabled:on
