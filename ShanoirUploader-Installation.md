@@ -32,6 +32,7 @@ Depending on your operating system you can now run ShanoirUploader using either:
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
 
 **Special**: for the OFSEP study and for users with Mac OSX or Linux, please use the command:
+
 /{user.home}/.su_v6.0.x/pseudonymus/MacOSX/**chmod 755 PseudonymusShanoir**
 
 Now you should see the StartupDialog of ShanoirUploader. The installation is finished, now the
@@ -102,6 +103,7 @@ En fonction de votre système d'exploitation, vous pouvez désormais exécuter S
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
 
 **Spécial**: pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
+
 /{user.home}/.su_v6.0.x/pseudonymus/MacOSX/**chmod 755 PseudonymusShanoir**
 
 Vous devriez maintenant voir le StartupDialog de ShanoirUploader. L'installation est terminée, maintenant
