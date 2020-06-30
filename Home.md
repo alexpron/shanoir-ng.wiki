@@ -41,7 +41,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Import DICOM ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/Import-DICOM-ShanoirUploader)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
 
-### Keycloak
+### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
 
 ### Solr search
