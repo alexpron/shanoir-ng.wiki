@@ -1,5 +1,7 @@
 Shanoir-NG takes security serious, therefore we introduced Keycloak into the application architecture.
 
+All Spring Boot microservices share the same security configuration to protect access from outside for not authorized users.
+
 Shanoir-NG follows the Keycloak documentation "[Threat Model Mitigation](https://www.keycloak.org/docs/latest/server_admin/#threat-model-mitigation)" and takes into account all points to secure the application to a maximum.
 
 ## Host
