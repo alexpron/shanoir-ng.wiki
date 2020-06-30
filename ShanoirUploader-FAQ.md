@@ -80,7 +80,7 @@ Caused by: java.io.IOException: error=13, Permission denied
 	at java.lang.ProcessBuilder.start(ProcessBuilder.java:1029)
 	... 44 more
 
-**Solution:** chmod 755 PseudonymusShanoir
+**Solution:** /{user.home}/.su_v6.0.4/pseudonymus/MacOSX/chmod 755 PseudonymusShanoir
 
 ***
 
