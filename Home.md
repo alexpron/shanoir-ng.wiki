@@ -76,3 +76,14 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Manual testing - Users Management](https://github.com/fli-iam/shanoir-ng/wiki/manual-testing-users-management)
 * [Tests configuration](https://github.com/fli-iam/shanoir-ng/wiki/Tests-configuration)
 * [Security Integration Tests](https://github.com/fli-iam/shanoir-ng/wiki/Security-Integration-Tests-%5BDRAFT%5D)
+
+### Qualif
+We can redeploy on qualif:
+« build-shanoir-ng-new » pour reconstruire les images,
+et « reset-qualif-shanoir » pour relancer le déploiement (50 min)
+/var/log/dk/deploy-nightly-qualif.log
+/var/log/dk/qualif/dbdump-pre-migration.sql all databases before migration (as created by the ms)
+/var/log/dk/qualif/dbdump-post-migration.sql all databases after migration
+/var/log/dk/qualif/dbdump-prod-studies.sql production users db
+/var/log/dk/qualif/dbdump-prod-users.sql production studies db
+dk exec -t -i qualif-database mysql -uxxxx -pxxxx
