@@ -101,7 +101,7 @@ En fonction de votre système d'exploitation, vous pouvez désormais exécuter S
 - Windows: start-shup-**windows**-java.bat
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
 
-** Spécial **: pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
+**Spécial**: pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
 /{user.home}/.su_v6.0.x/pseudonymus/MacOSX/**chmod 755 PseudonymusShanoir**
 
 Vous devriez maintenant voir le StartupDialog de ShanoirUploader. L'installation est terminée, maintenant
