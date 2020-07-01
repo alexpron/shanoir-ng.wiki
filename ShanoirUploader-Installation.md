@@ -71,6 +71,10 @@ Your PACS admin will have to enter a new AET on using either your IP address OR 
 The name of the local machine is better in case of dynamic IP usage.
 Please do not forget to activate "c-move", that ShanoirUploader can actually download the images from the Pacs.
 
+**Hint:** if your PACS does not support PatientRoot queries, e.g. like Telemis PACS, please use studyDescription or
+studyDate for the query. ShanoirUploader sends a StudyRoot query in case study attributes only are used, PatientRoot
+otherwise.
+
 # Guide d'installation
 Cette page décrit l'installation de ShanoirUploader,
 à partir de la version **v6.0.3**.
@@ -142,3 +146,7 @@ Si vous souhaitez vous connecter au PACS, procédez comme suit:
 Votre administrateur PACS devra entrer un nouvel AET en utilisant soit votre adresse IP OU le nom de votre machine locale.
 Le nom de la machine locale est meilleur en cas d'utilisation IP dynamique.
 N'oubliez pas d'activer "c-move" pour que ShanoirUploader puisse réellement télécharger les images depuis les Pacs.
+
+**Astuce:** si votre PACS ne prend pas en charge les requêtes PatientRoot, par ex. comme Telemis PACS, veuillez utiliser studyDescription ou
+studyDate pour la requête. ShanoirUploader envoie une requête StudyRoot dans le cas où seuls les attributs d'étude sont utilisés, PatientRoot
+autrement.
