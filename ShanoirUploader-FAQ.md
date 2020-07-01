@@ -7,7 +7,8 @@ In the su.log the following can be found:
 Caused by: sun.security.validator.ValidatorException: PKIX path building failed:
 sun.security.provider.certpath.SunCertPathBuilderException: **unable to find valid certification path to requested target**
 
-It can happen that in some hospitals a https exchange security filter is installed, that replaces elements in the certificate chain. 
+In some hospital networks, HTTPS streams are redirected to a server for analysis. This means that the certificate verification
+chain goes through the hospital CA and java needs to be able to go and check the root certificate in the Windows TrustedRoot store.
 
 **Solution:**
 Open the startup file of your environment: _start-shup-windows-java.bat_ or _start-shup-linux-mac-java.sh_ and add the following property:
