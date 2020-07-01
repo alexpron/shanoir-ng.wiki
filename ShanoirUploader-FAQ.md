@@ -1,6 +1,22 @@
 This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 ***
+## ShanoirUploader asks for proxy settings, but the testURL is accessible
+In the su.log the following can be found:
+
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed:
+sun.security.provider.certpath.SunCertPathBuilderException: **unable to find valid certification path to requested target**
+
+It can happen that in some hospitals a https exchange security filter is installed, that replaces elements in the certificate chain. 
+
+**Solution:**
+Open the startup file of your environment: _start-shup-windows-java.bat_ or _start-shup-linux-mac-java.sh_ and add the following property:
+
+javaw **-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT**
+
+This tells Java to use the local trust store, where the certificate root of the hospital can be found.
+
+***
 ## C-MOVE does not work, PACS can be queried, but images are not downloaded
 In the su.log the following can be found:
 
