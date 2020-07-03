@@ -18,24 +18,6 @@ javaw **-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT**
 This tells Java to use the local trust store, where the certificate root of the hospital can be found.
 
 ***
-## C-MOVE does not work, PACS can be queried, but images are not downloaded
-In the su.log the following can be found:
-
-2019-03-21 16:24:37 ERROR [org.dcm4che2.tool.dcmqr.DcmQR] [1249] At least one object couldn't be transfered
-java.io.IOException: At least one object couldn't be transfered
-	at org.dcm4che2.tool.dcmqr.DcmQR.query(DcmQR.java:1228)
-	at org.shanoir.uploader.dicom.query.DcmQR.query(DcmQR.java:26)
-	at org.shanoir.uploader.dicom.DicomServerClient.getFilesFromServer(DicomServerClient.java:181)
-	at org.shanoir.uploader.dicom.DicomServerClient.retrieveDicomFiles(DicomServerClient.java:109)
-	at org.shanoir.uploader.action.ProcessDicomActionListener$3.run(ProcessDicomActionListener.java:243)
-	at java.lang.Thread.run(Unknown Source)
-2019-03-21 16:24:37 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [184] 
-2019-03-21 16:24:37 ERROR [org.shanoir.uploader.dicom.DicomServerClient] [135] 
- Download of 0 DICOM files for serie 1.3.12.2.1107.5.2.18.41987.2019021819573618144318661.0.0.0 has failed.
-
-**Solution:** for the c-move send to the dcmrcv the port configured in the PACS and the address IP of ShUp need
-to match. That the upload works the flag auto_import in server.properties for ShUp V5.2 needs to be "false" too.
-***
 ## PACS Telemis
 The PACS Telemis does not support, see its DICOM conformance statement the Patient Root Query Level.
 Therefore PACS queries have to be done on the Study Root Query Level. For ShUp this means, that in
