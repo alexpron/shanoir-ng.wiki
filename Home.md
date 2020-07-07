@@ -88,3 +88,4 @@ We can redeploy on qualif:
 - /var/log/dk/qualif/dbdump-prod-users.sql production studies db
 - dk exec -t -i qualif-database mysql -uxxxx -pxxxx
 - Logs: /var/log/dk/qualif/shanoir-ng
+- https://shanoir-qualif.irisa.fr/auth/realms/master/protocol/openid-connect/auth?client_id=security-admin-console&redirect_uri=https%3A%2F%2Fshanoir-qualif.irisa.fr%2Fauth%2Fadmin%2Fmaster%2Fconsole
