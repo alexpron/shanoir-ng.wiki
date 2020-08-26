@@ -1,8 +1,16 @@
+# v7.0.0
+- **fully adapted for Shanoir-NG v1.0 (REST)**: all 6 test cases work (all bugs fixed for the import)
+- **no DICOMDIR needed anymore, now DICOMDIR is generated, if missing** to ease user experience, as no need to generate it before by the user
+- GUI optimised for better usability: a) dicom tree now below "PACS queryPanel", b) editPanel for patient data verification on the right
+(in grey and disabled if no series selected in the dicom tree), c) currentUploads below editPanel now, d) labels and texts unified
+- for Neurinfo: mode "already anonymised" introduced in GUI (radio buttons + behaviour) to import data, that have already be anonymised before sent to the PACS
+- PACS query -> c-move: error handling optimised, if c-move has not worked
+- auto-migration of existing configuration files (language, proxy, pacs) extended for version v6.0.3 and v6.0.4
+
 # v6.0.4
 - OFSEP: bug fix for: missing manufacturer name blocks imports (compatibility check)
 - OFSEP: feature request: delete error imports to clean up
 - Neurinfo: check common name length > 2 chars, same for subject identifier
-
 Preparation for Shanoir-NG:
 - Integration of Shanoir-TK features into ShUp: downloadDataset + new GUI panel to do it (Arthur)
 - New profiles introduced to use v6.0.4 later too with Shanoir-NG
