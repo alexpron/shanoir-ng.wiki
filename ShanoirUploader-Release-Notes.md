@@ -4,8 +4,10 @@
 - GUI optimised for better usability: a) dicom tree now below "PACS queryPanel", b) editPanel for patient data verification on the right
 (in grey and disabled if no series selected in the dicom tree), c) currentUploads below editPanel now, d) labels and texts unified
 - for Neurinfo: mode "already anonymised" introduced in GUI (radio buttons + behaviour) to import data, that have already be anonymised before sent to the PACS
-- PACS query -> c-move: error handling optimised, if c-move has not worked
 - auto-migration of existing configuration files (language, proxy, pacs) extended for version v6.0.3 and v6.0.4
+- Query PACS: fix for remaining study date in memory, after queryPanel cleaned
+- Download from PACS: display error in imports overview table, when c-move not worked
+- Imports overview table: corrections to harmonise display of states of uploads
 
 # v6.0.4
 - OFSEP: bug fix for: missing manufacturer name blocks imports (compatibility check)
