@@ -1,6 +1,7 @@
 # v7.0.0
 - **fully adapted for Shanoir-NG v1.0 (REST)**: all 6 test cases work (all bugs fixed for the import)
-- **no DICOMDIR needed anymore, now DICOMDIR is generated, if missing** to ease user experience, as no need to generate it before by the user
+- **no DICOMDIR needed anymore, now DICOMDIR is generated, if missing** to ease user experience, as no need to generate it before by the user;
+if a DICOMDIR exists it will be used
 - GUI optimised for better usability: a) dicom tree now below "PACS queryPanel", b) editPanel for patient data verification on the right
 (in grey and disabled if no series selected in the dicom tree), c) currentUploads below editPanel now, d) labels and texts unified
 - for Neurinfo: mode "already anonymised" introduced in GUI (radio buttons + behaviour) to import data, that have already be anonymised before sent to the PACS
