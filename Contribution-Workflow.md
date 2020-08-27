@@ -17,11 +17,10 @@ A contributor may submit a pull request, based on the branch [develop]. This pul
 When accepted, the submitted code becomes part of the "develop" branch, meaning it will included in the next release.
 
 Acceptation is performed by one of the project’s committers. The current commiters are :
-* Michael Kain
-* Yao Yao
-* Julien Louis
+* Michael Kain - michael.kain@inria.fr
+* Yao Yao - yao.yao@inria.fr
+* Julien Louis - julien.louis@inria.fr
 
-You can reach them at admin@shanoir.fr
 Regular contributors are invited to ask to become committers if they wish. Any request is approved by the Shanoir Consortium’s Executive Committee.
 
 
