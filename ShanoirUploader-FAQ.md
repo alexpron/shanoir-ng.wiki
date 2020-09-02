@@ -25,7 +25,7 @@ the GUI to query Telemis only Study Description and Study Date should be used an
 the best way. The ShUp user will have to look up the study description and the study date in the
 PACS and enter it into ShUp, to have the most precise query.
 
-**Solution:** Us studyDate and studyDescription only to send StudyRoot queries only.
+**Solution:** Use studyDate and studyDescription only to send StudyRoot queries only.
 
 ***
 
