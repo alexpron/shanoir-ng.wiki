@@ -16,6 +16,8 @@ Plusieurs types d'import seront disponibles.
 [EEG / SCAN / Autre]
 [NI] Pour d'autres types de données, un import simple sera prévu.
 
+[NI] Les fichiers "annexes" du dossier BIDS sont sauvegardés dans les dossiers associés.
+
 #### Par l'interface 
 
 De manière générale l'import par l'UI suit le déroulement suivant:
