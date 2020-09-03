@@ -2,16 +2,19 @@
 
 Spécification BIDS: https://bids-specification.readthedocs.io/en/latest/02-common-principles.html
 
-## Format de données
-
-### Import
+## Import
 
 Utilisation d'une API d'import, qui sera à terme étoffée de plusieurs solutions techniques.
 Plusieurs types d'import seront disponibles.
+[NI] = Non implémenté
+[DICOM/NIFTI]
+1) [NI] Import depuis des images NIFTI dans le dossier rawData => Ignorer sourceData (DICOM)
+2) [NI] Import depuis les images NIFTI dans le dossier rawData => Conserver rawData (DICOM)
+3) Import depuis des images DICOM dans le dossier sourceData => Ignorer rawData (NIFTI)
+4) [NI] Import depuis des images DICOM dans le dossier sourceData => Conserver rawData (NIFTI)
 
-1) Import depuis des images DICOM dans le dossier sourceData (par défaut)
-2) Import depuis des images DICOM dans le dossier sourceData, mais en conservant les niftis du dossier rawData
-3) Import depuis des images nifti dans le dossier rawData
+[EEG / SCAN / Autre]
+[NI] Pour d'autres types de données, un import simple sera prévu.
 
 #### Par l'interface 
 
@@ -44,16 +47,17 @@ Le fichier **participants.tsv** permet de détailler les sujets existants, ou bi
 - imaged_object_category (PHANTOM/LIVING_HUMAN_BEING/HUMAN_CADAVER/ANATOMICAL_PIECE/LIVING_ANIMAL/ANIMAL_CADAVER - mandatory)
 
 #### Par l'API
+
 Un utilisateur peut charger des données directement via l'API d'import, il doit alors impérativement renseigner les fichiers participants.tsv et shanoir-import.json.
 
-### Stockage
+## Stockage
 
 Stockage sur le disque dans datasets-data/bids-data.
 
 **BidsService** (datasets) 
-Une classe permettant de construire, détruire, mettre à jour et gérer un dossier BIDS sur le disque en prenant une étude en entrée, ou un sujet.
+Une classe permettant de construire, détruire, mettre à jour et gérer un dossier BIDS sur le disque en prenant en entrée une étude, un sujet ou un examen.
 
-### Visualisation
+## Visualisation
 
 1) Utilisation d'un object composite pour imiter la structure de dossier/ fichier.
 
@@ -62,3 +66,19 @@ Une classe permettant de construire, détruire, mettre à jour et gérer un doss
 2) Utilisation d'une classe **BidsDeserializer** pour créer une arborescence de BidsElement depuis un dossier BIDS sur le disque.
 
 3) Affichage de cette arborescence dans le front.  
+
+## Export
+
+### Depuis l'interface
+
+L'export au format BIDS se fait depuis une étude.
+Pour le moment, il est uniquement possible de télécharger l'ensemble du répértoire (attention, taille limite de l'archive = 5Gb).
+=> Implémenter un choix de sujets à exporter lors de l'export
+=> Implémenter la possibilité d'exporter sujet par sujet depuis la visualisation de l'étude
+
+### Depuis l'API
+
+Il est aussi possible d'exporter au format BIDS depuis l'API
+- Une étude complète
+- [NI] Un sujet
+- [NI] Un dataset 
