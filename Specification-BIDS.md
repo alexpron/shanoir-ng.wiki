@@ -63,6 +63,7 @@ Pour les données, d'IRM, il existe un challenge pour connaître le type de donn
 - Données fonctionnelles
 - Données anatomiques
 - Données de diffusion
+
 En effet, dans le format BIDS, les données sont réparties dans des dossiers associés à ces types (func/anat/dwi).
 Pour cela, nous devons stocker cette information dans les données pour pouvoir construire efficacement le dossier BIDS et réussir à déterminer à l'import le type de données.
 Il n'y a pas de règle précise pour réussir à catégoriser ces données, c'est en général spécifiques aux données d'acquisition et au constructeur de la machine d'acquisition. Ces informations se retrouvent en général dans les règles associées aux study-card.
