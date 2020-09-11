@@ -23,7 +23,7 @@ Plusieurs types d'import seront disponibles.
 De manière générale l'import par l'UI suit le déroulement suivant:
 
 0) Selection du type d'import voulu et de l'étude concernée
-1) Import de l'archive
+1) Upload de l'archive
 2) Vérification de la validité de l'archive (voir https://github.com/bids-standard/bids-validator)
 3) Gestion des sujets => On parcoure les sujets présents dans le particpants.tsv, puis dans le dossier à importer (rawData ou sourceData) pour déterminer lesquels sont existants, lesquels il faut créer dynamiquement.
 4) Lecture des données
