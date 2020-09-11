@@ -1,4 +1,4 @@
-# BIDS integrtion into Shanoir
+# BIDS integration into Shanoir
 
 BIDS official spec: https://bids-specification.readthedocs.io/en/latest/02-common-principles.html
 
