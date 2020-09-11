@@ -53,18 +53,24 @@ When loading directly data from the API, a user has to set participants.tsv an s
 
 ### Import from RawData
 
-- Create a BIDSDataset, with little information:
+Create a BIDSDataset, with little information:
+
  -> Nifti files reference
+
  -> Potentially informations coming from json
 
-- Keep data structure with Examination / DatasetAcquisition
+Keep data structure with Examination / DatasetAcquisition
+
  -> Create a specific type of examination that'll not have any pertinent information (and may not be displayed directly in Examinations menu)
 
-Concerning subjects for BIDS import in general.
+Concerning subjects for BIDS import in general:
+
 - For BIDS import, subject are in general already anomyzed.
 - Subjects must be specific to a given study, based on name.
 - Based on participants.tsv => name
+
  -> if the subject already exists in the study, we use it
+
  -> Otherwise, we create dynamically a new subject
 
 ## Storage
