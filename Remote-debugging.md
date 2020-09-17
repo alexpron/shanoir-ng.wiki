@@ -1,3 +1,46 @@
+# [New Method]
+With this method, we will launch a microservice in debug mode inside Eclipse with Spring boot plugin. A change in the code can be made and the microservice restarted in less then 20 seconds.
+Example with shanoir-ng-import
+
+**0) Install Spring Boot plugin for Eclipse**
+
+**1) Create a new Spring Boot App Debug configuration**
+
+Project: shanoir-ng-import
+
+Profile: dev
+
+**2) Start shanoir-ng dev locally**
+
+Deploy project with maven
+
+Launch projet with docker-compose or bottstrap.sh
+
+**3) Change config of Nginx to map shanoir-ng-import to local MS in shanoir-ng-nginx**
+
+`docker-compose exec nginx sh`
+
+WINDOWS
+
+`sed -i 's,import:9903,host.docker.internal:9923/,g' /etc/nginx/shanoir.conf && nginx -s reload`
+
+LINUX
+
+`sed -i 's,import:9903,172.17.0.1:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
+
+**4) Clean up certificate (PKIX exception in outside docker-compose MS):(to do only the first time)**
+
+Get certificate with browser from https://shanoir-ng-nginx
+
+`cd /path_of_the_certificate`
+
+`sudo keytool -delete -alias shanoir-ng-nginx`
+
+`sudo keytool -import -alias shanoir-ng-nginx -file shanoir-ng-nginx.crt -keystore $JAVA_HOME/jre/lib/security/cacerts`
+
+
+# [Archive]
+
 Based on docker-compose deployment
 
 This page describes how to enable remote debugging between Eclipse
