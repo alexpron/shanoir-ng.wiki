@@ -28,7 +28,8 @@ LINUX
 
 `sed -i 's,import:9903,172.17.0.1:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
 
-**4) Clean up certificate (PKIX exception in outside docker-compose MS):(to do only the first time)**
+**Possible errors:**
+Clean up certificate (PKIX exception in outside docker-compose MS, to do only the first time)
 
 Get certificate with browser from https://shanoir-ng-nginx
 
@@ -38,6 +39,23 @@ Get certificate with browser from https://shanoir-ng-nginx
 
 `sudo keytool -import -alias shanoir-ng-nginx -file shanoir-ng-nginx.crt -keystore $JAVA_HOME/jre/lib/security/cacerts`
 
+**Share a common folder (example /tmp folder for import purpose)**
+
+Debugged microservice will automatically use "local" (host) folders. If some folders has to be shared with other microservice, you can configure docker volumes to use local (host) folders too.
+
+In docker-compose.yml, for every service where it's necessary change
+
+`  datasets:`
+
+`[...]`
+
+    `volumes:`
+
+      `- tmp:/tmp`
+
+instead of 
+
+     `- "tmp:/tmp"`
 
 # [Archive]
 
