@@ -85,10 +85,58 @@ For MR dataset, there is a challenge to know what "kind" of data it is to know i
 - Functionnal
 - Anatomical
 - Diffusion
+- Fmap
 
-In BIDS, data is distributed between those 3 folders types (func/anat/dwi).
+In BIDS, data is distributed between those 3 folders types (func/anat/dwi/fmap).
 This informations has to be stored during the import, because there is no strict rules allowing us to know which type of data we are using (this is usually specific to constructor and data).
 We can link this to study card rules allowing to set informations fields on the dataset according to the DICOM.
+
+According to bidsCoin & Elise Bannier
+
+ANAT
+SeriesDescription contains:
+- T1w
+- T2w
+- T1rho
+- T1map
+- T2map
+- T2star
+- FLAIR
+- FLASH
+- PD
+- PDmap
+- PDT2
+- inplaneT1
+- inplaneT2
+- angio
+- defacemask
+- MPRAGE
+- ASL
+- T2 ISO CORO
+
+FUNC
+SeriesDescription contains:
+- bold
+- cbv
+- phase
+- events
+- physio
+- stim
+- sbref
+
+DWI
+SeriesDescription contains:
+- DIFF
+
+FMAP
+SeriesDescription contains:
+- magnitude1
+- magnitude2
+- phasediff
+- phase1
+- phase2
+- fieldmap
+- epi
 
 ## Vizualisation
 
