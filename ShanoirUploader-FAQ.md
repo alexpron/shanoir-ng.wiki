@@ -15,6 +15,28 @@ Open the startup file of your environment: _start-shup-windows-java.bat_ or _sta
 
 javaw **-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT**
 
+In _start-shup-windows-java.bat_ or _start-shup-linux-mac-java.sh_:
+
+
+***
+
+@ECHO OFF
+IF EXIST "%JAVA_HOME%\bin\javaw.exe" (
+	ECHO Starting ShanoirUploader application
+	"%JAVA_HOME%\bin\javaw.exe" **-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT** -jar shanoir-uploader-7.0.0-jar-with-dependencies.jar -Xms128m -Xmx512m -Xnoclassgc org.shanoir.uploader.ShanoirUploader
+) ELSE (
+	java.exe -version >nul 2>&1
+	IF %ERRORLEVEL% NEQ 0 (
+		echo ERROR : Java is not properly installed or configured on your machine
+		pause
+	) ELSE (
+		javaw **-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT** -jar shanoir-uploader-7.0.0-jar-with-dependencies.jar -Xms128m -Xmx512m -Xnoclassgc org.shanoir.uploader.ShanoirUploader
+	)
+)
+
+***
+
+
 This tells Java to use the local trust store, where the certificate root of the hospital can be found.
 
 ***
