@@ -65,11 +65,11 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 * [How to add a new micro-service](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-microservice-to-shanoir-ng)
 
-### ShanoirUploader
+### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### ShanoirToolKit (ShanoirTK)
-* [Configure proxy](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirTK-configure-proxy)
+* not maintained anymore as separate tool, now part of ShanoirUploader to provide the same functionality
 
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
