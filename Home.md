@@ -17,6 +17,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
 
 ## Developer documentation
+### REST-API
+* [Authentication with Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/REST-auth-keycloak)
+
 ### Architecture (Macro + Micro)
 * [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
 
