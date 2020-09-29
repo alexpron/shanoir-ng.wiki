@@ -1,0 +1,11 @@
+Use the following HTTP-POST to authenticate against Keycloak and to obtain a JWT:
+# URL:
+https://{server-domain}/auth/realms/shanoir-ng/protocol/openid-connect/token
+
+e.g. shanoir.irisa.fr as server-domain
+
+# Content-type:
+application/x-www-form-urlencoded
+
+# Body:
+client_id=shanoir-uploader&grant_type=password&username=**your_user_name**&password=**your_password**&scope=openid info offline_access
