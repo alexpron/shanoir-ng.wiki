@@ -19,7 +19,9 @@ What do I have to do to install Shanoir-NG on a new server?
 ## Developer documentation
 ### REST-API
 * [Authentication with Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/REST:-Auth-with-Keycloak)
-* [MS Studies](https://shanoir.irisa.fr/shanoir-ng/shanoir-ng/studies/swagger-ui.html)
+* [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html) _not working yet_
+* [MS Import](https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui.html)
+* [MS Datasets](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui.html)
 
 ### Architecture (Macro + Micro)
 * [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
