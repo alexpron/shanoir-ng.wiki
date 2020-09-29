@@ -9,3 +9,8 @@ application/x-www-form-urlencoded
 
 # Body:
 client_id=shanoir-uploader&grant_type=password&username=**your_user_name**&password=**your_password**&scope=openid info offline_access
+
+# Further requests to access to REST-API:
+Once you have obtained the token, you can call the REST-API in the following way:
+Add the http header for your HTTP-requests:
+Authorization: "Bearer " + JWT
