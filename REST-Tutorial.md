@@ -15,3 +15,18 @@ Once you have obtained the token, you can call the REST-API in the following way
 Add the http header for your HTTP-requests:
 
 **Authorization: "Bearer " + JWT**
+
+# Basic usage:
+To connect to each microservice, depending on the REST resource required, you will have to use:
+
+URL:
+
+https://{server-domain}/shanoir-ng/{microservice}/{resource}/{id}
+
+Examples:
+* https://shanoir.irisa.fr/shanoir-ng/studies/studies/1
+* https://shanoir.irisa.fr/shanoir-ng/studies/subjects/1
+* https://shanoir.irisa.fr/shanoir-ng/studies/centers/1
+* https://shanoir.irisa.fr/shanoir-ng/datasets/examinations/1
+* https://shanoir.irisa.fr/shanoir-ng/datasets/datasets/1
+
