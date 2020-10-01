@@ -3,7 +3,7 @@ Get a list of datasets
 
 ## Request
 
-The api [GET]datasets/datasets use paging. A request has the following syntax : 
+The api [GET]datasets/datasets uses paging. A request has the following syntax : 
 
 `datasets/datasets?page=2&size=20&sort=id,DESC`
 
