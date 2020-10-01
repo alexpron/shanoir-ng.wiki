@@ -1,4 +1,5 @@
 # [GET] datasets
+Get a list of datasets
 
 ## Request
 
