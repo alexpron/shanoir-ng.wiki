@@ -2,7 +2,7 @@
 
 # Installation Guide
 This page describes the installation of ShanoirUploader,
-starting from version **v6.0.3**.
+starting from version **v6.0.3** (includes v6.0.4 + v7.0.0).
 
 ## Introduction
 ShanoirUploader is written in Java. Following the slogan of Java, write once run everywhere,
@@ -80,7 +80,7 @@ otherwise.
 
 # Guide d'installation
 Cette page décrit l'installation de ShanoirUploader,
-à partir de la version **v6.0.3**.
+à partir de la version **v6.0.3**  (v6.0.4 + v7.0.0 inclus).
 
 ## Introduction
 ShanoirUploader est écrit en Java. Suivant le slogan de Java, "write once run everywhere",
