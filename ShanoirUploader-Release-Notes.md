@@ -1,3 +1,10 @@
+# v7.0.1
+from develop branch: commit 9743dc42ec90b7922887b4abc7f233ca5b651375
+- Cert issue solved SSL, Server Name Indication (SNI) (shanoir-2016.irisa.fr != shanoir.irisa.fr)
+  - https://github.com/fli-iam/shanoir-ng/issues/582 and optimised for dev envs with self-signed certs
+- Ucan: 2nd exam issue: https://github.com/fli-iam/shanoir-ng/issues/603
+- integrates downloadDataset.sh + .bat (former ShanoirTK features)
+
 # v7.0.0
 - **fully adapted for Shanoir-NG v1.0 (REST)**: all 6 test cases work (all bugs fixed for the import)
 - **no DICOMDIR needed anymore, now DICOMDIR is generated, if missing** to ease user experience, as no need to generate it before by the user;
