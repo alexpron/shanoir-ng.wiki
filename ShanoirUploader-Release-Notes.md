@@ -1,5 +1,6 @@
 # v7.0.1
 (alpha, from develop branch: commit 9743dc42ec90b7922887b4abc7f233ca5b651375)
+
 from develop branch: commit e38718da2139f78c44bd6fd5e8a64065e3a54960
 - Ucan: issue solved: login ConnectException https://github.com/fli-iam/shanoir-ng/issues/615
 - Cert issue solved SSL, Server Name Indication (SNI) (shanoir-2016.irisa.fr != shanoir.irisa.fr)
