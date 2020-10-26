@@ -22,6 +22,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html) _not working yet_
 * [MS Import](https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui.html)
 * [MS Datasets](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui.html)
+* [MS Preclinical](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui.html)
 
 ### Architecture (Macro + Micro)
 * [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
