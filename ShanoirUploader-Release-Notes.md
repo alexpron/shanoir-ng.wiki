@@ -3,6 +3,7 @@
 - (beta, from develop branch: commit e38718da2139f78c44bd6fd5e8a64065e3a54960)
 
 from develop branch, gamma: commit commit ebaa699c63adaf494aae73f7098b2fb9225c39be
+- Ucan: issue solved: proxy issues, see https://github.com/fli-iam/shanoir-ng/issues/631
 - Ofsep/Ucan: issue solved: delete exams, even in ready state https://github.com/fli-iam/shanoir-ng/issues/499
 - Ucan: issue solved: login ConnectException https://github.com/fli-iam/shanoir-ng/issues/615
 - Cert issue solved SSL, Server Name Indication (SNI) (shanoir-2016.irisa.fr != shanoir.irisa.fr)
