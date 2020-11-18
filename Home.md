@@ -1,15 +1,19 @@
 # **Welcome to the Shanoir-NG Wiki!**
 
-The Shanoir-NG Wiki is the first source of information for developers.
-From this Wiki all additional resources will be linked.
-If you are interested in Shanoir in general, e.g. from an user's point
-of view, please go to https://project.inria.fr/shanoir.
+- The Shanoir-NG Wiki is the first source of information.
+- From this Wiki all additional resources will be linked.
+- Some additional documentations can be found in /shanoir-ng/docs folder.
 
-Some additional documentations can be found in /shanoir-ng/docs folder.
-We will soon link these extra documentations to this wiki.
+## User documentation
+### Roles and rights
+* [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
+* [Specification on consent form on study](https://github.com/fli-iam/shanoir-ng/wiki/Consent-form-on-study)
 
-## Project management
-see ZenHub (you have to install the GitHub plugin for that)
+### Solr search
+* [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
+
+### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
+* [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ## Deployment and installation (administration)
 What do I have to do to install Shanoir-NG on a new server?
@@ -51,12 +55,6 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
 
-### Solr search
-* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
-
-### Roles and rights
-* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
-
 ### DCM4CHEE
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
@@ -71,9 +69,6 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 * [How to add a new micro-service](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-microservice-to-shanoir-ng)
-
-### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
-* [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### ShanoirToolKit (ShanoirTK)
 * not maintained anymore as separate tool, now part of ShanoirUploader to provide the same functionality
