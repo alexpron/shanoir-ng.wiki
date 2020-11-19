@@ -2,8 +2,7 @@ This specification is linked to the ideas on:
 https://open-brain-consent.readthedocs.io/en/stable/index.html
 
 Each study responsible in Shanoir-NG should be able to configure and upload a consent form
-to his study in Shanoir, using the web interface of sh-ng. The study-specific consent form has
-to be provided in .pdf format.
+to his study in Shanoir, using the web interface of sh-ng. Then the study members has to upload the signed study-specific consent form has a .pdf file, using the web interface of sh-ng as well.
 
 On the page Study Edit - Details on study, all users that can administrate a study, are able to
 upload a .pdf file to this study containing the consent form. Technically the same mechanisms
@@ -22,4 +21,4 @@ have the right to change this flag for the user, as he himself has to accept the
 
 This introduces a new level of security into sh-ng, that data access will have to be linked with an
 acceptance of the latest version of the consent form, next to him being member of the study and
-having the proper rights, see the rights management in Shanoir-NG.
+having the proper rights, see the rights management in Shanoir-NG : https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification .
