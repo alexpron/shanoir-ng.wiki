@@ -40,7 +40,7 @@
 * Lead: GME FLI
 * Status: not started
 * Description:
-* Related issues:
+* Related issues: [#356](https://github.com/fli-iam/shanoir-ng/issues/356)
 
 ## Data Access Request
 * Categories: open data, data sharing
