@@ -1,8 +1,11 @@
-# **Welcome to the Shanoir-NG Wiki!**
+# **Welcome to the Wiki of Shanoir-NG!**
 
 - The Shanoir-NG Wiki is the first source of information.
-- From this Wiki all additional resources will be linked.
-- Some additional documentations can be found in /shanoir-ng/docs folder.
+- From this Wiki all additional informations will be linked.
+- Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
+
+## Roadmap
+* [Development roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
 
 ## User documentation
 ### Roles and rights
@@ -23,7 +26,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ## Developer documentation
 ### REST-API
 * [REST-Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/REST-Tutorial)
-* [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html) _not working yet_
+* [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html)
 * [MS Import](https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui.html)
 * [MS Datasets](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui.html)
 * [MS Preclinical](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui.html)
@@ -34,7 +37,6 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Setup your development environment
 * [Installations: Git Java Maven Eclipse](https://github.com/fli-iam/shanoir-ng/wiki/Installations:-GIT-Java-Maven-Eclipse)
 * [Installation: Docker](https://github.com/fli-iam/shanoir-ng/wiki/Installation-Docker)
-* [Installation of local dev environment](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-local-dev-environment) **where the link is gone?**
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
