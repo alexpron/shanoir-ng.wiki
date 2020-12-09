@@ -11,7 +11,7 @@
 ## Migration to Keycloak 11
 * Categories: maintenance, security
 * Proposed by: MK
-* Lead: MK
+* Lead developer: MK
 * Status: ongoing
 * Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v11.0.3.
 * Related issues:
@@ -21,7 +21,7 @@
 ## Exposal of meta-data into FAIR repository
 * Categories: open data, data sharing
 * Proposed by: MD, CM
-* Lead: to be defined
+* Lead developer: to be defined
 * Status: not started
 * Description: please fill here
 * Related issues:
@@ -29,7 +29,7 @@
 ## User agreement form
 * Categories: open data, data sharing, compliance
 * Proposed by: EB, MK
-* Lead: to be defined
+* Lead developer: to be defined
 * Status: specification started
 * Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
 * Related issues:
@@ -37,7 +37,7 @@
 ## GDPR compliance
 * Categories: compliance
 * Proposed by: MK
-* Lead: GME FLI
+* Lead developer: GME FLI
 * Status: not started
 * Description:
 * Related issues: [#356](https://github.com/fli-iam/shanoir-ng/issues/356)
@@ -45,14 +45,14 @@
 ## Data Access Request
 * Categories: open data, data sharing
 * Proposed by: MD, CM
-* Lead: to be defined
+* Lead developer: to be defined
 * Status: not started
 * Description: please fill here
 * Related issues:
 
 ## Migration to Spring Boot 2
 * Categories: maintenance
-* Lead: to be defined
+* Lead developer: to be defined
 * Status: not started
 * Description: Currently Spring Boot v1.4.1 is used in all microservices. Migrate to the latest version of Spring Boot 2
 to be ready for the upcoming evolutions with Java EE concerning GraalVM.
