@@ -40,7 +40,7 @@
 * Lead developer: to be defined
 * Status: specification started
 * Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
-* Related issues:
+* Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Consent-form-on-study)
 
 ## GDPR compliance
 * Categories: compliance
