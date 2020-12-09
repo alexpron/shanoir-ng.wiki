@@ -1,0 +1,59 @@
+# In Progress
+
+## Migration to Angular 10
+* Categories: maintenance
+* Proposed by: AM
+* Lead developer: AM
+* Status: nearly finished
+* Description: The entire web frontend is developed using Angular 6 at the moment. Migrate to Angular 10 to update the frontend library for faster frontend development using Angular CLI.
+* Related issues:
+
+## Migration to Keycloak 11
+* Categories: maintenance, security
+* Proposed by: MK
+* Lead: MK
+* Status: ongoing
+* Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v11.0.3.
+* Related issues:
+
+# Upcoming
+
+## Exposal of meta-data into FAIR repository
+* Categories: open data, data sharing
+* Proposed by: MD, CM
+* Lead: to be defined
+* Status: not started
+* Description: please fill here
+* Related issues:
+
+## User agreement form
+* Categories: open data, data sharing, compliance
+* Proposed by: EB, MK
+* Lead: to be defined
+* Status: specification started
+* Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
+* Related issues:
+
+## GDPR compliance
+* Categories: compliance
+* Proposed by: MK
+* Lead: GME FLI
+* Status: not started
+* Description:
+* Related issues:
+
+## Data Access Request
+* Categories: open data, data sharing
+* Proposed by: MD, CM
+* Lead: to be defined
+* Status: not started
+* Description: please fill here
+* Related issues:
+
+## Migration to Spring Boot 2
+* Categories: maintenance
+* Lead: to be defined
+* Status: not started
+* Description: Currently Spring Boot v1.4.1 is used in all microservices. Migrate to the latest version of Spring Boot 2
+to be ready for the upcoming evolutions with Java EE concerning GraalVM.
+* Related issues:
