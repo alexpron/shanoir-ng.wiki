@@ -16,6 +16,14 @@
 * Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v11.0.3.
 * Related issues:
 
+## Menu: Technical Administration
+* Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
+* Proposed by: MK
+* Lead developer: JL
+* Status: issue created
+* Description: The idea is to have a menu, where technical configurations can be made, for each study.
+* Related issues: [#703](https://github.com/fli-iam/shanoir-ng/issues/703)
+
 # Upcoming
 
 ## Exposal of meta-data into FAIR repository
