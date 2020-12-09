@@ -16,6 +16,14 @@
 * Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v11.0.3.
 * Related issues:
 
+## Automatic export of BIDS (niftis+dicoms)
+* Categories: exports
+* Proposed by: MK
+* Lead developer: JCD
+* Status: ongoing
+* Description: Automatic generation of a BIDS tree per study, using properly configured study cards in Shanoir-NG.
+* Related issues:
+
 ## Administration - Studies (technical)
 * Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
 * Proposed by: MK
