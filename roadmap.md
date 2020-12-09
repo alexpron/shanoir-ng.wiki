@@ -28,10 +28,10 @@
 
 ## Exposal of meta-data into FAIR repository
 * Categories: open data, data sharing
-* Proposed by: MD, CM
+* Proposed by: MD, CM, AG
 * Lead developer: to be defined
 * Status: not started
-* Description: please fill here
+* Description: please fill here, usage of schema.org?
 * Related issues:
 
 ## User agreement form
