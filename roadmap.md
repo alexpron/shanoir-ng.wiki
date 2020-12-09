@@ -42,6 +42,14 @@
 * Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
 * Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Consent-form-on-study)
 
+## Defacing of images during import (Dicom import)
+* Categories: open data, compliance
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: not started
+* Description: The idea is to configure for each study a potential defacing of images during the import?
+* Related issues:
+
 ## GDPR compliance
 * Categories: compliance
 * Proposed by: MK
