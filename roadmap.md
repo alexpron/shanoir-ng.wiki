@@ -16,7 +16,7 @@
 * Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v11.0.3.
 * Related issues:
 
-## Menu: Technical Administration
+## Administration - Studies (technical)
 * Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
 * Proposed by: MK
 * Lead developer: JL
