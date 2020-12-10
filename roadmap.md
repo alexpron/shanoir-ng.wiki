@@ -84,7 +84,7 @@ Use BIDS format import for this and shanoir-exchange format, based on BIDS with 
 * Lead developer: to be defined
 * Status: not started
 * Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
-MR, CT, EEG, PT, US etc.
+MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DICOM.
 * Related issues:
 
 ## User agreement form
