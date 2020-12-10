@@ -40,6 +40,14 @@
 * Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
 * Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
 
+## Import PET/TEP/TP modality
+* Categories: import
+* Proposed by: MK
+* Lead developers: YC
+* Status: spec to write, work to split
+* Description: Finish the migration: import of PET/TEP/TP dicom files already implemented on challenges branch.
+* Related issues: [#252](https://github.com/fli-iam/shanoir-ng/issues/252)
+
 # Upcoming
 
 ## Exposal of meta-data into FAIR repository
