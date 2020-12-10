@@ -108,7 +108,7 @@ to be ready for the upcoming evolutions with Java EE concerning GraalVM.
 * Related issues:
 
 
-## ShanoirUploader: Introduce Secrets into clients
+## ShanoirUploader: Introduce secrets into clients
 * Categories: security
 * Lead developer: to be defined
 * Status: not started
