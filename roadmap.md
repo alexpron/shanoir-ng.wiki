@@ -97,3 +97,11 @@
 * Description: Currently Spring Boot v1.4.1 is used in all microservices. Migrate to the latest version of Spring Boot 2
 to be ready for the upcoming evolutions with Java EE concerning GraalVM.
 * Related issues:
+
+
+## ShanoirUploader: Introduce Secrets into clients
+* Categories: security
+* Lead developer: to be defined
+* Status: not started
+* Description: The idea is to use the secrets available on using OpenID Connect to identify clients into all installed ShanoirUploaders.
+* Related issues:
