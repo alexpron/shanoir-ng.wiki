@@ -121,16 +121,27 @@ MR, CT, EEG, PT, US etc.
 
 ## Migration to Spring Boot 2
 * Categories: maintenance
+* Proposed by:
 * Lead developer: to be defined
 * Status: not started
 * Description: Currently Spring Boot v1.4.1 is used in all microservices. Migrate to the latest version of Spring Boot 2
 to be ready for the upcoming evolutions with Java EE concerning GraalVM.
 * Related issues:
 
-
 ## ShanoirUploader: Introduce secrets into clients
 * Categories: security
+* Proposed by: MK
 * Lead developer: to be defined
 * Status: not started
 * Description: The idea is to use the secrets available on using OpenID Connect to identify clients into all installed ShanoirUploaders.
+* Related issues:
+
+## OFSEP: machine inconsistency dicoms <-> studycards error log writing/tracing
+* Categories: maintenance
+* Proposed by: OFSEP+MK
+* Lead developer: to be defined
+* Status: not started
+* Description: The idea is to log in a dedicated log file on the server: read for each exam
+the machine informations from a dicom file and compare them with the values of the acqu equipement
+used related to the study card: in case of difference: log it and share with the OFSEP.
 * Related issues:
