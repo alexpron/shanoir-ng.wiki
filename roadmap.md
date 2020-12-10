@@ -50,7 +50,7 @@
 
 # Upcoming
 
-## Exposal of meta-data into FAIR repository
+## Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng
 * Categories: open data, data sharing
 * Proposed by: MD, CM, AG
 * Lead developer: to be defined
