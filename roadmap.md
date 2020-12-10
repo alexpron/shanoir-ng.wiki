@@ -32,6 +32,14 @@
 * Description: The idea is to have a menu, where technical configurations can be made, for each study.
 * Related issues: [#703](https://github.com/fli-iam/shanoir-ng/issues/703)
 
+## Processed Datasets (Import + Export)
+* Categories: nifti import
+* Proposed by: MK
+* Lead developers: JCD+JL
+* Status: spec to write
+* Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
+* Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
+
 # Upcoming
 
 ## Exposal of meta-data into FAIR repository
