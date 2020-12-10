@@ -65,6 +65,7 @@
 * Status: not started
 * Description: The idea is to use an Excel sheet with patient identifiers with ShUp
 and do a mass import: multi-patient and multi-exam and multi-modality? at once.
+Use BIDS format import for this and shanoir-exchange format, based on BIDS with some minor extensions.
 * Related issues:
 
 ## User agreement form
