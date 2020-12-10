@@ -58,6 +58,16 @@
 * Description: please fill here, usage of schema.org?
 * Related issues:
 
+## Pseudonymisation: cross-modality and optimisations
+* Categories: security, pseudonymisation
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: not started
+* Description: Today the pseudonymisation module in sh-ng is developed for MR, and currently applied
+on CT too, as the most essential informations are removed, but as we will support cross-modality imports:
+MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with different profiles for each.
+* Related issues:
+
 ## ShanoirUploader: Mass imports: multi-exam + multi-patient
 * Categories: import
 * Proposed by: MK
