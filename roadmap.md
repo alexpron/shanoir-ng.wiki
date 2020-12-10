@@ -68,7 +68,7 @@ on CT too, as the most essential informations are removed, but as we will suppor
 MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with different profiles for each.
 * Related issues:
 
-## ShanoirUploader: Mass imports: multi-exam + multi-patient
+## ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)
 * Categories: import
 * Proposed by: MK
 * Lead developer: to be defined
@@ -76,6 +76,15 @@ MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with
 * Description: The idea is to use an Excel sheet with patient identifiers with ShUp
 and do a mass import: multi-patient and multi-exam and multi-modality? at once.
 Use BIDS format import for this and shanoir-exchange format, based on BIDS with some minor extensions.
+* Related issues:
+
+## ShanoirUploader: cross-modality imports
+* Categories: import
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: not started
+* Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
+MR, CT, EEG, PT, US etc.
 * Related issues:
 
 ## User agreement form
