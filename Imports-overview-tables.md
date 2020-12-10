@@ -6,6 +6,7 @@
 5. Extra data (simple files): like .pdf, .doc, .txt, etc.
 6. EEG specific formats: European data format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 7. BIDS
+8. Bruker
 
 # Import types
 ## DICOM/Bruker
