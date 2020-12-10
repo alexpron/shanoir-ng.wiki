@@ -58,6 +58,15 @@
 * Description: please fill here, usage of schema.org?
 * Related issues:
 
+## ShanoirUploader: Mass imports: multi-exam + multi-patient
+* Categories: import
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: not started
+* Description: The idea is to use an Excel sheet with patient identifiers with ShUp
+and do a mass import: multi-patient and multi-exam and multi-modality? at once.
+* Related issues:
+
 ## User agreement form
 * Categories: open data, data sharing, compliance
 * Proposed by: EB, MK
