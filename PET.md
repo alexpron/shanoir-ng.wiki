@@ -144,5 +144,11 @@ For Shanoir NG, changes need to be done in these levels to support the PET Modal
 	/** (0054, 1001) Units */
 	@Column(name = "UNITS", nullable = true, updatable = true)
 	private String units;
+### Import UI:
+No longer need of specific studycard for PET Dataset. 
+Required files about PET_Protocol needed to be checked and edited in a specific part to end the PET data imort.
+### Dataset Detail UI:
+PET Dataset Data needed to be shown and edited here.
+### Script about database change
 
 
