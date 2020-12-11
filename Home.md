@@ -15,6 +15,9 @@
 ### Solr search
 * [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 
+### PET Modality and import
+* [PET Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
+
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
