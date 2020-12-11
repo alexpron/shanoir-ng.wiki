@@ -32,6 +32,13 @@
 * Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And Apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)
 * Related issues:
 
+## Smooth dataset download
+* Categories: maintenance/bug
+* Proposed by: CM
+* Lead developer: 
+* Status: 
+* Description: In collaboration with Shanoir users, update the download of Shanoir datasets to make the process as smooth as possible. This task will include effort on feedback collection (through different means: forms, meetings, etc.) and then implementation of the updates.
+* Related issues:
 
 # In Progress
 
