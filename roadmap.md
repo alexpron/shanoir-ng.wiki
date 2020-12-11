@@ -2,6 +2,7 @@
 
 - [Suggestions by Camille](#suggestions-by-camille)
   * [Shanoir community building](#shanoir-community-building)
+  * [Smooth dataset download](#smooth-dataset-download)
 - [In Progress](#in-progress)
   * [Migration to Angular 10](#migration-to-angular-10)
   * [Migration to Keycloak 11](#migration-to-keycloak-11)
