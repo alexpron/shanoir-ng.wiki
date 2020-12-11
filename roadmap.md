@@ -1,6 +1,6 @@
 # Suggestions by Camille
 
-## Structure and empower Shanoir community
+## Shanoir community building
 * Categories: maintenance
 * Proposed by: CM
 * Lead developer: 
