@@ -144,3 +144,5 @@ For Shanoir NG, changes need to be done in these levels to support the PET Modal
 	/** (0054, 1001) Units */
 	@Column(name = "UNITS", nullable = true, updatable = true)
 	private String units;
+
+
