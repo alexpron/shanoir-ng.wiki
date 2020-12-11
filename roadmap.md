@@ -1,3 +1,14 @@
+# Suggestions by Camille
+
+## Structure and empower Shanoir community
+* Categories: maintenance
+* Proposed by: CM
+* Lead developer: 
+* Status: 
+* Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And Apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)
+* Related issues:
+
+
 # In Progress
 
 ## Migration to Angular 10
