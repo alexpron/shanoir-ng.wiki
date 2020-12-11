@@ -22,7 +22,7 @@
 * Lead developer: JCD
 * Status: ongoing
 * Description: Automatic generation of a BIDS tree per study, using properly configured study cards in Shanoir-NG.
-* Related issues:
+* Related issues: https://github.com/fli-iam/shanoir-ng/issues/469 https://github.com/fli-iam/shanoir-ng/issues/605 
 
 ## Administration - Studies (technical)
 * Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
