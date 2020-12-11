@@ -1,3 +1,27 @@
+# Table of content
+
+- [Suggestions by Camille](#suggestions-by-camille)
+  * [Shanoir community building](#shanoir-community-building)
+- [In Progress](#in-progress)
+  * [Migration to Angular 10](#migration-to-angular-10)
+  * [Migration to Keycloak 11](#migration-to-keycloak-11)
+  * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
+  * [Administration - Studies (technical)](#administration---studies--technical-)
+  * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
+  * [Import PET/TEP/TP modality](#import-pet-tep-tp-modality)
+- [Upcoming](#upcoming)
+  * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
+  * [Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
+  * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
+  * [ShanoirUploader: cross-modality imports](#shanoiruploader--cross-modality-imports)
+  * [User agreement form](#user-agreement-form)
+  * [Defacing of images during import (Dicom import)](#defacing-of-images-during-import--dicom-import-)
+  * [GDPR compliance](#gdpr-compliance)
+  * [Data Access Request](#data-access-request)
+  * [Migration to Spring Boot 2](#migration-to-spring-boot-2)
+  * [ShanoirUploader: Introduce secrets into clients](#shanoiruploader--introduce-secrets-into-clients)
+  * [OFSEP: machine inconsistency dicoms <-> studycards error log writing/tracing](#ofsep--machine-inconsistency-dicoms-----studycards-error-log-writing-tracing)
+
 # Suggestions by Camille
 
 ## Shanoir community building
