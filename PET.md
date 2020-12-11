@@ -3,7 +3,7 @@ PET data are supported and imported into Shanoir old for the Miccai PET Challeng
 
 For Shanoir NG, changes need to be done in these levels to support the PET Modality and import:
 ## PET Protocol:
-/** (0018,1074) Radionuclide Total Dose in bq. */
+    /** (0018,1074) Radionuclide Total Dose in bq. */
 	@Column(name = "RADIONUCLIDE_TOTAL_DOSE", nullable = true, updatable = true)
 	private Integer radionuclideTotalDose;
 
