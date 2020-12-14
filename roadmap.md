@@ -13,6 +13,7 @@
 - [Upcoming](#upcoming)
   * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
+  * [Optimisations on storage space](#optimisations-on-storage-space)
   * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
   * [ShanoirUploader: cross-modality imports](#shanoiruploader--cross-modality-imports)
   * [User agreement form](#user-agreement-form)
@@ -109,6 +110,15 @@
 * Description: Today the pseudonymisation module in sh-ng is developed for MR, and currently applied
 on CT too, as the most essential informations are removed, but as we will support cross-modality imports:
 MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with different profiles for each.
+* Related issues:
+
+## Optimisations on storage space
+* Categories: maintenance
+* Proposed by: EB
+* Lead developer: to be defined
+* Status: not started
+* Description: Today we store all nifti files in parallel to the dicom files, and their are not zipped
+by default. It would be interesting to optimise the storage space usage in relation with the costs.
 * Related issues:
 
 ## ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)
