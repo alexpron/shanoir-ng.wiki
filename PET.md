@@ -2,7 +2,8 @@
 PET data are supported and imported into Shanoir old for the Miccai PET Challenges 2016. Implementations could be found on the [shanoir challenges server](https://shanoir-challenges.irisa.fr/Shanoir/). Specifications could be found here: [Shanoir challenges spec](https://docs.google.com/spreadsheets/d/11K2_7ZsrCn2-0jjpxZqdKFf1TIrqdSoZ965XVWxbik4/edit#gid=0).
 
 For Shanoir NG, changes need to be done in these levels to support the PET Modality and import:
-## PET Protocol:
+## 1. Data model
+### PET Protocol:
     /** (0018,1074) Radionuclide Total Dose in bq. */
 	@Column(name = "RADIONUCLIDE_TOTAL_DOSE", nullable = true, updatable = true)
 	private Integer radionuclideTotalDose;
@@ -144,12 +145,17 @@ For Shanoir NG, changes need to be done in these levels to support the PET Modal
 	/** (0054, 1001) Units */
 	@Column(name = "UNITS", nullable = true, updatable = true)
 	private String units;
+### PET Dataset
+### PET Dataset Acquisition
+### Migration script
+
+## 2. UI
 ### Import UI:
 No longer need of specific studycard for PET Dataset. 
 
 Required files about PET_Protocol needed to be checked and edited in a specific part to end the PET data imort.
 ### Dataset Detail UI:
 PET Dataset Data needed to be shown and edited here.
-### Script about database change
+
 
 
