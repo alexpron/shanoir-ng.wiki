@@ -5,6 +5,26 @@ For Shanoir NG, changes need to be done in these levels to support the PET Modal
 ## 1. Data model
 ### PET Protocol:
 new fiels needed to be introduced here to support the PET Modality:
+| Field                          | Dicom tag| Type | Unit | Required |  
+|--------------------------------|--------|--------|--------|
+| attenuationCorrectionMethod|  (0054, 1101)    |   x    |   x    |
+| convolutionKernel|   x    |   x    |   x    |
+| decayCorrection|   x    |   x    |   x    |
+| decayFactor|        |   x    |   x    |
+| dimensionX|  (0054, 1101)    |   x    |   x    |
+| dimensionY|   x    |   x    |   x    |
+| doseCalibrationFactor|   x    |   x    |   x    |
+| energyWindowLowerLimit|        |   x    |   x    |
+| energyWindowUpperLimit|  (0054, 1101)    |   x    |   x    |
+| numberOfIterations|   x    |   x    |   x    |
+| numberOfSlices|   x    |   x    |   x    |
+| numberOfSubsets|        |   x    |   x    |
+| radionuclideHalfLife|  (0054, 1101)    |   x    |   x    |
+| radionuclideTotalDose|   x    |   x    |   x    |
+| radiopharmaceuticalCode|   x    |   x    |   x    |
+| randomsCorrectionMethod|        |   x    |   x    |
+| randomsCorrectionMethod|        |   x    |   x    |
+| randomsCorrectionMethod|        |   x    |   x    |
 
     /** (0018,1074) Radionuclide Total Dose in bq. */
 	@Column(name = "RADIONUCLIDE_TOTAL_DOSE", nullable = true, updatable = true)
