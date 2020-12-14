@@ -3,7 +3,8 @@ PET data are supported and imported into Shanoir old for the Miccai PET Challeng
 
 For Shanoir NG, changes need to be done in these levels to support the PET Modality and import:
 ## 1. Data model
-### PET Protocol:
+### PET Acquisition Protocol:
+new fiels needed to be introduced here to support the PET Modality:
     /** (0018,1074) Radionuclide Total Dose in bq. */
 	@Column(name = "RADIONUCLIDE_TOTAL_DOSE", nullable = true, updatable = true)
 	private Integer radionuclideTotalDose;
@@ -153,7 +154,7 @@ For Shanoir NG, changes need to be done in these levels to support the PET Modal
 ### Import UI:
 No longer need of specific studycard for PET Dataset. 
 
-Required files about PET_Protocol needed to be checked and edited in a specific part to end the PET data imort.
+Required files about PET_Protocol needed to be checked and edited in a specific part to end the PET data import(Select StudyCard > Details on the PET acquisition protocol). 
 ### Dataset Detail UI:
 PET Dataset Data needed to be shown and edited here.
 
