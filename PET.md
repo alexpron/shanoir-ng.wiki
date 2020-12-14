@@ -150,6 +150,9 @@ new fiels needed to be introduced here to support the PET Modality:
 Pet Dataset Data
 Pet Dataset Metadata
 ### PET Dataset Acquisition
+### PET Acquisition Equipment
+### Coil
+Add "whole-body" and "Other"
 ### Migration script
 
 ## 2. UI
