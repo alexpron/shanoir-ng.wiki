@@ -147,6 +147,8 @@ new fiels needed to be introduced here to support the PET Modality:
 	@Column(name = "UNITS", nullable = true, updatable = true)
 	private String units;
 ### PET Dataset
+Pet Dataset Data
+Pet Dataset Metadata
 ### PET Dataset Acquisition
 ### Migration script
 
