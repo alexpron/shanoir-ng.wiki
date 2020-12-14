@@ -5,168 +5,34 @@ For Shanoir NG, changes need to be done in these levels to support the PET Modal
 ## 1. Data model
 ### PET Protocol:
 new fiels needed to be introduced here to support the PET Modality:
-| Field                          | Dicom tag| Type | Unit | Required |  
-|--------------------------------|--------|--------|--------|
-| attenuationCorrectionMethod|  (0054, 1101)    |   x    |   x    |
-| convolutionKernel|   x    |   x    |   x    |
-| decayCorrection|   x    |   x    |   x    |
-| decayFactor|        |   x    |   x    |
-| dimensionX|  (0054, 1101)    |   x    |   x    |
-| dimensionY|   x    |   x    |   x    |
-| doseCalibrationFactor|   x    |   x    |   x    |
-| energyWindowLowerLimit|        |   x    |   x    |
-| energyWindowUpperLimit|  (0054, 1101)    |   x    |   x    |
-| numberOfIterations|   x    |   x    |   x    |
-| numberOfSlices|   x    |   x    |   x    |
-| numberOfSubsets|        |   x    |   x    |
-| radionuclideHalfLife|  (0054, 1101)    |   x    |   x    |
-| radionuclideTotalDose|   x    |   x    |   x    |
-| radiopharmaceuticalCode|   x    |   x    |   x    |
-| randomsCorrectionMethod|        |   x    |   x    |
-| randomsCorrectionMethod|        |   x    |   x    |
-| randomsCorrectionMethod|        |   x    |   x    |
+| Field                       | Dicom tag | Type | Unit | Required |  
+|-----------------------------|-----------|------|------|----------|
+| attenuationCorrectionMethod | (0054, 1101) | String |   |  |
+| convolutionKernel           |  | String |   |  |
+| decayCorrection | (0054, 1102) | String |   |  |
+| decayFactor | (0054, 1321) | Integer|   |  |
+| dimensionX|  (0028, 0010)   |   Integer |    |   x |
+| dimensionY|  (0028, 0011)   |   Integer |    |   x    |
+| doseCalibrationFactor|      |   Integer   |       |   |
+| energyWindowLowerLimit|      |   Integer   |  KeV     |   |
+| energyWindowUpperLimit|      |   Integer   |  KeV  |   |
+| numberOfIterations|      |   String|       |   |
+| numberOfSlices|  (0054, 0081)    |   Integer   |       |  x |
+| numberOfSubsets|      |   String |       |   |
+| radionuclideHalfLife|  (0018,1075)    |   Double|   sec    |   |
+| radionuclideTotalDose|   (0018,1074)   |   Integer   |       |   |
+| radiopharmaceuticalCode|      |   String|       |   |
+| randomsCorrectionMethod|  (0054, 1100)    |   String|       |   |
+| reconstructionMethod| (0054, 1103)     |   String|       |   |
+| rescaleSlope|  (0028, 1053)    |   Long|       |   |
+| rescaleType|  (0028, 1054)    |   String   |       |   |
+| scatterCorrectionMethod|  (0054, 1105)    |   String|       |   |
+| scatterFractionFactor|      |   Integer   |       |   |
+| units|   (0054, 1001)   |   String|       |   |
+| voxelSizeX|  (0028, 0030)   |   String|  mm  |   x    |
+| voxelSizeY|  (0028, 0030)   |   String| mm   |   x    |
+| voxelSizeZ|  (0018, 0050)   |   String|  mm  |   x    |
 
-    /** (0018,1074) Radionuclide Total Dose in bq. */
-	@Column(name = "RADIONUCLIDE_TOTAL_DOSE", nullable = true, updatable = true)
-	private Integer radionuclideTotalDose;
-
-	/** The unit of measure of the radionuclide total dose, must be in bq. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.BQ)
-	@ManyToOne
-	@JoinColumn(name = "RADIONUCLIDE_TOTAL_DOSE_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure radionuclideTotalDoseUnitOfMeasure;
-	
-	/** (0028, 1053) Rescale Slope */
-	@Column(name = "RESCALE_SLOPE", nullable = true, updatable = true)
-	private Long rescaleSlope;
-	
-	/** (0028, 1054) Rescale Type */
-	@Column(name = "RESCALE_TYPE", nullable = true, updatable = true)
-	private String rescaleType;
-	
-	/** Radiopharmaceutical Code */
-	@Column(name = "RADIOPHARMACEUTICAL_CODE", nullable = true, updatable = true)
-	private String radiopharmaceuticalCode;
-	
-	/** (0018,1075) Radionuclide Half Life in sec. */
-	@Column(name = "RADIONUCLIDE_HALF_LIFE", nullable = true, updatable = true)
-	private Double radionuclideHalfLife;
-	
-	/** The unit of measure of the radionuclide half life, must be in sec. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.SECOND)
-	@ManyToOne
-	@JoinColumn(name = "RADIONUCLIDE_HALF_LIFE_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure radionuclideHalfLifeUnitOfMeasure;
-	
-	/** Energy window lower limit in KeV. */
-	@Column(name = "ENERGY_WINDOW_LOWER_LIMIT", nullable = true, updatable = true)
-	private Integer energyWindowLowerLimit;
-	
-	/** The unit of measure of the energy window lower limit, must be in KeV. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.KEV)
-	@ManyToOne
-	@JoinColumn(name = "ENERGY_WINDOW_LOWER_LIMIT_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure energyWindowLowerLimitUnitOfMeasure;
-	
-	/** Energy window upper limit in KeV. */
-	@Column(name = "ENERGY_WINDOW_UPPER_LIMIT", nullable = true, updatable = true)
-	private Integer energyWindowUpperLimit;
-	
-	/** The unit of measure of the energy window upper limit, must be in KeV. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.KEV)
-	@ManyToOne
-	@JoinColumn(name = "ENERGY_WINDOW_UPPER_LIMIT_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure energyWindowUpperLimitUnitOfMeasure;
-	
-	/** (0054, 1321) Decay Factor */
-	@Column(name = "DECAY_FACTOR", nullable = true, updatable = true)
-	private Integer decayFactor;
-	
-	/** Dose calibration factor */
-	@Column(name = "DOSE_CALIBRATION_FACTOR", nullable = true, updatable = true)
-	private Integer doseCalibrationFactor;
-	
-	/** Scatter fraction factor */
-	@Column(name = "SCATTER_FRACTION_FACTOR", nullable = true, updatable = true)
-	private Integer scatterFractionFactor;
-	
-	/** (0054, 1103) Reconstruction Method */
-	@Column(name = "RECONSTRUCTION_METHOD", nullable = true, updatable = true)
-	private String reconstructionMethod;
-	
-	/** (0054, 1100) Randoms Correction Method */
-	@Column(name = "RANDOM_CORRECTION_METHOD", nullable = true, updatable = true)
-	private String randomsCorrectionMethod;
-	
-	/** (0054, 1102) Decay Correction */
-	@Column(name = "DECAY_CORRECTION", nullable = true, updatable = true)
-	private String decayCorrection;
-	
-	/** (0054, 1105) Scatter Correction Method */
-	@Column(name = "SCATTER_CORRECTION_METHOD", nullable = true, updatable = true)
-	private String scatterCorrectionMethod;
-	
-	/** (0054, 1101) Attenuation Correction Method */
-	@Column(name = "ATTENUATION_CORRECTION_METHOD", nullable = true, updatable = true)
-	private String attenuationCorrectionMethod;
-	
-	/** number of iterations */
-	@Column(name = "NUMBER_OF_ITERATIONS", nullable = true, updatable = true)
-	private String numberOfIterations;
-	
-	/** number of subsets */
-	@Column(name = "NUMBER_OF_SUBSETS", nullable = true, updatable = true)
-	private String numberOfSubsets;
-	
-	/** Convolution kernel */
-	@Column(name = "CONVOLUTION_KERNEL", nullable = true, updatable = true)
-	private String convolutionKernel;
-	
-	/** (0028, 0030) Pixel Spacing in X direction in mm. */
-	@Column(name = "VOXEL_SIZE_X", nullable = false, updatable = true)
-	private String voxelSizeX;
-	
-	/** (0028, 0030) Pixel Spacing in Y direction in mm. */
-	@Column(name = "VOXEL_SIZE_Y", nullable = false, updatable = true)
-	private String voxelSizeY;
-	
-	/** (0018, 0050) Slice Thickness in mm. */
-	@Column(name = "VOXEL_SIZE_Z", nullable = false, updatable = true)
-	private String voxelSizeZ;
-	
-	/** The unit of measure of voxel size X, must be in mm. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.MILLIMETER)
-	@ManyToOne
-	@JoinColumn(name = "VOXEL_SIZE_X_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure voxelSizeXUnitOfMeasure;
-	
-	/** The unit of measure of voxel size Y, must be in mm. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.MILLIMETER)
-	@ManyToOne
-	@JoinColumn(name = "VOXEL_SIZE_Y_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure voxelSizeYUnitOfMeasure;
-	
-	/** The unit of measure of voxel size Z, must be in mm. */
-	@CheckUnit(value = ShanoirRefConstants.REF_UNIT_OF_MEASURE.MILLIMETER)
-	@ManyToOne
-	@JoinColumn(name = "VOXEL_SIZE_Z_UNIT_OF_MEASURE_ID", referencedColumnName = "REF_UNIT_OF_MEASURE_ID")
-	private RefUnitOfMeasure voxelSizeZUnitOfMeasure;
-	
-	/** (0028, 0010) Rows */
-	@Column(name = "DIMENSION_X", nullable = false, updatable = true)
-	private Integer dimensionX;
-	
-	/** (0028, 0011) Columns */
-	@Column(name = "DIMENSION_Y", nullable = false, updatable = true)
-	private Integer dimensionY;
-	
-	/** (0054, 0081) Number of Slices */
-	@Column(name = "NUMBER_OF_SLICES", nullable = false, updatable = true)
-	private Integer numberOfSlices;
-	
-	/** (0054, 1001) Units */
-	@Column(name = "UNITS", nullable = true, updatable = true)
-	private String units;
 ### PET Dataset
 Pet Dataset Data
 Pet Dataset Metadata
