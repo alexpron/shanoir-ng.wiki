@@ -1,7 +1,7 @@
 # PET Modality and import in Shanoir NG
 PET data are supported and imported into Shanoir old for the Miccai PET Challenges 2016. Implementations could be found on the [shanoir challenges server](https://shanoir-challenges.irisa.fr/Shanoir/). Specifications could be found here: [Shanoir challenges spec](https://docs.google.com/spreadsheets/d/11K2_7ZsrCn2-0jjpxZqdKFf1TIrqdSoZ965XVWxbik4/edit#gid=0).
 
-For Shanoir NG, changes need to be done in these levels to support the PET Modality and import:
+For Shanoir NG, changes need to be done in these three levels below to support the PET Modality and import:
 ## 1. Data model
 ### PET Protocol:
 new fiels needed to be introduced here to support the PET Modality:
@@ -42,13 +42,18 @@ Pet Dataset Metadata
 Add "whole-body" and "Other"
 ### Migration script
 
-## 2. UI
+## 2. View
 ### Import UI:
 No longer need of specific studycard for PET Dataset. 
 
 Required files about PET_Protocol needed to be checked and edited in a specific part to end the PET data import(Select StudyCard > Details on the PET acquisition protocol). 
 ### Dataset Detail UI:
 PET Dataset Data and PET Dataset MetaData needed to be shown and edited here.
+
+## 3. Controler
+### PET Dataset Strategy
+### PET Dataset Acquisition Strategy
+### PET Protocol Strategy
 
 
 
