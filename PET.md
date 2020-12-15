@@ -33,6 +33,8 @@ new fiels needed to be introduced here to support the PET Modality:
 | voxelSizeY|  (0028, 0030)   |   String| mm   |   x    |
 | voxelSizeZ|  (0018, 0050)   |   String|  mm  |   x    |
 
+
+**Question: the 6 required fields are mandatory for PET challenges. Are they also mandatory for all PET data to be imported into Shanoir NG?**
 ### PET Dataset
 Pet Dataset Data
 Pet Dataset Metadata
@@ -48,10 +50,10 @@ No longer need of specific studycard for PET Dataset.
 
 Required fields about PET_Protocol needed to be checked and edited in a specific part to end the PET data import (See Shanoir old, penultimate step of Dicom import: Select StudyCard > Details on the PET acquisition protocol).
 
-GUI Proposal 1: 
+**GUI Proposal 1**: 
 At the second step of import (Select Series), display and check the 5 Dicom tags corresponding to the 6 required fields about PET_Protocol. The "next" button could be clicked if and only if all of these fields are presented here. Otherwise, propose the edition of these fields before the next step.
 
-GUI Proposal 2: 
+**GUI Proposal 2**: 
 Add one step between the 3rd step (clinical context) and the last step (finish). Like Shanoir old, here we check the details of the PET acquisition protocol before the end of an import.
  
 ### Dataset Detail UI:
