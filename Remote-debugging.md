@@ -14,7 +14,7 @@ Profile: dev
 
 Deploy project with maven
 
-Launch projet with docker-compose or bottstrap.sh
+Launch projet with docker-compose or bootstrap.sh
 
 **3) Change config of Nginx to map shanoir-ng-import to local MS in shanoir-ng-nginx**
 
