@@ -60,11 +60,11 @@ Add one step between the 3rd step (clinical context) and the last step (finish).
 PET Dataset Data and PET Dataset MetaData needed to be shown and edited here.
 
 ## 3. Controler
-In the microservice datasets, these entities below needed to be added into Shanoir NG, to construct the data model of PET Dataset, PET Dataset Acquisition, PET Protocol, etc..
-### PET Dataset Strategy
-### PET Dataset Acquisition Strategy
-### PET Protocol Strategy
+### In the microservice datasets, these entities below needed to be added into Shanoir NG, to construct the data model of PET Dataset, PET Dataset Acquisition, PET Protocol, etc..
+* PET Dataset Strategy
+* PET Dataset Acquisition Strategy
+* PET Protocol Strategy
 
-In the microservice import, Dicom files need to be analyzed. In the serie level, the 5 required dicom tags will be extracted and added to the importJob.json. 
+### In the microservice import, Dicom files need to be analyzed. In the serie level, the 5 required dicom tags will be extracted and added to the importJob.json. 
 
 
