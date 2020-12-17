@@ -36,8 +36,8 @@ new fiels needed to be introduced here to support the PET Modality:
 
 **Question: the 6 required fields are mandatory for PET challenges. Are they also mandatory for all PET data to be imported into Shanoir NG?**
 ### PET Dataset
-Pet Dataset Data
-Pet Dataset Metadata
+### Pet Dataset Data
+### Pet Dataset Metadata
 ### PET Dataset Acquisition
 ### PET Acquisition Equipment
 ### Coil
