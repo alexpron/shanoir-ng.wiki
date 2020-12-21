@@ -33,11 +33,15 @@ Clean up certificate (PKIX exception in outside docker-compose MS, to do only th
 
 Get certificate with browser from https://shanoir-ng-nginx
 
+On your own machine:
+
 `cd /path_of_the_certificate`
 
 `sudo keytool -delete -alias shanoir-ng-nginx`
 
 `sudo keytool -import -alias shanoir-ng-nginx -file shanoir-ng-nginx.crt -keystore $JAVA_HOME/jre/lib/security/cacerts`
+
+The password of the certificat could be asked here. Use the default one ('changeit')
 
 **Share a common folder (example /tmp folder for import purpose)**
 
