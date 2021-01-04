@@ -1,3 +1,9 @@
+ShanoirUploader is a desktop client for the Shanoir server (see screenshot).
+
+It can query a PACS, download images from the PACS and pseudonymise the images before sending them to a Shanoir server.
+It can access images on the file system too, with or without DICOMDIR.
+
+
 This page summarizes all documentation on ShanoirUploader.
 
 * [**Installation Guide**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Installation)
