@@ -4,7 +4,7 @@ PET data are supported and imported into Shanoir old for the Miccai PET Challeng
 For Shanoir NG, changes need to be done in these three levels below to support the PET Modality and import:
 ## 1. Data model
 ### PET Protocol:
-new fiels needed to be introduced here to support the PET Modality:
+new fields needed to be introduced here to support the PET Modality:
 | Field                       | Dicom tag | Type | Unit | Required |  
 |-----------------------------|-----------|------|------|----------|
 | attenuationCorrectionMethod | (0054, 1101) | String |   |  |
