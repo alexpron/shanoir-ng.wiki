@@ -8,17 +8,17 @@ new fiels needed to be introduced here to support the PET Modality:
 | Field                       | Dicom tag | Type | Unit | Required |  
 |-----------------------------|-----------|------|------|----------|
 | attenuationCorrectionMethod | (0054, 1101) | String |   |  |
-| convolutionKernel           |  | String |   |  |
+| convolutionKernel           | (0018,1210) | String |   |  |
 | decayCorrection | (0054, 1102) | String |   |  |
 | decayFactor | (0054, 1321) | Integer|   |  |
 | dimensionX|  (0028, 0010)   |   Integer |    |   x |
 | dimensionY|  (0028, 0011)   |   Integer |    |   x    |
-| doseCalibrationFactor|      |   Integer   |       |   |
-| energyWindowLowerLimit|      |   Integer   |  KeV     |   |
-| energyWindowUpperLimit|      |   Integer   |  KeV  |   |
-| numberOfIterations|      |   String|       |   |
+| doseCalibrationFactor|  (0054,1322)    |   Integer   |       |   |
+| energyWindowLowerLimit|  (0054,0014)    |   Integer   |  KeV     |   |
+| energyWindowUpperLimit| (0054,0015)     |   Integer   |  KeV  |   |
+| numberOfIterations|   (0018,9739)   |   String|       |   |
 | numberOfSlices|  (0054, 0081)    |   Integer   |       |  x |
-| numberOfSubsets|      |   String |       |   |
+| numberOfSubsets| (0018,9740)     |   String |       |   |
 | radionuclideHalfLife|  (0018,1075)    |   Double|   sec    |   |
 | radionuclideTotalDose|   (0018,1074)   |   Integer   |       |   |
 | radiopharmaceuticalCode|      |   String|       |   |
@@ -27,7 +27,7 @@ new fiels needed to be introduced here to support the PET Modality:
 | rescaleSlope|  (0028, 1053)    |   Long|       |   |
 | rescaleType|  (0028, 1054)    |   String   |       |   |
 | scatterCorrectionMethod|  (0054, 1105)    |   String|       |   |
-| scatterFractionFactor|      |   Integer   |       |   |
+| scatterFractionFactor|  (0054,1323)    |   Integer   |       |   |
 | units|   (0054, 1001)   |   String|       |   |
 | voxelSizeX|  (0028, 0030)   |   String|  mm  |   x    |
 | voxelSizeY|  (0028, 0030)   |   String| mm   |   x    |
@@ -40,6 +40,7 @@ new fiels needed to be introduced here to support the PET Modality:
 ### Pet Dataset Metadata
 ### PET Dataset Acquisition
 ### PET Acquisition Equipment
+### PET Protocol
 ### Coil
 Add "whole-body" and "Other"
 ### Migration script
@@ -58,6 +59,9 @@ Add one step between the 3rd step (clinical context) and the last step (finish).
  
 ### Dataset Detail UI:
 PET Dataset Data and PET Dataset MetaData needed to be shown and edited here.
+
+### Dataset Acquisition Detail UI:
+PET Protocol needed to be shown and edited here.
 
 ## 3. Controler
 ### In the microservice datasets, these entities below needed to be added into Shanoir NG, to construct the data model of PET Dataset, PET Dataset Acquisition, PET Protocol, etc..
