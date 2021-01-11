@@ -29,9 +29,9 @@ new fields needed to be introduced here to support the PET Modality:
 | scatterCorrectionMethod|  (0054, 1105)    |   String|       |   |
 | scatterFractionFactor|  (0054,1323)    |   Integer   |       |   |
 | units|   (0054, 1001)   |   String|       |   |
-| voxelSizeX|  (0028, 0030)   |   String|  mm  |   x    |
-| voxelSizeY|  (0028, 0030)   |   String| mm   |   x    |
-| voxelSizeZ|  (0018, 0050)   |   String|  mm  |   x    |
+| voxelSizeX|  (0028, 0030)   |   Double|  mm  |   x    |
+| voxelSizeY|  (0028, 0030)   |   Double| mm   |   x    |
+| voxelSizeZ|  (0018, 0050)   |   Double|  mm  |   x    |
 
 
 **Question: the 6 required fields are mandatory for PET challenges. Are they also mandatory for all PET data to be imported into Shanoir NG?**
@@ -41,8 +41,7 @@ new fields needed to be introduced here to support the PET Modality:
 ### PET Dataset Acquisition
 ### PET Acquisition Equipment
 ### PET Protocol
-### Coil
-Add "whole-body" and "Other"
+
 ### Migration script
 
 ## 2. View
