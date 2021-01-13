@@ -148,6 +148,7 @@ url = 'https://' + server_domain + '/shanoir-ng/studies/acquisitionequipments/24
 print(json.dumps(rest_get(url), indent=4, sort_keys=True))
 
 # download a given dataset as nifti into the current folder
+# !!! You might not have the right to download this dataset, change 100 to a dataset id that you can download
 url = 'https://' + server_domain + '/shanoir-ng/datasets/datasets/download/100?format=nii' # ?format=dcm for dicom
 dl_request = rest_get(url)
 filename = re.findall('filename=(.+)', dl_request.headers.get('Content-Disposition'))[0]
