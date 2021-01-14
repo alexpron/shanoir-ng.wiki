@@ -55,7 +55,7 @@ The aim is to help you to use the Shanoir REST API not only with Python but also
 * The given exemples only read data, so we use http GET. If you need to save data on Shanoir you might want to use POST or PUT.
 * `rest_get()` uses `ask_access_token()` (that asks your password) and `refresh_access_token()` if needed
 
-```
+```python
 import requests
 import json
 import getpass
