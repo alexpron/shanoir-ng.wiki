@@ -10,7 +10,7 @@ between General and Default access level, called Consent form.
 
 Consent form (charte) type:
 1. PDF file and/or
-2. Web link (http/https://xxx)
+2. Web link (http/https)
 
 Each time a study administrator uploads a new version of this pdf, the file is versioned by default,
 starting with version 1, then version 2, version 3 etc.
