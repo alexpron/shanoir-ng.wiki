@@ -36,3 +36,16 @@ having the proper rights, see the rights management in Shanoir-NG : https://gith
 
 This specification is linked to the ideas on:
 https://open-brain-consent.readthedocs.io/en/stable/index.html
+
+# Implementation proposal
+## MS Studies
+User is added as member to study with consent form:
+1. store its user_rights in ms_studies database
+2. send an event to MS users, that a consent form will have to be displayed
+This event includes the StudyUserCommand, with the rights given
+
+## MS Users
+1. Check for open consent form requests to display to the user after login
+2. Manage consent form acceptance for versions
+3. broadcast StudyUserCommand for datasets and import, when accepted
+
