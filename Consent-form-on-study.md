@@ -32,5 +32,7 @@ This introduces a new level of security into sh-ng, that data access will have t
 acceptance of the latest version of the consent form, next to him being member of the study and
 having the proper rights, see the rights management in Shanoir-NG : https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification.
 
+**Work for existing and newly created studies**
+
 This specification is linked to the ideas on:
 https://open-brain-consent.readthedocs.io/en/stable/index.html
