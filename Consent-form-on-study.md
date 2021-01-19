@@ -9,12 +9,15 @@ as for the study protocol file will be used, as a base. A new area should be int
 between General and Default access level, called Consent form.
 
 Consent form (charte) type:
-1. PDF file and/or
-
+- Simple PDF file
 - Dev version 1.0: the consent form can be managed as the study protocol file and can be deleted too or replaced by the
 study responsible
 - Dev version 2.0: each time a study administrator uploads a new version of this pdf, the file is versioned by default,
 starting with version 1, then version 2, version 3 etc.
+
+An user can upload a .pdf file to a study (see protocol file today) and the pdf contains the "charte“.
+As it could be important to prove what the pdf contained, we should not propose a solution with a
+web link. All outside web resources can change at any time, so we should have a real copy of the entire „charte“ on our hard disk.
 
 # 2) User login, new member to study _studyWithConsentForm_, display consent form (charte)
 Version 1) For each study with a consent form the user will have to accept (checkbox) the consent form.
