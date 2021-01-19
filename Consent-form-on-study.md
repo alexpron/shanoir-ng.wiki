@@ -10,9 +10,10 @@ between General and Default access level, called Consent form.
 
 Consent form (charte) type:
 1. PDF file and/or
-2. Web link (http/https)
 
-Each time a study administrator uploads a new version of this pdf, the file is versioned by default,
+- Dev version 1.0: the consent form can be managed as the study protocol file and can be deleted too or replaced by the
+study responsible
+- Dev version 2.0: each time a study administrator uploads a new version of this pdf, the file is versioned by default,
 starting with version 1, then version 2, version 3 etc.
 
 # 2) User login, new member to study _studyWithConsentForm_, display consent form (charte)
