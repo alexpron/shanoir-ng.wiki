@@ -128,7 +128,7 @@ MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DIC
 * Lead developer: to be defined
 * Status: specification started
 * Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
-* Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Consent-form-on-study)
+* Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Data-User-Agreement-(DUA)-form-on-study)
 
 ## Defacing of images during import (Dicom import)
 * Categories: open data, compliance
