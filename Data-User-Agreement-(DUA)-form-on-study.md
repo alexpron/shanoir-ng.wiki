@@ -37,8 +37,8 @@ having the proper rights, see the rights management in Shanoir-NG : https://gith
 **Work for existing and newly created studies**
 
 This specification is linked to the ideas on:
-https://open-brain-consent.readthedocs.io/en/stable/index.html
-https://open-brain-consent.readthedocs.io/en/stable/gdpr/data_user_agreement.html
+- https://open-brain-consent.readthedocs.io/en/stable/index.html
+- https://open-brain-consent.readthedocs.io/en/stable/gdpr/data_user_agreement.html
 
 # Implementation proposal
 ## MS Studies
