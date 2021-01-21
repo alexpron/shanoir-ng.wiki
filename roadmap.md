@@ -44,20 +44,12 @@
 
 # In Progress
 
-## Migration to Angular 10
-* Categories: maintenance
-* Proposed by: AM
-* Lead developer: AM
-* Status: nearly finished
-* Description: The entire web frontend is developed using Angular 6 at the moment. Migrate to Angular 10 to update the frontend library for faster frontend development using Angular CLI.
-* Related issues:
-
-## Migration to Keycloak 11
+## Migration to Keycloak 12.0.1
 * Categories: maintenance, security
 * Proposed by: MK
-* Lead developer: MK
-* Status: ongoing
-* Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v11.0.3.
+* Lead developers: MK, JL
+* Status: ongoing, waiting for final GUI adaptations
+* Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v12.0.1.
 * Related issues:
 
 ## Automatic export of BIDS (niftis+dicoms)
@@ -83,14 +75,6 @@
 * Status: spec to write
 * Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
 * Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
-
-## Import PET/TEP/TP modality
-* Categories: import
-* Proposed by: MK
-* Lead developers: YC
-* Status: spec to write, work to split
-* Description: Finish the migration: import of PET/TEP/TP dicom files already implemented on challenges branch.
-* Related issues: [#252](https://github.com/fli-iam/shanoir-ng/issues/252)
 
 # Upcoming
 
