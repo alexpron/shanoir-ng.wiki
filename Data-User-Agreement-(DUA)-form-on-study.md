@@ -45,8 +45,11 @@ This specification is linked to the ideas on:
 ### Data User Agreement PDF (charte) management
 implemented exactly similar to study protocol file
 
-### StudyUser, extend for column "consentFormAccepted"
-empty and consent form exists: ask user with next login
+### StudyUser, extend for column "isTransient"
+If a DUA exists and if an user is added to a study, his StudyUser object is flagged
+as isTransient = true. For the StudyUserRights checks only StudyUser isTransient = false
+are considered.
+
 ### Login of user
 1. Check for open consent form requests to display to the user after login
 2. Manage consent form acceptance
