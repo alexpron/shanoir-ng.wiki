@@ -42,8 +42,9 @@ This specification is linked to the ideas on:
 
 # Implementation proposal
 ## MS Studies
-### Consent form (charte) management
+### Data User Agreement PDF (charte) management
 implemented exactly similar to study protocol file
+
 ### StudyUser, extend for column "consentFormAccepted"
 empty and consent form exists: ask user with next login
 ### Login of user
