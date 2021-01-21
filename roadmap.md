@@ -5,7 +5,7 @@
   * [Smooth dataset download](#smooth-dataset-download)
 - [In Progress](#in-progress)
   * [Migration to Angular 10](#migration-to-angular-10)
-  * [Migration to Keycloak 12](#migration-to-keycloak-12.0.1)
+  * [Migration to Keycloak 12](#migration-to-keycloak-1201)
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
   * [Administration - Studies (technical)](#administration---studies--technical-)
   * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
