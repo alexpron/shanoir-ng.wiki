@@ -21,6 +21,7 @@
   * [Migration to Spring Boot 2](#migration-to-spring-boot-2)
   * [ShanoirUploader: Introduce secrets into clients](#shanoiruploader--introduce-secrets-into-clients)
   * [OFSEP: machine inconsistency dicoms <-> studycards error log writing/tracing](#ofsep--machine-inconsistency-dicoms-----studycards-error-log-writing-tracing)
+  * [PACS-Interface for Shanoir-NG](#pacs--interface-for-shanoir--ng)
 
 # Suggestions by Camille
 
