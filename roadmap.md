@@ -180,3 +180,15 @@ to be ready for the upcoming evolutions with Java EE concerning GraalVM.
 the machine informations from a dicom file and compare them with the values of the acqu equipement
 used related to the study card: in case of difference: log it and share with the OFSEP.
 * Related issues:
+
+## PACS-Interface for Shanoir-NG
+* Categories: API development
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: not started
+* Description: Today Shanoir-NG does not expose a DICOM interface to the outside world.
+It does not process external C-STORE or REST STORE transactions, see
+[DICOM standard](http://dicom.nema.org/medical/dicom/current/output/html/part18.html#sect_10.5).
+We could expose this interface with a second PACS using docker-compose to provide it and
+temporary store the images, that they could be imported using the Import from PACS feature.
+* Related issues:
