@@ -192,4 +192,5 @@ It does not process external C-STORE or REST STORE transactions, see
 [DICOM standard](http://dicom.nema.org/medical/dicom/current/output/html/part18.html#sect_10.5).
 We could expose this interface with a second PACS using docker-compose to provide it and
 temporary store the images, that they could be imported using the Import from PACS feature.
+This would allow centers to directly push into Shanoir from the IRM console.
 * Related issues:
