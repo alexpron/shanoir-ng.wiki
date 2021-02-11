@@ -49,6 +49,8 @@ On Linux, `host.docker.internal` must be replaced with the host IP (see [this di
 
 `sed -i 's,import:9903,172.17.0.1:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
 
+Note: you could also print the file from the nginx container `cat /etc/nginx/shanoir.conf` or copy it on your host `docker cp shanoir-ng-nginx:/etc/nginx/shanoir.conf .`, then edit it in your favorite editor, and copy it back on the container: `docker cp shanoir.conf shanoir-ng-nginx:/etc/nginx/`. Then reload nginx in the container `nginx -s reload`.
+
 **Possible errors:**
 Clean up certificate (PKIX exception in outside docker-compose MS, to do only the first time)
 
