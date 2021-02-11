@@ -6,25 +6,46 @@ Example with shanoir-ng-import
 
 **1) Create a new Spring Boot App Debug configuration**
 
-Project: shanoir-ng-import
+Right-click on the shanoir-ng-import project, choose "Debug as > debug configurations..."
 
-Profile: dev
+In the Debug Configurations window, double click the Spring Boot App in the left menu to create a new config. 
+
+In the Spring Boot tab, choose:
+
+    - Project: shanoir-ng-import
+
+    - Main type: org.shanoir.ng.ShanoirDatasetApplication
+
+    - Profile: dev
+
+In the arguments tab you can add "-Djava.security.egd=file:/dev/./urandom" to the VM arguments.
+
+In the JRE tab, choose the JRE you want to use ; it will be important to import the certificate in this specific JRE.
 
 **2) Start shanoir-ng dev locally**
 
-Deploy project with maven
+Deploy project with maven: 
+ - in shanoir-ng-parent: `mvn install -DskipTests`.
 
-Launch projet with docker-compose or bootstrap.sh
+Launch projet with docker-compose or bootstrap.sh: 
+ - in the root folder: 
+   - `docker-compose -f docker-compose.yml -f docker-compose-dev.yml build`,
+   - `docker-compose -f docker-compose.yml -f docker-compose-dev.yml up`.
 
 **3) Change config of Nginx to map shanoir-ng-import to local MS in shanoir-ng-nginx**
 
-`docker-compose exec nginx sh`
+Enter the nginx container to modify the nginx configuration and reload nginx so that it redirects to the proper development ports:
 
-WINDOWS
+`docker-compose exec nginx bash`
+
+On Windows and Mac you can use `host.docker.internal` for the host IP:
 
 `sed -i 's,import:9903,host.docker.internal:9923/,g' /etc/nginx/shanoir.conf && nginx -s reload`
 
-LINUX
+This will replace `import:9903` by `host.docker.internal:9923` in `/etc/nginx/shanoir.conf`.
+It will then reload the nginx configuration.
+
+On Linux, `host.docker.internal` must be replaced with the host IP (see [this discussion](https://stackoverflow.com/questions/22944631/how-to-get-the-ip-address-of-the-docker-host-from-inside-a-docker-container)):
 
 `sed -i 's,import:9903,172.17.0.1:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
 
@@ -32,12 +53,13 @@ LINUX
 Clean up certificate (PKIX exception in outside docker-compose MS, to do only the first time)
 
 Get certificate with browser from https://shanoir-ng-nginx
+or copy it from the nginx container: `docker cp shanoir-ng-nginx:/etc/ssl/certs/java/shanoir-ng-nginx.crt .`.
 
-On your own machine:
+On your own machine, make sure `$JAVA_HOME` points to the same JRE as you debug configuration in Eclipse (or modify the following paths accordingly):
 
-`cd /path_of_the_certificate`
+`cd /path_of_the_certificate` (the `shanoir-ng-nginx.crt` you just copied in the host, or the one you downloaded from your browser)
 
-`sudo keytool -delete -alias shanoir-ng-nginx`
+`sudo keytool -delete -alias shanoir-ng-nginx -keystore $JAVA_HOME/jre/lib/security/cacerts`
 
 `sudo keytool -import -alias shanoir-ng-nginx -file shanoir-ng-nginx.crt -keystore $JAVA_HOME/jre/lib/security/cacerts`
 
