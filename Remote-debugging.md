@@ -65,10 +65,11 @@ On Linux, `host.docker.internal` must be replaced with the host IP (see [this di
 Note: you could also print the file from the nginx container `cat /etc/nginx/shanoir.conf` or copy it on your host `docker cp shanoir-ng-nginx:/etc/nginx/shanoir.conf .`, then edit it in your favorite editor, and copy it back on the container: `docker cp shanoir.conf shanoir-ng-nginx:/etc/nginx/`. Then reload nginx in the container `nginx -s reload`.
 
 **Possible errors:**
+
 Clean up certificate (PKIX exception in outside docker-compose MS, to do only the first time)
 
 Get certificate with browser from https://shanoir-ng-nginx
-or copy it from the nginx container: `docker cp shanoir-ng-nginx:/etc/ssl/certs/java/shanoir-ng-nginx.crt .`.
+or copy it from the users container: `docker cp users:/etc/ssl/certs/java/shanoir-ng-nginx.crt .`.
 
 On your own machine, make sure `$JAVA_HOME` points to the same JRE as you debug configuration in Eclipse (or modify the following paths accordingly):
 
