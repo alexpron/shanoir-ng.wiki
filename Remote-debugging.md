@@ -1,10 +1,16 @@
 # [New Method]
-With this method, we will launch a microservice in debug mode inside Eclipse with Spring boot plugin. A change in the code can be made and the microservice restarted in less then 20 seconds.
+With this method, we will launch a microservice in debug mode inside Eclipse or Visual Studio Code with Spring boot plugin. A change in the code can be made and the microservice restarted in less then 20 seconds.
+
 Example with shanoir-ng-import
 
-**0) Install Spring Boot plugin for Eclipse**
+**0) Install Spring Boot plugin**
+
+In Eclipse, menu `Help > Eclipse Marketplace...`, search `Spring Tools 3` and install.
+In Visual Studio Code, go to the extensions panel `Ctrl + Shift + P` > `Extensions: Install Extensions...` and install `Spring Boot Extension Pack`.
 
 **1) Create a new Spring Boot App Debug configuration**
+
+#### In Eclipse
 
 Right-click on the shanoir-ng-import project, choose "Debug as > debug configurations..."
 
@@ -21,6 +27,57 @@ In the Spring Boot tab, choose:
 In the arguments tab you can add "-Djava.security.egd=file:/dev/./urandom" to the VM arguments.
 
 In the JRE tab, choose the JRE you want to use ; it will be important to import the certificate in this specific JRE.
+
+#### In Visual Studio Code
+
+Modify your User `settings.json` (located at `/Users/Username/Library/Application Support/Code/User/settings.json` on mac) to set the default java runtime environment to 1.8.281.09.
+
+For example:
+
+```
+
+    "java.configuration.runtimes": [
+        {
+          "name": "JavaSE-1.8",
+          "path": "/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home",
+          "default": true
+        },
+        {
+          "name": "JavaSE-11",
+          "path": "/Library/Java/JavaVirtualMachines/jdk-11.0.7.jdk/Contents/Home",
+        },
+      ],
+```
+
+Then, create a `.vscode/launch.json` file in your shanoir project, so that java uses the dev profile:
+
+```
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-Datasets",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "mainClass": "org.shanoir.ng.ShanoirDatasetApplication",
+            "projectName": "shanoir-ng-datasets",
+            "args": "--spring.profiles.active=dev"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-Import",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "mainClass": "org.shanoir.ng.ShanoirImportApplication",
+            "projectName": "shanoir-ng-import",
+            "args": "--spring.profiles.active=dev"
+        }
+    ]
+}
+```
+It could obviously contain more projects.
 
 **2) Start shanoir-ng locally (in development mode)**
 
@@ -44,6 +101,8 @@ Launch projet with docker-compose or bootstrap.sh:
 **Note:** you can create a nice alias in your `~/.bashrc` (or equivalent, `.zshrc` on mac): 
 `alias dcd="docker-compose -f docker-compose.yml -f docker-compose-dev.yml"`
 then you can use it in many ways: `dcd up`, `dcd build import` or `dcd up datasets`...
+
+Now you can launch the project in Eclipse (Debug button > choose the configuration you created) or in Visual Studio Code (go to the `Run` panel `Cmd + Shift + D` and choose the configuration you created in the top left menu). This will launch the service which will connect to the waiting container.
 
 **3) Change config of Nginx to map shanoir-ng-import to local MS in shanoir-ng-nginx**
 
