@@ -27,10 +27,19 @@ In the JRE tab, choose the JRE you want to use ; it will be important to import 
 Deploy project with maven: 
  - in shanoir-ng-parent: `mvn install -DskipTests`.
 
+Modify the `Dockerfile` of the service you want to debug: 
+ - Set the Entrypoint of `docker-compose/import/Dockerfile` to `ENTRYPOINT ["/bin/entrypoint", "java", "-Xdebug", "-Xrunjdwp:transport=dt_socket,server=y,address=9913,suspend=y", "-Djava.security.egd=file:/dev/./urandom", "-Dspring.profiles.active=dev", "-jar", "/shanoir-ng-import.jar"]` by decommenting / commenting the last lines accordingly.
+
+Now, the docker container will wait for a remote debugger to connect and launch the service.
+
 Launch projet with docker-compose or bootstrap.sh: 
  - in the root folder: 
    - `docker-compose -f docker-compose.yml -f docker-compose-dev.yml build`,
    - `docker-compose -f docker-compose.yml -f docker-compose-dev.yml up`.
+
+**Note:** you can create a nice alias in your `~/.bashrc` (or equivalent, `.zshrc` on mac): 
+`alias dcd="docker-compose -f docker-compose.yml -f docker-compose-dev.yml"`
+then you can use it in many ways: `dcd up`, `dcd build import` or `dcd up datasets`...
 
 **3) Change config of Nginx to map shanoir-ng-import to local MS in shanoir-ng-nginx**
 
