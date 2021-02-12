@@ -22,7 +22,7 @@ In the arguments tab you can add "-Djava.security.egd=file:/dev/./urandom" to th
 
 In the JRE tab, choose the JRE you want to use ; it will be important to import the certificate in this specific JRE.
 
-**2) Start shanoir-ng dev locally**
+**2) Start shanoir-ng locally (in development mode)**
 
 Deploy project with maven: 
  - in shanoir-ng-parent: `mvn install -DskipTests`.
@@ -31,6 +31,10 @@ Modify the `Dockerfile` of the service you want to debug:
  - Set the Entrypoint of `docker-compose/import/Dockerfile` to `ENTRYPOINT ["/bin/entrypoint", "java", "-Xdebug", "-Xrunjdwp:transport=dt_socket,server=y,address=9913,suspend=y", "-Djava.security.egd=file:/dev/./urandom", "-Dspring.profiles.active=dev", "-jar", "/shanoir-ng-import.jar"]` by decommenting / commenting the last lines accordingly.
 
 Now, the docker container will wait for a remote debugger to connect and launch the service.
+
+Make sure your local project can write in `/var/log/shanoir-ng-logs/`.
+If not, create the directory: `sudo mkdir /var/log/shanoir-ng-logs/`
+and modify the permissions: `sudo chown -R user:group /var/log/shanoir-ng-logs/` (to see you username and group: `ls -alh ~`, it shows the current user and group owning the home directory).
 
 Launch projet with docker-compose or bootstrap.sh: 
  - in the root folder: 
