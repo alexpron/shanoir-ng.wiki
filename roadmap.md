@@ -33,10 +33,11 @@
 
 ## Data User Agreement (DUA)
 * Categories: open data, data sharing, compliance
-* Proposed by: EB, MK
-* Lead developer: to be defined
+* Proposed by: EB, CM, MK
+* Lead developers: MK+JL
 * Status: dev finished, waiting for first testers response
-* Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
+* Description: A study administrator can upload a DUA file in form of a PDF. Each member of the study has to accept
+the DUA before getting access to the data.
 * Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Data-User-Agreement-(DUA)-form-on-study)
 
 ## Automatic export of BIDS (niftis+dicoms)
