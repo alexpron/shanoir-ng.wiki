@@ -1,8 +1,5 @@
 # Table of content
 
-- [Suggestions by Camille](#suggestions-by-camille)
-  * [Shanoir community building](#shanoir-community-building)
-  * [Smooth dataset download](#smooth-dataset-download)
 - [In Progress](#in-progress)
   * [Migration to Keycloak 12](#migration-to-keycloak-1201)
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
@@ -12,6 +9,7 @@
   * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
   * [Optimisations on storage space](#optimisations-on-storage-space)
+  * [Refactor file management](#refactor-file-management)
   * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
   * [ShanoirUploader: cross-modality imports](#shanoiruploader--cross-modality-imports)
   * [User agreement form](#user-agreement-form)
@@ -23,7 +21,7 @@
   * [OFSEP: machine inconsistency dicoms <-> studycards error log writing/tracing](#ofsep--machine-inconsistency-dicoms-----studycards-error-log-writing-tracing)
   * [PACS-Interface for Shanoir-NG](#pacs-interface-for-shanoir-ng)
 
-# Suggestions by Camille
+# In Progress
 
 ## Shanoir community building
 * Categories: maintenance
@@ -33,23 +31,13 @@
 * Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And Apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)
 * Related issues:
 
-## Smooth dataset download
-* Categories: maintenance/bug
-* Proposed by: CM
-* Lead developer: 
-* Status: 
-* Description: In collaboration with Shanoir users, update the download of Shanoir datasets to make the process as smooth as possible. This task will include effort on feedback collection (through different means: forms, meetings, etc.) and then implementation of the updates.
-* Related issues:
-
-# In Progress
-
-## Migration to Keycloak 12.0.1
-* Categories: maintenance, security
-* Proposed by: MK
-* Lead developers: MK, JL
-* Status: ongoing, waiting for final GUI adaptations
-* Description: Currently Keycloak v4.6.0Final is used. Migrate to the latest version of Keycloak, currently v12.0.1.
-* Related issues:
+## Data User Agreement (DUA)
+* Categories: open data, data sharing, compliance
+* Proposed by: EB, MK
+* Lead developer: to be defined
+* Status: dev finished, waiting for first testers response
+* Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
+* Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Data-User-Agreement-(DUA)-form-on-study)
 
 ## Automatic export of BIDS (niftis+dicoms)
 * Categories: exports
@@ -70,8 +58,8 @@
 ## Processed Datasets (Import + Export)
 * Categories: nifti import
 * Proposed by: MK
-* Lead developers: JCD+JL
-* Status: spec to write
+* Lead developers: AM
+* Status: dev is ongoing
 * Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
 * Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
 
@@ -104,6 +92,14 @@ MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with
 by default. It would be interesting to optimise the storage space usage in relation with the costs.
 * Related issues:
 
+## Refactor file management
+* Categories: maintenance
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: issue written for discussion
+* Description: Files are today stored with multiple implementations. The idea is to unify the code.
+* Related issues: [#834](https://github.com/fli-iam/shanoir-ng/issues/834)
+
 ## ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)
 * Categories: import
 * Proposed by: MK
@@ -122,14 +118,6 @@ Use BIDS format import for this and shanoir-exchange format, based on BIDS with 
 * Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
 MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DICOM.
 * Related issues:
-
-## User agreement form
-* Categories: open data, data sharing, compliance
-* Proposed by: EB, MK
-* Lead developer: to be defined
-* Status: specification started
-* Description: The idea is to display to the user a configurable content, he has to accept befor accessing to the data itself.
-* Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Data-User-Agreement-(DUA)-form-on-study)
 
 ## Defacing of images during import (Dicom import)
 * Categories: open data, compliance
