@@ -2,7 +2,7 @@
 
 - [In Progress](#in-progress)
   * [Shanoir community building](#shanoir-community-building)
-  * [Data User Agreement (DUA)](#data-user-agreement-(DUA))
+  * [Data User Agreement (DUA)](#data-user-agreement-dua)
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
   * [Administration - Studies (technical)](#administration---studies--technical-)
   * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
