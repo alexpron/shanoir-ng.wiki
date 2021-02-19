@@ -1,7 +1,8 @@
 # Table of content
 
 - [In Progress](#in-progress)
-  * [Migration to Keycloak 12](#migration-to-keycloak-1201)
+  * [Shanoir community building](#shanoir-community-building)
+  * [Data User Agreement (DUA)](#data-user-agreement-(DUA))
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
   * [Administration - Studies (technical)](#administration---studies--technical-)
   * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
@@ -12,7 +13,6 @@
   * [Refactor file management](#refactor-file-management)
   * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
   * [ShanoirUploader: cross-modality imports](#shanoiruploader--cross-modality-imports)
-  * [User agreement form](#user-agreement-form)
   * [Defacing of images during import (Dicom import)](#defacing-of-images-during-import--dicom-import-)
   * [GDPR compliance](#gdpr-compliance)
   * [Data Access Request](#data-access-request)
