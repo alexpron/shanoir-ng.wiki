@@ -1,6 +1,7 @@
 # Table of content
 
 - [In Progress](#in-progress)
+  * [Challenges development](#challenges-development)
   * [Shanoir community building](#shanoir-community-building)
   * [Data User Agreement (DUA)](#data-user-agreement-dua)
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
@@ -23,8 +24,8 @@
 
 # In Progress
 
-## Challenges development (Miccai 2021)
-* Categories: feature
+## Challenges development 
+* Categories: feature for Miccai 2021
 * Proposed by: MK
 * Lead developer: JCD+JL 
 * Status: nearly finished
