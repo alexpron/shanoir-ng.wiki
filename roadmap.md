@@ -7,12 +7,12 @@
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
   * [Administration - Studies (technical)](#administration---studies--technical-)
   * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
+  * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
 - [Upcoming](#upcoming)
   * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
   * [Optimisations on storage space](#optimisations-on-storage-space)
   * [Refactor file management](#refactor-file-management)
-  * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
   * [ShanoirUploader: cross-modality imports](#shanoiruploader--cross-modality-imports)
   * [Defacing of images during import (Dicom import)](#defacing-of-images-during-import--dicom-import-)
   * [GDPR compliance](#gdpr-compliance)
@@ -73,6 +73,16 @@ the DUA before getting access to the data.
 * Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
 * Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
 
+## ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)
+* Categories: import
+* Proposed by: MK
+* Lead developer: JCD
+* Status: started
+* Description: The idea is to use an Excel sheet with patient identifiers with ShUp
+and do a mass import: multi-patient and multi-exam and multi-modality? at once.
+Use BIDS format import for this and shanoir-exchange format, based on BIDS with some minor extensions.
+* Related issues:
+
 # Upcoming
 
 ## Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng
@@ -109,16 +119,6 @@ by default. It would be interesting to optimise the storage space usage in relat
 * Status: issue written for discussion
 * Description: Files are today stored with multiple implementations. The idea is to unify the code.
 * Related issues: [#834](https://github.com/fli-iam/shanoir-ng/issues/834)
-
-## ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)
-* Categories: import
-* Proposed by: MK
-* Lead developer: to be defined
-* Status: not started
-* Description: The idea is to use an Excel sheet with patient identifiers with ShUp
-and do a mass import: multi-patient and multi-exam and multi-modality? at once.
-Use BIDS format import for this and shanoir-exchange format, based on BIDS with some minor extensions.
-* Related issues:
 
 ## ShanoirUploader: cross-modality imports
 * Categories: import
