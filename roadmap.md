@@ -23,6 +23,14 @@
 
 # In Progress
 
+## Challenges development (Miccai 2021)
+* Categories: feature
+* Proposed by: MK
+* Lead developer: JCD+JL 
+* Status: nearly finished
+* Description: 1) Challenger subscription from the login page 2) Download of a big file containing all training/testing data
+* Related issues:
+
 ## Shanoir community building
 * Categories: maintenance
 * Proposed by: CM
