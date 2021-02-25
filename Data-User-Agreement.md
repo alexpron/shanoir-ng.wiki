@@ -1,4 +1,4 @@
-# 1) Study administration: enable and configure data user agreement (DUA) (charte)
+# 1) Study administration: data user agreement (DUA) (charte)
 Each study responsible in Shanoir-NG should be able to configure and upload a data user agreement (DUA) form (charte)
 to his study in Shanoir, using the web interface of sh-ng. Example: new study creation with the name
 _studyWithDataUserAgreement_.
