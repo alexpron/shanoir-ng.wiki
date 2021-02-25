@@ -1,11 +1,11 @@
 # 1) Study administration: enable and configure data user agreement (DUA) (charte)
 Each study responsible in Shanoir-NG should be able to configure and upload a data user agreement (DUA) form (charte)
 to his study in Shanoir, using the web interface of sh-ng. Example: new study creation with the name
-_studyWithConsentForm_.
+_studyWithDataUserAgreement_.
 
 On the page Study Edit - Details on study, all users that can administrate a study, are able to
 upload a .pdf file to this study containing the DUA. Technically the same mechanisms
-as for the study protocol file will be used, as a base. A new area should be introduced for this:
+as for the study files will be used, as a base. A new area should be introduced for this:
 between General and Default access level, called Data user agreement (DUA).
 
 DUA (charte) type:
@@ -47,11 +47,11 @@ implemented exactly similar to study protocol file
 
 ### StudyUser, extend for column "isTransient"
 If a DUA exists and if an user is added to a study, his StudyUser object is flagged
-as isTransient = true. For the StudyUserRights checks only StudyUser isTransient = false
-are considered.
+as confirmed = false. For the StudyUserRights checks only StudyUser isConfirmed = true
+are considered, others have no right.
 
 ### Login of user
-1. Check for open consent form requests to display to the user after login
-2. Manage consent form acceptance
+1. Check for an open data user agreement to display to the user after login
+2. Manage data user agreement acceptance
 3. In case of refusal, delete study membership
 
