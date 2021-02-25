@@ -21,8 +21,14 @@ In order to interact with a study, a user must be a member of it. His membership
 * **CAN_IMPORT** : The member can import data in this study. Must come with CAN_SEE_ALL otherwise the user cannot see the data he has imported.
 * **CAN_ADMINISTRATE** : The member can edit the study's parameters, the study's members and their rights and protocol files for this study.
 
-Note : The Shanoir UI may check automatically some rights when selecting certains rights. For instance CAN_ADMINISTRATE will check every other right.
+In case a study requires a data user agreement (DUA), each member of the study will have to accept the DUA
+first, before getting access to the data and using their rights below. For this reason StudyUser (the membership table in edit study)
+now contains a **confirmed** column, that shows if the current member has already accepted the DUA or not. Members where
+confirmed is **false**, can not access to any data of the study. If no DUA is required by the study, the StudyUser
+confirmed is **true** by default. For more information, please see:
+[DUA Spec](https://github.com/fli-iam/shanoir-ng/wiki/Data-User-Agreement).
 
+Note : The Shanoir UI may check automatically some rights when selecting certains rights. For instance CAN_ADMINISTRATE will check every other right.
 
 ## General roles and study rights compatibility
 
@@ -65,7 +71,7 @@ We assume that an ADMIN has every right (except editing datasets)
 |                  | Delete            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | ✔                                          |
-|    equipment     | Create            | ✗                                        | ✔                                          |
+|    EQUIPMENT     | Create            | ✗                                        | ✔                                          |
 |                  | Edit / Delete     | ✗                                        | ✔                                          |
 |                  |                   |                                          |                                            |
 |                  | View details      | ✔                                        | CAN_SEE_ALL                                |
