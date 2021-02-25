@@ -10,7 +10,7 @@
 ## User documentation
 ### Roles and rights
 * [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
-* [Specification on consent form on study](https://github.com/fli-iam/shanoir-ng/wiki/Consent-form-on-study)
+* [Specification on data user agreement (DUA) on study](https://github.com/fli-iam/shanoir-ng/wiki/data-user-agreement)
 
 ### Solr search
 * [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
