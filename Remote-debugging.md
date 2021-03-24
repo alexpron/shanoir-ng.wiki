@@ -158,6 +158,8 @@ instead of
 
      `- "tmp:/tmp"`
 
+In Eclipse, java version errors can occur if one of the project's dependencies is opened as an Eclipse project and it's project configuration sets the wrong java version.
+
 # [Archive]
 
 Based on docker-compose deployment
