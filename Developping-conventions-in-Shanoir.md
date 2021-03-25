@@ -33,6 +33,7 @@ Pour aide:
 - Is it necessary ? Or checkstyle / PMD / Findbug ?
 - ? Code coverage ?
 - SaveActions sur eclipse (impression ecran à mettre)
+- Eclipse format ?
 - Tests unitaires
 
 
