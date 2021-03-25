@@ -28,3 +28,13 @@ Ask Julien Louis.
 
 # Dockerfile
 [Best practices](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/)
+
+# Git flow
+We follow a git flow development:
+![](https://blog.axosoft.com/wp-content/uploads/2017/01/gitflow-diagram-768x973.png)
+
+Branch naming:
+- shanoir-issue#XXX with XXX the github issue number
+
+When comiting, always describe precisely what is done in the comit.
+
