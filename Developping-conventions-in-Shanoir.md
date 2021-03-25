@@ -17,6 +17,8 @@ Une PR/branche ne doit pas rester ouverte plus de 1 semaine (normalement 1 jour)
 
 Eventuelle utilisation de feature flags si la feature est "risquée".
 
+DECOUPAGE des PR => important pour Accélerer le développement
+
 Respect des coding conventions:
 - Basé sur https://google.github.io/styleguide/javaguide.html
 - ?? Pour Angular ??
