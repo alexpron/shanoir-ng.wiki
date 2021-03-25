@@ -1,6 +1,7 @@
 Mise en place des règles de PR
 
 Ajout d'une page "participer au développement de Shanoir" ? + README ?
+Julien : https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow
 
 Git flow
 - master => tag/release, on prod
