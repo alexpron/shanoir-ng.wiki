@@ -34,8 +34,8 @@ Pour aide:
 - ? Code coverage ?
 - SaveActions sur eclipse (impression ecran à mettre)
 - Eclipse format ?
-- Tests unitaires
 
+Tests unitaires
 
 - Tout nouveau code "logique" ajouté doit être couvert d'un test unitaire
 - Si une ancienne méthode non couverte est modifiée, on ajoute les tests
