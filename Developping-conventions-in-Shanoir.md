@@ -21,6 +21,9 @@ DECOUPAGE des PR => important pour Accélerer le développement
 
 Respect des coding conventions:
 - Basé sur https://google.github.io/styleguide/javaguide.html
+
+JavaDoc non obligatoire => si pertinente
+
 - ?? Pour Angular ??
 - Ajout des scripts SQL tel que spécifié dans la PR d'Anthony
 
