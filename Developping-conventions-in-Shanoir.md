@@ -10,6 +10,9 @@ Git flow
 - shanoir-issue#XXX => vers develop
 - shanoir-hotfix#XXX => vers master et vers develop
 
+XXX = issue github.
+/!\ toujours lier l'issue à la PR
+
 Une PR/branche ne doit pas rester ouverte plus de 1 semaine (normalement 1 jour)
 
 Eventuelle utilisation de feature flags si la feature est "risquée".
