@@ -37,7 +37,10 @@ Pour aide:
 
 Tests unitaires
 
-- Tout nouveau code "logique" ajouté doit être couvert d'un test unitaire
+- Tout nouveau code "logique" ajouté doit être couvert d'un test unitaire => NON
+
+On fait fonction de la pertinence du code à tester.
+Passer plus de temps sur des tests d'intégration 
 - Si une ancienne méthode non couverte est modifiée, on ajoute les tests
 - Le test unitaire doit bien tester logiquement le code (pas de test en succès tout le temps)
 
