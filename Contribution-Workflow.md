@@ -79,10 +79,11 @@ More will come for the testing of APIs.
 
 We use a classic git flow.
 
-mrasterT=>hT s branch is never unstable, it is merged from develop every week before the release.
-develop => This is the branch on which every new branch should start and where every pull requests should end.
-shanoir-issue#XXX => Feature of bugfix branch forked from develop and merged in develop at the end of its life.
-shanoir-hotfix#XXX => Feature of bugfix on production. Forked from master then remerged in master AND develop.
+- master=> This branch is never unstable, it is merged from develop every week before the release.
+- develop => This is the branch on which every new branch should start and where every pull requests should end.
+- shanoir-issue#XXX => Feature of bugfix branch forked from develop and merged in develop at the end of its life.
+- shanoir-hotfix#XXX => Feature of bugfix on production. Forked from master then remerged in master AND develop.
+
 XXX = github issue.
 
 /!\ when creating a pull request, ALWAYS link it to its issue.
