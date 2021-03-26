@@ -38,13 +38,13 @@ To help you realize this you can:
 
 - Install and use SonarLint with default configuration
 - Use save actions if using eclipse (additional action):
--- Convert control statement bodies to block
--- Remove unnecessary parentheses
--- Remove unused import
--- Add missing @override/Deprected annotations
--- Remove unnecessary casts
--- Remove redundant semicolons
--- Remove trailing spaces on non empty lines
+  - Convert control statement bodies to block
+  - Remove unnecessary parentheses
+  - Remove unused import
+  - Add missing @override/Deprected annotations
+  - Remove unnecessary casts
+  - Remove redundant semicolons
+  - Remove trailing spaces on non empty lines
 
 For continuous integration, sonar will check your code and verify that you don't add new warnings.
 
