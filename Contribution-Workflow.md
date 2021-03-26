@@ -69,13 +69,13 @@ Unit tests in Shanoir are strongly recommended, at least for methods containing 
 
 However beans and "easy methods" and accessors may not be tested.
 
-### Integration tests
+### 3 - Integration tests
 
 Integration tests are currently managed by selenium in shanoir-test folder. If you have the time, such a test would be welcome.
 
 More will come for the testing of APIs.
 
-### GIT flow
+### 4 - GIT flow
 
 We use a classic git flow.
 
@@ -88,7 +88,7 @@ XXX = github issue.
 
 /!\ when creating a pull request, ALWAYS link it to its issue.
 
-### Pull requests
+### 5 - Pull requests
 
 1. Pull requests should be as small as possible, in case of an important feature, plus split it in logical blocks.
 2. Pull requests should be documented, in the description and in the commits.
@@ -96,7 +96,7 @@ XXX = github issue.
 4. If a block of a feature is merged before being 'usable', it is possible to use feature flags to 'hide' it to non-developpers.
 5. After a comment on the pull request, the resolution should be fast so that it is as short as possible
 
-### Code review
+### 6 - Code review
 
 1. Code review should be done soon (but not fast) after the pull request opening. It should no stay open more than 1 week.
 2. The reviewer has to check that every upper point is respected.
