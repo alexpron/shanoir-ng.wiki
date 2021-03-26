@@ -27,15 +27,76 @@ Regular contributors are invited to ask to become committers if they wish. Any r
 ## Rules beetween the commiters
 
 ### 1 - Code quality requirements
+#### Java
+
+Code quality requirement is based on google's coding rules for java: https://google.github.io/styleguide/javaguide.html
+
+Specific for Shanoir:
+- Javadoc is not mandatory everywhere, it has to be done on complex methods/class to specify the comportement of the method and the value expected for the arguments.
+
+To help you realize this you can:
+
+- Install and use SonarLint with default configuration
+- Use save actions if using eclipse (additional action):
+-- Convert control statement bodies to block
+-- Remove unnecessary parentheses
+-- Remove unused import
+-- Add missing @override/Deprected annotations
+-- Remove unnecessary casts
+-- Remove redundant semicolons
+-- Remove trailing spaces on non empty lines
+
+For continuous integration, sonar will check your code and verify that you don't add new warnings.
+
+#### Dockerfiles
+
+The reference documentation is here: https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/
+
+#### Angular
 
 _This section is under construction._
 
+#### SQL scripts
 
-### 2 - Automatic tests
+SQL scripts have to be created in shanoir-ng/db_changes/[datasets/studies/import/users]/[XXXX]_[description].sql 
 
-_This section is under construction._
+- [XXXX] a number incremented from the last SQL script written in this folder.
+- [description] a description of the pull request, and if possible the issue number #XXX
 
+### 2 - Unit tests
 
-### 3 - Manual tests
+Unit tests in Shanoir are strongly recommended, at least for methods containing important logical/functional parts.
 
-_This section is under construction._
+However beans and "easy methods" and accessors may not be tested.
+
+### Integration tests
+
+Integration tests are currently managed by selenium in shanoir-test folder. If you have the time, such a test would be welcome.
+
+More will come for the testing of APIs.
+
+### GIT flow
+
+We use a classic git flow.
+
+mrasterT=>hT s branch is never unstable, it is merged from develop every week before the release.
+develop => This is the branch on which every new branch should start and where every pull requests should end.
+shanoir-issue#XXX => Feature of bugfix branch forked from develop and merged in develop at the end of its life.
+shanoir-hotfix#XXX => Feature of bugfix on production. Forked from master then remerged in master AND develop.
+XXX = github issue.
+
+/!\ when creating a pull request, ALWAYS link it to its issue.
+
+### Pull requests
+
+1. Pull requests should be as small as possible, in case of an important feature, plus split it in logical blocks.
+2. Pull requests should be documented, in the description and in the commits.
+3. A pull request can be created only if all these upper rules are respected.
+4. If a block of a feature is merged before being 'usable', it is possible to use feature flags to 'hide' it to non-developpers.
+5. After a comment on the pull request, the resolution should be fast so that it is as short as possible
+
+### Code review
+
+1. Code review should be done soon (but not fast) after the pull request opening. It should no stay open more than 1 week.
+2. The reviewer has to check that every upper point is respected.
+3. Positive oriented language is generally a better option to pinpoint a mistake / a different point of view on the development.
