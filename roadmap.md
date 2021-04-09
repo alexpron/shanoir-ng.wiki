@@ -1,9 +1,7 @@
 # Table of content
 
 - [In Progress](#in-progress)
-  * [Challenges development](#challenges-development)
   * [Shanoir community building](#shanoir-community-building)
-  * [Data User Agreement (DUA)](#data-user-agreement-dua)
   * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
   * [Administration - Studies (technical)](#administration---studies--technical-)
   * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
@@ -24,14 +22,6 @@
 
 # In Progress
 
-## Challenges development 
-* Categories: feature for Miccai 2021
-* Proposed by: MK
-* Lead developer: JCD+JL 
-* Status: nearly finished
-* Description: 1) Challenger subscription from the login page 2) Download of a big file containing all training/testing data
-* Related issues:
-
 ## Shanoir community building
 * Categories: maintenance
 * Proposed by: CM
@@ -39,15 +29,6 @@
 * Status: 
 * Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And Apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)
 * Related issues:
-
-## Data User Agreement (DUA)
-* Categories: open data, data sharing, compliance
-* Proposed by: EB, CM, MK
-* Lead developers: MK+JL
-* Status: dev finished, waiting for first testers response
-* Description: A study administrator can upload a DUA file in form of a PDF. Each member of the study has to accept
-the DUA before getting access to the data.
-* Related issues: [Wiki Entry](https://github.com/fli-iam/shanoir-ng/wiki/Data-User-Agreement-(DUA)-form-on-study)
 
 ## Automatic export of BIDS (niftis+dicoms)
 * Categories: exports
