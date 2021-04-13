@@ -2,7 +2,7 @@
 (shanoir-uploader-v7.0.1_2021_04_13.zip)
 - from branch develop
 - OFSEP: fix for GitHub Issue https://github.com/fli-iam/shanoir-ng/issues/903, ImportDialog loading time
-- CSV import possibility merged into
+- CHUGA: CSV import possibility merged into
 - Login: browser login removed, only use Dialog with ShUp for login (faster for user)
 
 # v7.0.1
