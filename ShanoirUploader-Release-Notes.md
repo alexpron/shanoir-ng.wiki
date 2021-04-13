@@ -2,6 +2,7 @@
 - from branch develop
 - OFSEP: fix for GitHub Issue https://github.com/fli-iam/shanoir-ng/issues/903, ImportDialog loading time
 - CSV import possibility merged into
+- Login: browser login removed, only use Dialog with ShUp for login (faster for user)
 
 # v7.0.1
 - (alpha, from develop branch: commit 9743dc42ec90b7922887b4abc7f233ca5b651375)
