@@ -1,4 +1,5 @@
-# v7.0.1 - 2021-04-13 (shanoir-uploader-v7.0.1_2021_04_13.zip)
+# v7.0.1 - 2021-04-13
+(shanoir-uploader-v7.0.1_2021_04_13.zip)
 - from branch develop
 - OFSEP: fix for GitHub Issue https://github.com/fli-iam/shanoir-ng/issues/903, ImportDialog loading time
 - CSV import possibility merged into
