@@ -9,6 +9,7 @@ It can access images on the file system too, with or without DICOMDIR.
 This page summarizes all documentation on ShanoirUploader.
 
 * [**Installation Guide**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Installation)
+* [**System Center Configuration Manager (SCCM) Packaging Guide**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-SCCM)
 * [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
