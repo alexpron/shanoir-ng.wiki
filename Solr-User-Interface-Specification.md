@@ -17,7 +17,7 @@
     * examination comments ?
 * the user should be able to download all the results once
     * using asynchronous mass download
-* a search by center would be usefull, for plitting downloads among other reasons
+* a search by center would be useful, for splitting downloads among other reasons
 * graphic changes
     * editable columns width
     * editable pages size
@@ -25,7 +25,7 @@
 
 ## Vocabulary : ∪ / ∩
 
-Searching for dataset in study1 ∪ study2 is searching for datasets that belong to an subset composed of the union of study1 AND study2. Note that in english we say it's searching in study1 AND study2. But from a programer perspective we might want to say that it's searching dataset that belong to study1 OR study2. 
+Searching for dataset in study1 ∪ study2 is searching for datasets that belong to an subset composed of the union of study1 AND study2. Note that in english we say it's searching in study1 AND study2. But from a developer perspective we might want to say that it's searching dataset that belong to study1 OR study2. 
 
 In my opinion it's can be very confusing and that's why I use the ∪ / ∩ (union / intersection) operators to describe the subset of dataset we want to fetch.
 
@@ -333,15 +333,16 @@ A search field could be useful to filter criteria values but it will not affect 
 ## Criteria values selection
 
 We need to improve the way criteria are selected, knowing : 
-* the list of options can be vey long
+* the list of options can be very long
 * it should provide a way to filter it
 * it should expand and collapse (20 / 5 ?)
-* the options with (0) should be at the botom of the list
+* the options with (0) should be at the bottom of the list
 * ordered alphabetically ?
 * there should be a clear button for the checkboxes
 * there should be a clear button for the filter
 * checked options should be visible at any moment
 * options will not be removed when other criteria are updated
+* checking / unchecking a checkbox will have immediate effects on the search
 
 Default view :
 ```
@@ -360,7 +361,7 @@ Default view :
 +-----------------------------+
 ```
 
-Selct one study
+Select one study
 ```
 +-----------------------------+
 |            STUDY            |
@@ -503,7 +504,7 @@ X clear                 +------------------------+
 
 [ ] Expert mode (help)
 
-Default collapsed documentation about Solr syntax ...
+Default collapsed documentation about Solr syntax, revealed by clicking "help" ...
 ```
 
 ## Closeable search terms
@@ -512,9 +513,9 @@ This optional feature would allow the user to :
 * visualize all the terms of his search
 * easily remove any term
 
-It will have this appearence :
+It will have this appearance :
 * small blocks mentioning the search terms
-* removeable with a x
+* removable with a x
 * somewhere at the top of the page
 
 ## Subset list
@@ -537,7 +538,7 @@ The dataset subset is the list of datasets that match the Solr query. It feature
 * sorting by clicking columns headers
 * by clicking a row, the user can access to the dataset details
 * each row has a checkbox
-* a master checkbox allow to ckeck / uncheck every checkbox of the current page
+* a master checkbox allow to check / uncheck every checkbox of the current page
 * the checked state is saved when using the paging
 * buttons allow to download every checked dataset at once, choosing between dicom and nifti
 * buttons allow to download all the subset if it's not too big
@@ -547,6 +548,6 @@ The dataset subset is the list of datasets that match the Solr query. It feature
 
 ## Advanced search options
 
-Instead of searching for datasets inside Study1 ∩ Subject1, a user might want to search inside Study1 ∩ Subject1.
+Instead of searching for datasets inside Study1 ∩ Subject1, a user might want to search inside Study1 ∪ Subject1.
 
 A user-friendly solution might been implemented in the future but for now this kind of search will be considered "advanced" and will be possible only through the "expert mode" and Solr query syntax. 
