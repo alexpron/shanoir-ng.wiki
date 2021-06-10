@@ -140,10 +140,10 @@ On your own machine, make sure `$JAVA_HOME` points to the same JRE as you debug 
 
 The password of the certificat could be asked here. Use the default one ('changeit')
 
-Another example:
+Other example:
 
--`sudo keytool -delete -alias shanoir-ng-nginx -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_251.jdk/Contents/Home/jre/lib/security/cacerts`
--`sudo keytool -import -alias shanoir-ng-nginx -file shanoir-ng-nginx.crt -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_251.jdk/Contents/Home/jre/lib/security/cacerts`
+ - `sudo keytool -delete -alias shanoir-ng-nginx -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_251.jdk/Contents/Home/jre/lib/security/cacerts`
+ - `sudo keytool -import -alias shanoir-ng-nginx -file shanoir-ng-nginx.crt -keystore /Library/Java/JavaVirtualMachines/jdk1.8.0_251.jdk/Contents/Home/jre/lib/security/cacerts`
 
 **Share a common folder (example /tmp folder for import purpose)**
 
