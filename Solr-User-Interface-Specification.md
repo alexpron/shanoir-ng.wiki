@@ -326,8 +326,6 @@ A search field could be useful to filter criteria values but it will not affect 
 * dataset modality types
 * mr dataset natures
 * centers (new)
-* dataset names
-* examination comments
 * healthy volunteer / patient
 
 ## Criteria values selection
