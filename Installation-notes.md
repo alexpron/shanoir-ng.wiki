@@ -4,15 +4,15 @@ Creation of a shanoir-ng user on the server (to run shanoir-ng), which is not su
 The installation requires a sudoers user.
 
 # UBUNTU Version
-$ `lsb_release -d`
+- `lsb_release -d`
 Description:	Ubuntu 18.04.1 LTS
 
 
 # Install GIT
-$ `sudo apt-get install git`
+- `sudo apt-get install git`
 
 check
-$ `git version`
+- `git version`
 git version 2.17.1
 
 
@@ -33,7 +33,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.191-b12, mixed mode)
 - `sudo apt-get install maven`
 
 check
-$ `mvn -version`
+- `mvn -version`
 Apache Maven 3.5.2
 Maven home: /usr/share/maven
 Java version: 1.8.0_191, vendor: Oracle Corporation
@@ -87,7 +87,7 @@ To generate this message, Docker took the following steps:
     to your terminal.
 
 To try something more ambitious, you can run an Ubuntu container with:
- $ docker run -it ubuntu bash
+- `docker run -it ubuntu bash`
 
 Share images, automate workflows, and more with a free Docker ID:
  https://hub.docker.com/
@@ -96,8 +96,8 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 
  
-$ sudo usermod -aG docker shanoir-ng
-$ sudo systemctl enable docker
+- `sudo usermod -aG docker shanoir-ng`
+- `sudo systemctl enable docker`
 
 **MAKE SURE DOCKER HAS ENOUGH MEMORY TO RUN SHANOIR: 6Gb should be enough**
 
@@ -105,26 +105,26 @@ On mac: docker dashboard > preferences > resources > increase the memory and the
 
 
 # Install DOCKER-COMPOSE
-$ sudo curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-$ sudo chmod +x /usr/local/bin/docker-compose
+- `sudo curl -L "https://github.com/docker/compose/releases/download/1.23.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+- `sudo chmod +x /usr/local/bin/docker-compose`
 
 check
-$ docker-compose --version
+- `docker-compose --version`
 docker-compose version 1.23.1, build b02f1306
 
 
 # Install NPM AND NODEJS
-$ sudo apt-get update
-$ sudo apt-get install nodejs npm
+- `sudo apt-get update`
+- `sudo apt-get install nodejs npm`
 
 check
-$  nodejs --version
+- ` nodejs --version`
 v8.10.0
-$ npm --version
+- `npm --version`
 3.5.2
 
 # CHANGE hosts
-$ sudo vi /etc/hosts
+- `sudo vi /etc/hosts`
 add
 127.0.0.1 <serverName>
 
@@ -132,25 +132,25 @@ add
 
 # INSTALL SHANOIR-NG
 Change user
-$ su - shanoir-ng
+- `su - shanoir-ng`
 
 ## in /home/shanoir-ng/
-$ git clone https://github.com/fli-iam/shanoir-ng.git
+- `git clone https://github.com/fli-iam/shanoir-ng.git`
 
 ## For Preclinical mode ONLY
-$ git checkout appning
+- `git checkout appning`
 
 ## Compile
-$ cd shanoir-ng-parent
-$ mvn clean  install -DskipTests
+- `cd shanoir-ng-parent`
+- `mvn clean  install -DskipTests`
 
 ## For Preclinical mode ONLY:
 ## load bruker dicomifier image, eg. the dicomifier.ws.img is located in /home/shanoir-ng
-$ cd /home/shanoir-ng
-$ docker load -i dicomifier.ws.img
+- `cd /home/shanoir-ng`
+- `docker load -i dicomifier.ws.img`
 
 check
-$ docker images
+- `docker images`
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 hello-world         latest              4ab4c602aa5e        2 months ago        1.84kB
 dicomifier.ws       latest              be2095d78858        5 months ago        499MB
@@ -170,15 +170,15 @@ See readme
 
 
 ## compile
-$ cd /home/shanoir-ng/shanoir-ng/shanoir-ng-parent
-$ mvn clean  install -DskipTests
+- `cd /home/shanoir-ng/shanoir-ng/shanoir-ng-parent`
+- `mvn clean  install -DskipTests`
 
 ##run docker-compose
-$ cd /home/shanoir-ng/shanoir-ng/
-$ docker-compose up -d --build
+- `cd /home/shanoir-ng/shanoir-ng/`
+- `docker-compose up -d --build`
 
 ## NB. to stop the server
-$ docker-compose down
+- `docker-compose down`
 
 # TESTS
 https://<serverName>
