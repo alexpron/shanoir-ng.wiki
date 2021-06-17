@@ -4,36 +4,36 @@ Creation of a shanoir-ng user on the server (to run shanoir-ng), which is not su
 The installation requires a sudoers user.
 
 # UBUNTU Version
-$ lsb_release -d
+$ `lsb_release -d`
 Description:	Ubuntu 18.04.1 LTS
 
 
 # Install GIT
-$ sudo apt-get install git
+$ `sudo apt-get install git`
 
 check
-$ git version
+$ `git version`
 git version 2.17.1
 
 
 # Install JAVA 
-$ sudo apt-get install software-properties-common
-$ sudo add-apt-repository ppa:webupd8team/java
-$ sudo apt-get update
-$ sudo apt-get install oracle-java8-installer
+- `sudo apt-get install software-properties-common`
+- `sudo add-apt-repository ppa:webupd8team/java`
+- `sudo apt-get update`
+- `sudo apt-get install oracle-java8-installer`
 
 check
-$ java -version
+- `java -version`
 java version "1.8.0_191"
 Java(TM) SE Runtime Environment (build 1.8.0_191-b12)
 Java HotSpot(TM) 64-Bit Server VM (build 25.191-b12, mixed mode)
 
 
 # Install MAVEN
-$ sudo apt-get install maven
+- `sudo apt-get install maven`
 
 check
-$ mvn -version
+$ `mvn -version`
 Apache Maven 3.5.2
 Maven home: /usr/share/maven
 Java version: 1.8.0_191, vendor: Oracle Corporation
@@ -46,28 +46,28 @@ OS name: "linux", version: "4.15.0-39-generic", arch: "amd64", family: "unix"
 please refer to https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
 
-$ sudo apt-get update
+- `sudo apt-get update`
 
-$ sudo apt-get install \
+- `sudo apt-get install \
     apt-transport-https \
     ca-certificates \
     curl \
-    software-properties-common
+    software-properties-common`
 
-$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+- `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 
-$ sudo add-apt-repository \
+- `sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
-   stable"
+   stable"`
    
    
-$ sudo apt-get update
+- `sudo apt-get update`
 
-$ sudo apt-get install docker-ce
+- `sudo apt-get install docker-ce`
 
 check
-$ sudo docker run hello-world
+- `sudo docker run hello-world`
 Unable to find image 'hello-world:latest' locally
 latest: Pulling from library/hello-world
 d1725b59e92d: Pull complete 
