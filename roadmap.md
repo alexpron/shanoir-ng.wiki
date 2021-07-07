@@ -13,6 +13,7 @@
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
+  * [NG-2021-9 New DICOM Viewer](#NG-2021-9-new-dicom-viewer)
   * [NG-2021-9 Challenge Extensions: Teams](#migration-to-spring-boot-2)
   * [NG-2021-10 Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [NG-2021-11 Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
@@ -99,7 +100,7 @@ that can be dis-/enabled by the study responsible.
 * Status: not started, spec to write
 * Related issues: none yet
 
-## NG-2021-8 DICOM Viewer
+## NG-2021-9 New DICOM Viewer
 * Description: Today Papaya is used as the online viewer for dicoms + nifti files.
 The idea is to find a better online viewer more adapted for medical doctors.
 * Proposed by: MK
