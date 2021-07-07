@@ -19,7 +19,7 @@
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
   * [NG-2021-13 Optimisations on storage space](#NG-2021-13-optimisations-on-storage-space)
   * [NG-2021-14 Refactor File Management](#NG-2021-14-refactor-file-management)
-  * [NG-2021-15 ShanoirUploader Cross-Modality Imports](#NG-2021-15-shanoiruploader--cross-modality-imports)
+  * [NG-2021-15 ShanoirUploader Cross-Modality Imports](#NG-2021-15-shanoiruploader-cross-modality-imports)
   * [NG-2021-16 Data Access Request](#NG-2021-16-data-access-request)
   * [NG-2021-17 ShanoirUploader Keycloak Secrets](#NG-2021-17-shanoiruploader--introduce-secrets-into-clients)
   * [NG-2021-18 DICOM Import Optimisations](#NG-2021-18-dicom-import-optimisations)
