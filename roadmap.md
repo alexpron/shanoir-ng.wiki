@@ -79,7 +79,24 @@ Migrate to the latest version of Spring Boot 2 to be ready for the upcoming evol
 * Categories: maintenance
 * Related issues: none
 
+## NG-2021-7 Homologation GDPR
+* Description: Inria has started an internal GDPR homologation process for Shanoir Neurinfo+OFSEP servers.
+* Proposed by: CSI
+* Lead developer: MK
+* Status: started
+* Categories: GDPR
+* Related issues: none
+
 # Upcoming
+
+## NG-2021-8 DICOM Viewer
+* Description: Today Papaya is used as the online viewer for dicoms + nifti files.
+The idea is to find a better online viewer more adapted for medical doctors.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: viewer
+* Related issues: none
 
 ## NG-2021-8 DICOM Viewer
 * Description: Today Papaya is used as the online viewer for dicoms + nifti files.
