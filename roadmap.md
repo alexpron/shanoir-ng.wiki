@@ -68,16 +68,25 @@ E.g. the pseudonymisation profile can be configured for each study.
 * Related issues: none
 
 ## NG-2021-6 Spring Boot 2 Migration
-* Categories: maintenance
-* Proposed by: MK
-* Lead developer: MK
-* Status: started, half-finished
 * Description: Currently Spring Boot v1.4.1 is used in all microservices. Spring Boot 1.X is not supported
 anymore: Spring Boot 1.x EOL Aug 1st 2019!!!, see more here:
 Migrate to the latest version of Spring Boot 2 to be ready for the upcoming evolutions with Java EE concerning GraalVM.
+* Proposed by: MK
+* Lead developer: MK
+* Status: started, half-finished
+* Categories: maintenance
 * Related issues: none
 
 # Upcoming
+
+## NG-2021-8 DICOM Viewer
+* Description: Today Papaya is used as the online viewer for dicoms + nifti files.
+The idea is to find a better online viewer more adapted for medical doctors.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: viewer
+* Related issues: none
 
 ## Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng
 * Categories: open data, data sharing
