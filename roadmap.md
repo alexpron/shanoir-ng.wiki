@@ -118,13 +118,15 @@ that share the same data access.
 * Categories: challenges
 * Related issues: none
 
-## Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng
-* Categories: open data, data sharing
-* Proposed by: MD, CM, AG
+## NG-2021-11 DATS Repository
+* Description: The Canadian Open Neuroscience Platform ([CONP](https://conp.ca/)) publishes datasets.
+The idea is to use the DATS format to publish some meta data from within Shanoir into COPN to promote
+our datasets. See DATS editor: [https://portal.conp.ca/dats-editor](https://portal.conp.ca/dats-editor)
+* Proposed by: CM
 * Lead developer: to be defined
 * Status: not started
-* Description: please fill here, usage of schema.org?
-* Related issues:
+* Categories: open data, data sharing, interoperability
+* Related issues: none yet
 
 ## Pseudonymisation: cross-modality and optimisations
 * Categories: security, pseudonymisation
