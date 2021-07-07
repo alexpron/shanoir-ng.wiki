@@ -14,7 +14,7 @@
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
   * [NG-2021-9 New DICOM Viewer](#NG-2021-9-new-dicom-viewer)
-  * [NG-2021-10 Challenge Extensions: Teams](#migration-to-spring-boot-2)
+  * [NG-2021-10 Challenge Extensions: Teams](#NG-2021-10-challenge-extensions-teams)
   * [NG-2021-11 Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [NG-2021-12 Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
   * [NG-2021-13 Optimisations on storage space](#optimisations-on-storage-space)
@@ -107,6 +107,15 @@ The idea is to find a better online viewer more adapted for medical doctors.
 * Lead developer: tbd
 * Status: not started
 * Categories: viewer
+* Related issues: none
+
+## NG-2021-10 Challenge Extensions: Teams
+* Description: Manage the study members of a study, type challenge, and group the members into teams,
+that share the same data access.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: challenges
 * Related issues: none
 
 ## Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng
