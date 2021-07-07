@@ -89,14 +89,13 @@ Migrate to the latest version of Spring Boot 2 to be ready for the upcoming evol
 
 # Upcoming
 
-## NG-2021-8 DICOM Viewer
-* Description: Today Papaya is used as the online viewer for dicoms + nifti files.
-The idea is to find a better online viewer more adapted for medical doctors.
+## NG-2021-8 Images Defacing
+* Categories: open data, compliance
 * Proposed by: MK
-* Lead developer: tbd
+* Lead developer: to be defined
 * Status: not started
-* Categories: viewer
-* Related issues: none
+* Description: The idea is to configure for each study a potential defacing of images during the import?
+* Related issues: none yet
 
 ## NG-2021-8 DICOM Viewer
 * Description: Today Papaya is used as the online viewer for dicoms + nifti files.
@@ -149,14 +148,6 @@ by default. It would be interesting to optimise the storage space usage in relat
 * Status: not started
 * Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
 MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DICOM.
-* Related issues:
-
-## Defacing of images during import (Dicom import)
-* Categories: open data, compliance
-* Proposed by: MK
-* Lead developer: to be defined
-* Status: not started
-* Description: The idea is to configure for each study a potential defacing of images during the import?
 * Related issues:
 
 ## GDPR compliance
