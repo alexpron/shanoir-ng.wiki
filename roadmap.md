@@ -8,6 +8,8 @@
   * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
   * [NG-2021-6 Spring Boot 2 Migration](#NG-2021-6-spring-boot-2-migration)
 
+[Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
+
 - [Upcoming](#upcoming)
   * [NG-2021-7 Challenge Extensions: Teams](#migration-to-spring-boot-2)
   * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
