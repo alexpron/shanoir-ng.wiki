@@ -181,7 +181,7 @@ MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DIC
 * Categories: security
 * Related issues:
 
-## NG-2021-18 Import Optimisations
+## NG-2021-18 DICOM Import Optimisations
 * Description: The idea is to log in a dedicated log file on the server: read for each exam
 the machine informations from a dicom file and compare them with the values of the acqu equipement
 used related to the study card: in case of difference: log it and share with the OFSEP.
