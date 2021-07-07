@@ -1,15 +1,15 @@
 # Table of content
 
 - [In Progress](#in-progress)
-  * [NG-2021-1: Shanoir Community Building](#NG-2021-1-Shanoir-Community-Building)
-  * [NG-2021-2: Automatic BIDS Export](#NG-2021-2-automatic-bids-export)
-  * [NG-2021-3: Administration - Studies (technical)](#administration---studies--technical-)
-  * [NG-2021-4: Processed Datasets (Import + Export)](#processed-datasets)
-  * [NG-2021-5: Study Data Transfer](#study-data-transfer)
-  * [NG-2021-6: Spring Boot 2 Migration](#spring-boot-2-migration)
+  * [NG-2021-1 Shanoir Community Building](#NG-2021-1-Shanoir-Community-Building)
+  * [NG-2021-2 Automatic BIDS Export](#NG-2021-2-automatic-bids-export)
+  * [NG-2021-3 Administration - Studies (technical)](#administration---studies--technical-)
+  * [NG-2021-4 Processed Datasets (Import + Export)](#processed-datasets)
+  * [NG-2021-5 Study Data Transfer](#study-data-transfer)
+  * [NG-2021-6 Spring Boot 2 Migration](#spring-boot-2-migration)
 
 - [Upcoming](#upcoming)
-  * [NG-2021-7, Challenge Extensions: Teams](#migration-to-spring-boot-2)
+  * [NG-2021-7 Challenge Extensions: Teams](#migration-to-spring-boot-2)
   * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
   * [Optimisations on storage space](#optimisations-on-storage-space)
@@ -24,7 +24,7 @@
 
 # In Progress
 
-## NG-2021-1: Shanoir Community Building
+## NG-2021-1 Shanoir Community Building
 * Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)).
 * Proposed by: CM
 * Lead developer: MK
