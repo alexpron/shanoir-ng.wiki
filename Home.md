@@ -5,7 +5,8 @@
 - Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
 
 ## Roadmap
-* [Development roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
+* [Roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
+* [Roadmap Planning](https://mybox.inria.fr/f/2a8d1f75dae8441b80fb/)
 
 ## User documentation
 ### Roles and rights
