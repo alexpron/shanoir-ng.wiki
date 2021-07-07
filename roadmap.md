@@ -16,7 +16,7 @@
   * [NG-2021-9 New DICOM Viewer](#NG-2021-9-new-dicom-viewer)
   * [NG-2021-10 Challenge Extensions: Teams](#NG-2021-10-challenge-extensions-teams)
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
-  * [NG-2021-12 Pseudonymisation: cross-modality and optimisations](#NG-2021-12-pseudonymisation--cross-modality-and-optimisations)
+  * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
   * [NG-2021-13 Optimisations on storage space](#NG-2021-13-optimisations-on-storage-space)
   * [NG-2021-14 Refactor file management](#NG-2021-14-refactor-file-management)
   * [NG-2021-15 ShanoirUploader: Cross-Modality Imports](#NG-2021-15-shanoiruploader--cross-modality-imports)
@@ -128,7 +128,7 @@ our datasets. See DATS editor: [https://portal.conp.ca/dats-editor](https://port
 * Categories: open data, data sharing, interoperability
 * Related issues: none yet
 
-## NG-2021-12 Pseudonymisation: cross-modality and optimisations
+## NG-2021-12 Pseudonymisation Optimisations
 * Description: Today the pseudonymisation module in sh-ng is developed for MR, and currently applied
 on CT too, as the most essential informations are removed, but as we will support cross-modality imports:
 MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with different profiles for each.
