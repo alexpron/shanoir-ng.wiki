@@ -16,9 +16,6 @@
 ### Solr search
 * [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 
-### PET Modality and import
-* [PET Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
-
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
@@ -57,6 +54,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Import DICOM Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Process-Steps)
 * [Import DICOM ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/Import-DICOM-ShanoirUploader)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
+* [PET Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
 
 ### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
