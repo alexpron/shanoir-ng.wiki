@@ -24,6 +24,7 @@
   * [NG-2021-17 ShanoirUploader Keycloak Secrets](#NG-2021-17-shanoiruploader--introduce-secrets-into-clients)
   * [NG-2021-18 DICOM Import Optimisations](#NG-2021-18-dicom-import-optimisations)
   * [NG-2021-19 PACS-Interface](#NG-2021-19-pacs-interface)
+  * [NG-2021-20 GDPR Compliance](#NG-2021-20-gdpr-compliance)
 
 # In Progress
 
@@ -164,20 +165,20 @@ MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DIC
 * Categories: import
 * Related issues:
 
-## Data Access Request
-* Categories: open data, data sharing
+## NG-2021-16 Data Access Request
+* Description: An anonymous user can ask access from outside to some datasets.
 * Proposed by: MD, CM
 * Lead developer: to be defined
 * Status: not started
-* Description: please fill here
+* Categories: open data, data sharing
 * Related issues:
 
-## ShanoirUploader: Introduce secrets into clients
-* Categories: security
+## NG-2021-17 ShanoirUploader Keycloak Secrets
+* Description: The idea is to use the secrets available on using OpenID Connect to identify clients into all installed ShanoirUploaders.
 * Proposed by: MK
 * Lead developer: to be defined
 * Status: not started
-* Description: The idea is to use the secrets available on using OpenID Connect to identify clients into all installed ShanoirUploaders.
+* Categories: security
 * Related issues:
 
 ## OFSEP: machine inconsistency dicoms <-> studycards error log writing/tracing
