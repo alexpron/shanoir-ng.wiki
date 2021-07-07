@@ -24,7 +24,7 @@
 
 # In Progress
 
-## NG-2021-1 Shanoir Community Building
+## NG-2021-1: Shanoir Community Building
 * Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)).
 * Proposed by: CM
 * Lead developer: MK
