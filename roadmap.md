@@ -1,4 +1,4 @@
-# Table of content
+# Overview
 
 - [In Progress](#in-progress)
   * [NG-2021-1 Shanoir Community Building](#NG-2021-1-Shanoir-Community-Building)
