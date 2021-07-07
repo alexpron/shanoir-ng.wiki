@@ -3,10 +3,10 @@
 - [In Progress](#in-progress)
   * [NG-2021-1 Shanoir Community Building](#NG-2021-1-Shanoir-Community-Building)
   * [NG-2021-2 Automatic BIDS Export](#NG-2021-2-automatic-bids-export)
-  * [NG-2021-3 Administration - Studies (technical)](#administration---studies--technical-)
-  * [NG-2021-4 Processed Datasets (Import + Export)](#processed-datasets)
-  * [NG-2021-5 Study Data Transfer](#study-data-transfer)
-  * [NG-2021-6 Spring Boot 2 Migration](#spring-boot-2-migration)
+  * [NG-2021-3 Study Administration Extension](#NG-2021-3-Study-Administration-Extension)
+  * [NG-2021-4 Processed Datasets](#NG-2021-4-processed-datasets)
+  * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
+  * [NG-2021-6 Spring Boot 2 Migration](#NG-2021-6-spring-boot-2-migration)
 
 - [Upcoming](#upcoming)
   * [NG-2021-7 Challenge Extensions: Teams](#migration-to-spring-boot-2)
@@ -42,23 +42,32 @@ The idea is to export dicoms+nifti files.
 * Categories: exports
 * Related issues: https://github.com/fli-iam/shanoir-ng/issues/469 https://github.com/fli-iam/shanoir-ng/issues/605 
 
-## Administration - Studies (technical)
-* Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
+## NG-2021-3 Study Administration Extension
+* Description: The idea is to have a menu, where technical configurations can be made, for each study.
+E.g. the pseudonymisation profile can be configured for each study.
 * Proposed by: MK
 * Lead developer: JL
 * Status: issue created
-* Description: The idea is to have a menu, where technical configurations can be made, for each study.
+* Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
 * Related issues: [#703](https://github.com/fli-iam/shanoir-ng/issues/703)
 
-## Processed Datasets (Import + Export)
-* Categories: nifti import
+## NG-2021-4 Processed Datasets
+* Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
 * Proposed by: MK
 * Lead developers: AM
 * Status: dev is ongoing
-* Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
+* Categories: nifti import
 * Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
 
-## Spring Boot 2 Migration
+## NG-2021-5 Study Data Transfer
+* Description: Migrate all data of an entire Shanoir study from one server instance to another.
+* Proposed by: MK
+* Lead developer: JCD
+* Status: nearly finished
+* Categories: maintenance
+* Related issues: none
+
+## NG-2021-6 Spring Boot 2 Migration
 * Categories: maintenance
 * Proposed by: MK
 * Lead developer: MK
