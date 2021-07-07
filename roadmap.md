@@ -18,7 +18,7 @@
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
   * [NG-2021-13 Optimisations on storage space](#NG-2021-13-optimisations-on-storage-space)
-  * [NG-2021-14 Refactor file management](#NG-2021-14-refactor-file-management)
+  * [NG-2021-14 Refactor File Management](#NG-2021-14-refactor-file-management)
   * [NG-2021-15 ShanoirUploader: Cross-Modality Imports](#NG-2021-15-shanoiruploader--cross-modality-imports)
   * [NG-2021-16 Data Access Request](#NG-2021-16-data-access-request)
   * [NG-2021-17 ShanoirUploader: Keycloak Secrets](#NG-2021-17-shanoiruploader--introduce-secrets-into-clients)
@@ -147,12 +147,12 @@ by default. It would be interesting to optimise the storage space usage in relat
 * Categories: maintenance
 * Related issues:
 
-## Refactor file management
-* Categories: maintenance
+## NG-2021-14 Refactor File Management
+* Description: Files are today stored with multiple implementations. The idea is to unify the code.
 * Proposed by: MK
 * Lead developer: to be defined
 * Status: issue written for discussion
-* Description: Files are today stored with multiple implementations. The idea is to unify the code.
+* Categories: maintenance
 * Related issues: [#834](https://github.com/fli-iam/shanoir-ng/issues/834)
 
 ## ShanoirUploader: cross-modality imports
