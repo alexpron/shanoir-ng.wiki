@@ -204,7 +204,7 @@ This would allow centers to directly push into Shanoir from the IRM console.
 * Categories: API development
 * Related issues:
 
-## NG-2021-20 Full GDPR compliance
+## NG-2021-20 GDPR compliance
 * Description: Shanoir-NG shall by fully compliant to GDPR.
 * Proposed by: MK
 * Lead developer: GME FLI
