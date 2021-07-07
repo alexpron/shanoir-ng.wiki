@@ -1,12 +1,15 @@
 # Table of content
 
 - [In Progress](#in-progress)
-  * [Shanoir community building](#shanoir-community-building)
-  * [Automatic export of BIDS (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
-  * [Administration - Studies (technical)](#administration---studies--technical-)
-  * [Processed Datasets (Import + Export)](#processed-datasets--import---export-)
-  * [ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)](#shanoiruploader--mass-imports--multi-exam---multi-patient--one-modality--eg-mr-)
+  * [NG-2021-1, Shanoir Community Building](#NG--2021--1,-shanoir-community-building)
+  * [NG-2021-2, Automatic BIDS Export (niftis+dicoms)](#automatic-export-of-bids--niftis-dicoms-)
+  * [NG-2021-3, Administration - Studies (technical)](#administration---studies--technical-)
+  * [NG-2021-4, Processed Datasets (Import + Export)](#processed-datasets)
+  * [NG-2021-5, Study Data Transfer](#study-data-transfer)
+  * [NG-2021-6, Spring Boot 2 Migration](#spring-boot-2-migration)
+
 - [Upcoming](#upcoming)
+  * [NG-2021-7, Challenge Extensions: Teams](#migration-to-spring-boot-2)
   * [Exposal of meta-data into FAIR repository/generate a DOI for a study in sh-ng](#exposal-of-meta-data-into-fair-repository-generate-a-doi-for-a-study-in-sh-ng)
   * [Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
   * [Optimisations on storage space](#optimisations-on-storage-space)
@@ -15,20 +18,20 @@
   * [Defacing of images during import (Dicom import)](#defacing-of-images-during-import--dicom-import-)
   * [GDPR compliance](#gdpr-compliance)
   * [Data Access Request](#data-access-request)
-  * [Migration to Spring Boot 2](#migration-to-spring-boot-2)
   * [ShanoirUploader: Introduce secrets into clients](#shanoiruploader--introduce-secrets-into-clients)
   * [OFSEP: machine inconsistency dicoms <-> studycards error log writing/tracing](#ofsep--machine-inconsistency-dicoms-----studycards-error-log-writing-tracing)
   * [PACS-Interface for Shanoir-NG](#pacs-interface-for-shanoir-ng)
 
 # In Progress
 
-## Shanoir community building
-* Categories: maintenance
+## NG-2021-1, Shanoir Community Building
+* Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)).
 * Proposed by: CM
-* Lead developer: 
-* Status: 
-* Description: Structuring the Shanoir community and empowering members to provide feedback and contribute. This could first focus on providing documentation on how to report feedback. And Apply best practices in community building (see for instance [Turing Way: New community guide](https://the-turing-way.netlify.app/collaboration/new-community/new-community-guide.html)
-* Related issues:
+* Lead developer: MK
+* Status: ongoing
+* Categories: maintenance
+* Related issues: none
+* Results: currently multiple user forums have been organised to better integrate the end user feedback.
 
 ## Automatic export of BIDS (niftis+dicoms)
 * Categories: exports
@@ -54,15 +57,15 @@
 * Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
 * Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
 
-## ShanoirUploader: Mass imports: multi-exam + multi-patient (one modality, e.g. MR)
-* Categories: import
+## Spring Boot 2 Migration
+* Categories: maintenance
 * Proposed by: MK
-* Lead developer: JCD
-* Status: started
-* Description: The idea is to use an Excel sheet with patient identifiers with ShUp
-and do a mass import: multi-patient and multi-exam and multi-modality? at once.
-Use BIDS format import for this and shanoir-exchange format, based on BIDS with some minor extensions.
-* Related issues:
+* Lead developer: MK
+* Status: started, half-finished
+* Description: Currently Spring Boot v1.4.1 is used in all microservices. Spring Boot 1.X is not supported
+anymore: Spring Boot 1.x EOL Aug 1st 2019!!!, see more here:
+Migrate to the latest version of Spring Boot 2 to be ready for the upcoming evolutions with Java EE concerning GraalVM.
+* Related issues: none
 
 # Upcoming
 
@@ -132,15 +135,6 @@ MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DIC
 * Lead developer: to be defined
 * Status: not started
 * Description: please fill here
-* Related issues:
-
-## Migration to Spring Boot 2
-* Categories: maintenance
-* Proposed by:
-* Lead developer: to be defined
-* Status: not started
-* Description: Currently Spring Boot v1.4.1 is used in all microservices. Migrate to the latest version of Spring Boot 2
-to be ready for the upcoming evolutions with Java EE concerning GraalVM.
 * Related issues:
 
 ## ShanoirUploader: Introduce secrets into clients
