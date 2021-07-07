@@ -19,9 +19,9 @@
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
   * [NG-2021-13 Optimisations on storage space](#NG-2021-13-optimisations-on-storage-space)
   * [NG-2021-14 Refactor File Management](#NG-2021-14-refactor-file-management)
-  * [NG-2021-15 ShanoirUploader: Cross-Modality Imports](#NG-2021-15-shanoiruploader--cross-modality-imports)
+  * [NG-2021-15 ShanoirUploader Cross-Modality Imports](#NG-2021-15-shanoiruploader--cross-modality-imports)
   * [NG-2021-16 Data Access Request](#NG-2021-16-data-access-request)
-  * [NG-2021-17 ShanoirUploader: Keycloak Secrets](#NG-2021-17-shanoiruploader--introduce-secrets-into-clients)
+  * [NG-2021-17 ShanoirUploader Keycloak Secrets](#NG-2021-17-shanoiruploader--introduce-secrets-into-clients)
   * [NG-2021-18 DICOM Import Optimisations](#NG-2021-18-dicom-import-optimisations)
   * [NG-2021-19 PACS-Interface](#NG-2021-19-pacs-interface)
 
@@ -155,22 +155,14 @@ by default. It would be interesting to optimise the storage space usage in relat
 * Categories: maintenance
 * Related issues: [#834](https://github.com/fli-iam/shanoir-ng/issues/834)
 
-## ShanoirUploader: cross-modality imports
-* Categories: import
+## NG-2021-15 ShanoirUploader cross-modality imports
+* Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
+MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DICOM.
 * Proposed by: MK
 * Lead developer: to be defined
 * Status: not started
-* Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
-MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DICOM.
+* Categories: import
 * Related issues:
-
-## GDPR compliance
-* Categories: compliance
-* Proposed by: MK
-* Lead developer: GME FLI
-* Status: not started
-* Description:
-* Related issues: [#356](https://github.com/fli-iam/shanoir-ng/issues/356)
 
 ## Data Access Request
 * Categories: open data, data sharing
@@ -210,3 +202,11 @@ We could expose this interface with a second PACS using docker-compose to provid
 temporary store the images, that they could be imported using the Import from PACS feature.
 This would allow centers to directly push into Shanoir from the IRM console.
 * Related issues:
+
+## Full GDPR compliance
+* Description: Shanoir-NG shall by fully compliant to GDPR.
+* Proposed by: MK
+* Lead developer: GME FLI
+* Status: not started
+* Categories: compliance
+* Related issues: [#356](https://github.com/fli-iam/shanoir-ng/issues/356)
