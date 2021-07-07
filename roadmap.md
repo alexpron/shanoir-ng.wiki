@@ -16,14 +16,14 @@
   * [NG-2021-9 New DICOM Viewer](#NG-2021-9-new-dicom-viewer)
   * [NG-2021-10 Challenge Extensions: Teams](#NG-2021-10-challenge-extensions-teams)
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
-  * [NG-2021-12 Pseudonymisation: cross-modality and optimisations](#pseudonymisation--cross-modality-and-optimisations)
-  * [NG-2021-13 Optimisations on storage space](#optimisations-on-storage-space)
-  * [NG-2021-14 Refactor file management](#refactor-file-management)
-  * [NG-2021-15 ShanoirUploader: Cross-Modality Imports](#shanoiruploader--cross-modality-imports)
-  * [NG-2021-16 Data Access Request](#data-access-request)
-  * [NG-2021-17 ShanoirUploader: Keycloak Secrets](#shanoiruploader--introduce-secrets-into-clients)
-  * [NG-2021-18 DICOM Import optimisations](#ofsep--machine-inconsistency-dicoms-----studycards-error-log-writing-tracing)
-  * [NG-2021-19 PACS-Interface](#pacs-interface)
+  * [NG-2021-12 Pseudonymisation: cross-modality and optimisations](#NG-2021-12-pseudonymisation--cross-modality-and-optimisations)
+  * [NG-2021-13 Optimisations on storage space](#NG-2021-13-optimisations-on-storage-space)
+  * [NG-2021-14 Refactor file management](#NG-2021-14-refactor-file-management)
+  * [NG-2021-15 ShanoirUploader: Cross-Modality Imports](#NG-2021-15-shanoiruploader--cross-modality-imports)
+  * [NG-2021-16 Data Access Request](#NG-2021-16-data-access-request)
+  * [NG-2021-17 ShanoirUploader: Keycloak Secrets](#NG-2021-17-shanoiruploader--introduce-secrets-into-clients)
+  * [NG-2021-18 DICOM Import Optimisations](#NG-2021-18-dicom-import-optimisations)
+  * [NG-2021-19 PACS-Interface](#NG-2021-19-pacs-interface)
 
 # In Progress
 
@@ -128,23 +128,23 @@ our datasets. See DATS editor: [https://portal.conp.ca/dats-editor](https://port
 * Categories: open data, data sharing, interoperability
 * Related issues: none yet
 
-## Pseudonymisation: cross-modality and optimisations
-* Categories: security, pseudonymisation
-* Proposed by: MK
-* Lead developer: to be defined
-* Status: not started
+## NG-2021-12 Pseudonymisation: cross-modality and optimisations
 * Description: Today the pseudonymisation module in sh-ng is developed for MR, and currently applied
 on CT too, as the most essential informations are removed, but as we will support cross-modality imports:
 MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with different profiles for each.
+* Proposed by: MK
+* Lead developer: to be defined
+* Status: not started
+* Categories: security, pseudonymisation
 * Related issues:
 
-## Optimisations on storage space
-* Categories: maintenance
+## NG-2021-13 Optimisations on storage space
+* Description: Today we store all nifti files in parallel to the dicom files, and their are not zipped
+by default. It would be interesting to optimise the storage space usage in relation with the costs.
 * Proposed by: EB
 * Lead developer: to be defined
 * Status: not started
-* Description: Today we store all nifti files in parallel to the dicom files, and their are not zipped
-by default. It would be interesting to optimise the storage space usage in relation with the costs.
+* Categories: maintenance
 * Related issues:
 
 ## Refactor file management
