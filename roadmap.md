@@ -25,6 +25,7 @@
   * [NG-2021-18 DICOM Import Optimisations](#NG-2021-18-dicom-import-optimisations)
   * [NG-2021-19 PACS-Interface](#NG-2021-19-pacs-interface)
   * [NG-2021-20 GDPR Compliance](#NG-2021-20-gdpr-compliance)
+  * [NG-2021-21 Browser Pseudonymisation](#NG-2021-21-browser-pseudonymisation)
 
 # In Progress
 
@@ -211,3 +212,14 @@ This would allow centers to directly push into Shanoir from the IRM console.
 * Status: not started
 * Categories: compliance
 * Related issues: [#356](https://github.com/fli-iam/shanoir-ng/issues/356)
+
+## NG-2021-21 Browser Pseudonymisation
+* Description: Today using the DICOM zip file upload/import the DICOM files are pseudonymised on the server
+and then directly deleted afterwards with their nominative data. The idea is to use JavaScript to pseudonymise
+already in the browser before the data leave the desktop machine, that has the access to the original data.
+In some way, this could finally replace ShanoirUploader.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: pseudonymisation
+* Related issues: none yet
