@@ -129,7 +129,7 @@ The idea is to find a better online viewer more adapted for medical doctors.
 ## NG-2021-10 Challenges Extensions and VIP Integration
 * Description: Manage the study members of a study, type challenge, and group the members into teams,
 that share the same data access. Finish the integration of VIP (Virtual Imaging Platform), that we can
-host an ongoing challenge, with new pipelines arriving in VIP and new results uploaded and processed in
+host an ongoing challenge, with new pipelines arriving in VIP, new results uploaded and scores in
 Shanoir.
 * Proposed by: MK
 * Lead developer: tbd
