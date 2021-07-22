@@ -15,7 +15,7 @@
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
   * [NG-2021-9 New DICOM Viewer](#NG-2021-9-new-dicom-viewer)
-  * [NG-2021-10 Challenge Extensions: Teams](#NG-2021-10-challenge-extensions-teams)
+  * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
   * [NG-2021-13 Optimisations On Storage Space](#NG-2021-13-optimisations-on-storage-space)
@@ -126,9 +126,11 @@ The idea is to find a better online viewer more adapted for medical doctors.
 * Categories: viewer
 * Related issues: none
 
-## NG-2021-10 Challenge Extensions: Teams
+## NG-2021-10 Challenges Extensions and VIP Integration
 * Description: Manage the study members of a study, type challenge, and group the members into teams,
-that share the same data access.
+that share the same data access. Finish the integration of VIP (Virtual Imaging Platform), that we can
+host an ongoing challenge, with new pipelines arriving in VIP and new results uploaded and processed in
+Shanoir.
 * Proposed by: MK
 * Lead developer: tbd
 * Status: not started
