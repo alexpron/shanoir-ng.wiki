@@ -8,6 +8,7 @@
   * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
   * [NG-2021-6 Spring Boot 2 Migration](#NG-2021-6-spring-boot-2-migration)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
+  * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
 
 [Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
 
@@ -88,6 +89,20 @@ Migrate to the latest version of Spring Boot 2 to be ready for the upcoming evol
 * Lead developer: MK
 * Status: started
 * Categories: GDPR
+* Related issues: none
+
+## NG-2021-22 StudyCard Reapplication
+* Description: StudyCards are rules, that allow for multi-center and therefore multi-machine studies the
+harmonization of the meta-data stored in the dedicated database of Shanoir-NG. StudyCards do NOT manipulate
+the DICOMs stored, but the meta-data of Shanoir, that can e.g. be searched with Solr. Today StudyCards are
+applied during the import of MR DICOMs, but can not be reapplied once the import is done. The idea of this
+extension is to reapply StudyCards on already imported data (retrospectively) to restructure the meta-data.
+As condition for this implementation, the production PACS will have to be migrated to dcm4chee 5 or later,
+to have a support for WADO-RS -> /meta-data requests.
+* Proposed by: EB
+* Lead developer: JL
+* Status: started to work on specification
+* Categories: BIDS, data harmonization
 * Related issues: none
 
 # Upcoming
