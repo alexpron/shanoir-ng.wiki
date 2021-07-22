@@ -18,7 +18,7 @@
   * [NG-2021-10 Challenge Extensions: Teams](#NG-2021-10-challenge-extensions-teams)
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
-  * [NG-2021-13 Optimisations on storage space](#NG-2021-13-optimisations-on-storage-space)
+  * [NG-2021-13 Optimisations On Storage Space](#NG-2021-13-optimisations-on-storage-space)
   * [NG-2021-14 Refactor File Management](#NG-2021-14-refactor-file-management)
   * [NG-2021-15 ShanoirUploader Cross-Modality Imports](#NG-2021-15-shanoiruploader-cross-modality-imports)
   * [NG-2021-16 Data Access Request](#NG-2021-16-data-access-request)
@@ -155,7 +155,7 @@ MR, CT, PT, EEG, US we will have to extend it for all modalities, and maybe with
 * Categories: security, pseudonymisation
 * Related issues:
 
-## NG-2021-13 Optimisations on storage space
+## NG-2021-13 Optimisations On Storage Space
 * Description: Today we store all nifti files in parallel to the dicom files, and their are not zipped
 by default. It would be interesting to optimise the storage space usage in relation with the costs.
 * Proposed by: EB
@@ -172,7 +172,7 @@ by default. It would be interesting to optimise the storage space usage in relat
 * Categories: maintenance
 * Related issues: [#834](https://github.com/fli-iam/shanoir-ng/issues/834)
 
-## NG-2021-15 ShanoirUploader cross-modality imports
+## NG-2021-15 ShanoirUploader Cross-Modality Imports
 * Description: Today ShUp is only used for MR imports. The idea is to extend ShUp for all modalities:
 MR, CT, EEG, PT, US etc. Use GUI modifiable references for new modalities in DICOM.
 * Proposed by: MK
