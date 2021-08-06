@@ -2,7 +2,7 @@
 ### 1. DICOM (pseudonymised or not) + DICOM Enhanced (multi-frame): MR, CT, PT
 Additionally to standard images, in DICOMs:
 1. Spectroscopy (Example series: CSI, SPECTRO HISTO CNX, svs_st, 2D_SE_35 NEW)
-2. Physiological Data (PhysioLog)
+2. Physiological Data (_PhysioLog)
 3. Tensor (Diffusion series)
 ### 2. Bruker (Micro MR), Preclinical Extension (to complete)
 ### 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
@@ -13,6 +13,8 @@ Additionally to standard images, in DICOMs:
 ### 5. "Unprocessed" Files:
 1. Extra Data Files (-> Exam): any
 * Spectroscopy: rda for Siemens, spar+sdat for Philips
+* Task Logs (for functional MR)
+* Physiological Logging (not _PhysioLog, examples: .RESP, .ecg, .puls recorder via ideacmdtool menu for Siemens)
 2. Study Protocol File: .pdf
 3. Data User Agreement (DUA): .pdf
 
