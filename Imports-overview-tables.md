@@ -4,6 +4,7 @@ Additionally to standard images, in DICOMs:
 1. Spectroscopy (Example series: CSI, SPECTRO HISTO CNX, svs_st, 2D_SE_35 NEW)
 2. Physiological Data (_PhysioLog)
 3. Tensor (Diffusion series)
+4. _RGB Secondary Captures (without PHI)
 ### 2. Bruker (Micro MR), Preclinical Extension (to complete)
 ### 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 ### 4. Processed Datasets (upcoming soon):
