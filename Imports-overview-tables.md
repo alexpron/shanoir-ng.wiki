@@ -11,10 +11,10 @@ Additionally to standard images, in DICOMs:
 2. Analyze
 3. BIDS (NIfTI)
 ### 5. "Unprocessed" Files:
-1. Extra Data Files (-> Exam): .zip, .pdf, .doc, .txt
+1. Extra Data Files (-> Exam): any
+* Spectroscopy: rda for Siemens, spar+sdat for Philips
 2. Study Protocol File: .pdf
 3. Data User Agreement (DUA): .pdf
-
 
 # Import types
 ## DICOM/Bruker
