@@ -53,8 +53,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Imports overview](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
 * [Import DICOM Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Process-Steps)
 * [Import DICOM ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/Import-DICOM-ShanoirUploader)
+* [MR Spectroscopy](https://github.com/fli-iam/shanoir-ng/wiki/MR-Spectroscopy)
+* [PT Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
-* [PET Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
 
 ### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
