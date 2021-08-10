@@ -1,6 +1,6 @@
 # Import file formats:
 ### 1. DICOM (pseudonymised or not) + DICOM Enhanced (multi-frame): MR, CT, PT
-Additionally to standard images, in DICOMs:
+Additionally to standard MR images, in DICOMs:
 1. MR Spectroscopy (Example series: CSI, SPECTRO HISTO CNX, svs_st, 2D_SE_35 NEW)
 - Detected by SOPClassUID equals 1.2.840.10008.5.1.4.1.1.4.2=MR Spectroscopy Storage OR
 - Detected by SOPClassUID equals 1.3.12.2.1107.5.9.1=Private Siemens CSA Non Image Storage OR
