@@ -18,3 +18,6 @@ Our current viewer Papaya does, as integrated today, not seem to support these k
 5. The DICOM zip + pacs imports "tag" MRS DICOM series with "spectroscopy" keyword (2. Select Series), special icon to come
 6. Import (2. Select Series): preview with Papaya is disabled, as no PixelData
 7. MRS DICOM series are excluded from automatic NIfTI conversion by default
+8. MRS DICOM series are supported in formats:
+- Original MR (SOPClass: 1.2.840.10008.5.1.4.1.1.4): [NEMA](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_A.4.html)
+- Enhanced MR (SOPClass: 1.2.840.10008.5.1.4.1.1.4.1): [NEMA](http://dicom.nema.org/medical/dicom/2016c/output/chtml/part03/sect_C.8.13.html)
