@@ -1,11 +1,20 @@
 MR Spectroscopy (MRS) DICOM series are supported by Shanoir-NG.
 
-* The DICOM zip + pacs imports "tag" MRS DICOM series with "spectroscopy" keyword (2. Select Series)
-* MRS DICOM series are excluded from automatic NIfTI conversion by default
+Example series: CSI, SPECTRO HISTO CNX, svs_st, 2D_SE_35 NEW (Neurinfo)
 
-Currently the serie preview during the import process (2. Select Series) does not work,
-as MR Spectroscopy DICOM files do not contain the typical PixelData tag, with the binary
+1. Import and download of MRS DICOM files are possible, even if the preview in dataset details
+will not work for the below reasons with Papaya
+2. MRS DICOM series are detected by:
+- Detected by SOPClassUID equals 1.2.840.10008.5.1.4.1.1.4.2=**MR Spectroscopy Storage** OR
+- Detected by SOPClassUID equals 1.3.12.2.1107.5.9.1=Private Siemens CSA Non Image Storage OR
+- Detected by seriesDescription contains: seriesDescription==*CSI*;seriesDescription==*csi*;seriesDescription==*SPECTRO*;seriesDescription==*spectro*;
+3. MRS DICOM files do not contain the typical PixelData tag, with the binary
 image information, but contain a special tag: **SpectroscopyData (5600,0020)** with the data.
 Our current viewer Papaya does, as integrated today, not seem to support these kind of files.
-But import and download of MR Spectroscopy are possible, even if the preview in dataset details
-will not work for the same reasons.
+4. MRS DICOM files can be
+- Single-Voxel
+- Multi-Voxel
+- Multi-Slice
+5. The DICOM zip + pacs imports "tag" MRS DICOM series with "spectroscopy" keyword (2. Select Series), special icon to come
+6. Import (2. Select Series): preview with Papaya is disabled, as no PixelData
+7. MRS DICOM series are excluded from automatic NIfTI conversion by default
