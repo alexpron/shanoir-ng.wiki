@@ -23,3 +23,6 @@ Our current viewer Papaya does, as integrated today, not seem to support these k
 8. MRS DICOM series are supported in formats:
 - Original MR (SOPClass: 1.2.840.10008.5.1.4.1.1.4): [NEMA](http://dicom.nema.org/dicom/2013/output/chtml/part03/sect_A.4.html)
 - Enhanced MR (SOPClass: 1.2.840.10008.5.1.4.1.1.4.2): [NEMA](http://dicom.nema.org/medical/dicom/2016c/output/chtml/part03/sect_C.8.13.html)
+9. For Enhanced MR: Automatic Calculation of **MRDatasetNature**:
+- H1_SINGLE_VOXEL_SPECTROSCOPY_DATASET(15): if ROWS(0028,0010) and COLUMNS (0028,0011) == 1
+- H1_SPECTROSCOPIC_IMAGING_DATASET(16): otherwise
