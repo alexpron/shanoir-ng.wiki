@@ -26,3 +26,5 @@ Our current viewer Papaya does, as integrated today, not seem to support these k
 9. For Enhanced MR: Automatic Calculation of **MRDatasetNature**:
 - H1_SINGLE_VOXEL_SPECTROSCOPY_DATASET(15): if ROWS(0028,0010) and COLUMNS (0028,0011) == 1
 - H1_SPECTROSCOPIC_IMAGING_DATASET(16): otherwise
+
+Comment: AcquisitionContrast (0008,9209) == SPECTROSCOPY is an interesting detection attribute as well.
