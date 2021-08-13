@@ -3,7 +3,7 @@
 ### Modality: MR (Original MR + Enhanced MR)
 Additionally to standard MR images, in DICOMs:
 1. MR Spectroscopy (MRS): see [MRS](https://github.com/fli-iam/shanoir-ng/wiki/MR-Spectroscopy)
-2. Physiological Data (_PhysioLog)
+2. Physiological Data (_PhysioLog): see [PD](https://github.com/fli-iam/shanoir-ng/wiki/Physiological-Data)
 3. Tensor (Diffusion series)
 4. _RGB Secondary Captures (without PHI)
 ### Modality: CT (Original CT + Enhanced CT)
