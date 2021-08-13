@@ -9,6 +9,8 @@ Additionally to standard MR images, in DICOMs:
 ### Modality: CT (Original CT + Enhanced CT)
 ### Modality: PT (Original PT + Enhanced PT)
 ## 2. Bruker (Micro MR), Preclinical Extension (to complete)
+Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
+that allows to complete preclinical informations on the subjects and the examinations.
 ## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 ## 4. Processed Datasets (upcoming soon):
 1. NIfTI (1. + 2.)
