@@ -1,4 +1,4 @@
-# Import file formats:
+# Import formats:
 ## 1. DICOM (pseudonymised or not)
 ### Modality: MR (Original MR + Enhanced MR)
 Additionally to standard MR images, in DICOMs:
