@@ -1,17 +1,20 @@
 # Import file formats:
-### 1. DICOM (pseudonymised or not) + DICOM Enhanced (multi-frame): MR, CT, PT
+## 1. DICOM (pseudonymised or not)
+### Modality: MR (Original MR + Enhanced MR)
 Additionally to standard MR images, in DICOMs:
 1. MR Spectroscopy (MRS): see [MRS](https://github.com/fli-iam/shanoir-ng/wiki/MR-Spectroscopy)
 2. Physiological Data (_PhysioLog)
 3. Tensor (Diffusion series)
 4. _RGB Secondary Captures (without PHI)
-### 2. Bruker (Micro MR), Preclinical Extension (to complete)
-### 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
-### 4. Processed Datasets (upcoming soon):
+### Modality: CT (Original CT + Enhanced CT)
+### Modality: PT (Original PT + Enhanced PT)
+## 2. Bruker (Micro MR), Preclinical Extension (to complete)
+## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
+## 4. Processed Datasets (upcoming soon):
 1. NIfTI (1. + 2.)
 2. Analyze
 3. BIDS (NIfTI)
-### 5. "Unprocessed" Files:
+## 5. "Unprocessed" Files:
 1. Extra Data Files (-> Exam): any
 * Spectroscopy: rda for Siemens, spar+sdat for Philips
 * Task Logs (for functional MR)
