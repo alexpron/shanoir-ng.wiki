@@ -26,15 +26,15 @@ that allows to complete preclinical informations on the subjects and the examina
 
 # Import types
 ## DICOM/Bruker
-| No.| Tool              | Type         | Format  | Input                                   | Comment         |
-|----| ----------------- | ------------ | ------- | --------------------------------------- | ----------------|
-| 1. | Web GUI (Angular) | From file    |  DICOM  | ZIP with DICOMDIR                       ||
-| 2. | Web GUI (Angular) | From file    |  DICOM  | ZIP with DICOM files, no DICOMDIR       ||
-| 3. | Web GUI (Angular) | From PACS    |  DICOM  | DICOM Q/R to PACS                       | c-move activated|
-| 4. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOMDIR                 ||
-| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR | not existing yet|
-| 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS                       | c-move activated|
-| 7. | Web GUI (Angular) | From Bruker  |  Bruker | ZIP with Bruker structure               | small animal    |
+| No.| Tool              | Type         | Format  | Input                                     | Comment         |
+|----| ----------------- | ------------ | ------- | ----------------------------------------- | ----------------|
+| 1. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with DICOMDIR                 ||
+| 2. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with DICOM files, no DICOMDIR ||
+| 3. | Web GUI (Angular) | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShServer        | c-move activated|
+| 4. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOMDIR                   ||
+| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR   | not existing yet|
+| 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
+| 7. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
 
 The Bruker file import is a special case of the DICOM import, where a Bruker ZIP file is uploaded and converted
 into DICOM format. After the conversion the import is a normal 1. import.
