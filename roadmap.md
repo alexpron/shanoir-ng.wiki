@@ -242,7 +242,7 @@ In some way, this could finally replace ShanoirUploader.
 * Categories: pseudonymisation
 * Related issues: none yet
 
-## NG-2021-22 PACS Import Scheduler
+## NG-2021-22 PACS Import Scheduling
 * Description: Today Shanoir-NG already supports direct DICOM query/retrieve (C-FIND + C-MOVE) from a PACS.
 The idea is for one study to schedule an automatic import, e.g. during the night, of specific exams
 using some rules to identify the studies and series, to import automatically all series.
