@@ -36,5 +36,7 @@ that allows to complete preclinical informations on the subjects and the examina
 | 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
 | 7. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
 
+PACS<->ShServer: a direct network connection needs to exist between the PACS and the Shanoir server.
+
 The Bruker file import is a special case of the DICOM import, where a Bruker ZIP file is uploaded and converted
 into DICOM format. After the conversion the import is a normal 1. import.
