@@ -8,6 +8,9 @@ Additionally to standard MR images, in DICOMs:
 4. _RGB Secondary Captures (without PHI)
 ### Modality: CT (Original CT + Enhanced CT)
 ### Modality: PT (Original PT + Enhanced PT)
+The current DICOM import (zip+pacs) ignores DICOM series, that have non-imaging modalities, like SR or PR etc.
+The allowed modalities are referenced here: [AcquisitionModality.java](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-dcmr/src/main/java/org/dcm4che3/dcmr/AcquisitionModality.java)
+
 ## 2. Bruker (Micro MR), Preclinical Extension
 Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
 that allows to complete preclinical informations on the subjects and the examinations.
