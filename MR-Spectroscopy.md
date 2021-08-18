@@ -28,3 +28,5 @@ Our current viewer Papaya does, as integrated today, not seem to support these k
 - H1_SPECTROSCOPIC_IMAGING_DATASET(16): otherwise
 
 Comment: AcquisitionContrast (0008,9209) == SPECTROSCOPY is an interesting detection attribute as well.
+
+Tested with data from Siemens, MRS, NoDicomDir and with Philips, MRS, WithDicomDir. Both work now.
