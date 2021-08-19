@@ -39,7 +39,7 @@ The CT modality must be implemented.
 * Nifti converter
 
 
-## Reversible study cards
+## Reversible study cards && Apply study cards on pre-migration data
 
 One flaw of the former study cards system is that the enrichment cannot be reversed. The advantage of reversible study cards is the possibility of editing the study card on any time of the study lifetime.
 
@@ -48,14 +48,10 @@ One flaw of the former study cards system is that the enrichment cannot be rever
     - the dataset entity would have two metadata dependencies : originalMetadata and updatedMetadata. A downloaded or displayed dataset should then shows the updated metadata.
     - a StudyCard dependency must be added to DatasetAcquisition so we know where to re-apply a study card.
 
-# What if a study-card equipment is edited ???
-???
-
-## Apply study cards on pre-migration data
-
 As the former model does not store which study card was applied to a given acquisition, the re-apply functionality will not be available for datasets imported before the migration to the new version.
-
 However, a future feature will allow an administrator to select a list of acquisitions and apply a study card to all of them.
+
+**[UPDATE] : [see reaplication specification](https://github.com/fli-iam/shanoir-ng/wiki/Studycard-reaplication-%5BDRAFT%5D)**
 
 ## Copy a rule
 
