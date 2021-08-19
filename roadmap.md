@@ -28,6 +28,7 @@
   * [NG-2021-20 GDPR Compliance](#NG-2021-20-gdpr-compliance)
   * [NG-2021-21 Browser Pseudonymisation](#NG-2021-21-browser-pseudonymisation)
   * [NG-2021-22 PACS Import Scheduling](#NG-2021-22-pacs-import-scheduling)
+  * [NG-2021-23 Interoperability: CRF Tool](#NG-2021-23-interoperability-crf-tool)
 
 # In Progress
 
@@ -250,4 +251,12 @@ using some rules to identify the studies and series, to import automatically all
 * Lead developer: tbd
 * Status: not started
 * Categories: import
+* Related issues: none yet
+
+## NG-2021-23 Interoperability CRF Tool
+* Description: A case report form (or CRF) is a paper or electronic questionnaire specifically used in clinical trial research. The case report form is the tool used by the sponsor of the clinical trial to collect data from each participating patient. All data on each patient participating in a clinical trial are held and/or documented in the CRF, including adverse events. The idea is to identify a CRF tool of interest and make Shanoir interoperable with it to provide the images.
+* Proposed by: MS
+* Lead developer: tbd
+* Status: not started
+* Categories: interoperability
 * Related issues: none yet
