@@ -28,7 +28,7 @@
   * [NG-2021-20 GDPR Compliance](#NG-2021-20-gdpr-compliance)
   * [NG-2021-21 Browser Pseudonymisation](#NG-2021-21-browser-pseudonymisation)
   * [NG-2021-22 PACS Import Scheduling](#NG-2021-22-pacs-import-scheduling)
-  * [NG-2021-23 Interoperability: CRF Tool](#NG-2021-23-interoperability-crf-tool)
+  * [NG-2021-23 Interoperability CRF Tool](#NG-2021-23-interoperability-crf-tool)
 
 # In Progress
 
