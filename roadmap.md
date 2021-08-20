@@ -9,6 +9,7 @@
   * [NG-2021-6 Spring Boot 2 Migration](#NG-2021-6-spring-boot-2-migration)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
   * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
+  * [NG-2021-24 Support dicomWeb](#NG-2021-24-support-dicomweb)
 
 [Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
 
@@ -105,6 +106,19 @@ to have a support for WADO-RS -> /meta-data requests.
 * Lead developer: JL
 * Status: started to work on specification
 * Categories: BIDS, data harmonization
+* Related issues: none
+
+## NG-2021-22 Support DICOMWeb
+* Description: DICOMWeb: WADO-RS, STOW-RS and QIDO-RS are REST-interfaces to interact with a DICOM server.
+Shanoir-NG uses internally a backup-PACS to store its DICOM files, but strictly protects the access to this
+files via the Shanoir REST-interface. Each user has only access to its Shanoir studies (projects, this term
+has nothing in common with the "DICOM study"!) depening on its role and access rights. The idea is now, if
+we could depending on the user account in Keycloak, its roles and access rights, expose a DICOMweb interface
+only with the data accessible already inside Shanoir to the user.
+* Proposed by: MK
+* Lead developer: MK
+* Status: started to work on specification
+* Categories: interoperability
 * Related issues: none
 
 # Upcoming
