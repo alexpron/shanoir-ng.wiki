@@ -108,7 +108,7 @@ to have a support for WADO-RS -> /meta-data requests.
 * Categories: BIDS, data harmonization
 * Related issues: none
 
-## NG-2021-22 Support DICOMWeb
+## NG-2021-24 Support DICOMWeb
 * Description: DICOMWeb: WADO-RS, STOW-RS and QIDO-RS are REST-interfaces to interact with a DICOM server.
 Shanoir-NG uses internally a backup-PACS to store its DICOM files, but strictly protects the access to this
 files via the Shanoir REST-interface. Each user has only access to its Shanoir studies (projects, this term
