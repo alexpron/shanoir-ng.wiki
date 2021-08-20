@@ -9,7 +9,7 @@
   * [NG-2021-6 Spring Boot 2 Migration](#NG-2021-6-spring-boot-2-migration)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
   * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
-  * [NG-2021-24 Support dicomWeb](#NG-2021-24-support-dicomweb)
+  * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
 
 [Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
 
