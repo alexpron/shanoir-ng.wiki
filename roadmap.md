@@ -114,7 +114,8 @@ Shanoir-NG uses internally a backup-PACS to store its DICOM files, but strictly 
 files via the Shanoir REST-interface. Each user has only access to its Shanoir studies (projects, this term
 has nothing in common with the "DICOM study"!) depening on its role and access rights. The idea is now, if
 we could depending on the user account in Keycloak, its roles and access rights, expose a DICOMweb interface
-only with the data accessible already inside Shanoir to the user.
+only with the data accessible already inside Shanoir to the user. This interface could be used by any outside
+DICOM viewer and other tool.
 * Proposed by: MK
 * Lead developer: MK
 * Status: started to work on specification
