@@ -112,7 +112,7 @@ Enter the nginx container to modify the nginx configuration and reload nginx so 
 
 On Windows and Mac you can use `host.docker.internal` for the host IP:
 
-`sed -i 's,import:9903,host.docker.internal:9923/,g' /etc/nginx/shanoir.conf && nginx -s reload`
+`sed -i 's,import:9903,host.docker.internal:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
 
 This will replace `import:9903` by `host.docker.internal:9923` in `/etc/nginx/shanoir.conf`.
 It will then reload the nginx configuration.
