@@ -11,6 +11,18 @@ Additionally to standard MR images, in DICOMs:
 The current DICOM import (zip+pacs) ignores DICOM series, that have non-imaging modalities, like structured reporting (SR) or others.
 The allowed modalities are referenced here: [AcquisitionModality.java](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-dcmr/src/main/java/org/dcm4che3/dcmr/AcquisitionModality.java). Furthermore series without DICOM instances are ignored too.
 
+#### Pseudonymised DICOM files
+Shanoir-NG applies during all imports itself a pseudonymization to all DICOM files, depending on different pseudonymization profiles. 
+Shanoir-NG has successfully be used within multiple studies with previously pseudonymised DICOM files too, where users uploaded DICOM
+files, they pseudonymised on their own before the upload. In general the import works with these files, as it completes or searches as
+good as possible to allow an import. In any case, Shanoir-NG applies its own pseudonymization routine during the import to assure the
+same quality of pseudonymization for all data. Depending on the big variety of tools, that could be used by users before to perform a
+pseudonymization on their own before starting the import into Shanoir, there might be cases, where the import fails, because of a too
+hard removal of vital data for the data structure in Shanoir-NG.
+
+More details:
+* If the patientBirthDate is completely removed by pre-pseudonymization: 19000101 is used instead to assure an import.
+
 ## 2. Bruker (Micro MR), Preclinical Extension
 Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
 that allows to complete preclinical informations on the subjects and the examinations.
