@@ -26,7 +26,10 @@ More details:
 ## 2. Bruker (Micro MR), Preclinical Extension
 Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
 that allows to complete preclinical informations on the subjects and the examinations.
+A specific preclinical subject has to be created with specific data (animal type, race, etc..).
+Anesthetics and associated diseases can be provided on that subject.
 ## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
+The data is processed following its extension. Channels are parsed to be displayed. There is no visual data associated.
 ## 4. Processed Datasets (upcoming soon):
 1. NIfTI (1. + 2.)
 2. Analyze
@@ -50,6 +53,9 @@ that allows to complete preclinical informations on the subjects and the examina
 | 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR   | not existing yet|
 | 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
 | 7. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
+| 8. | Web GUI (Angular) | From EEG     |  EDF    | Upload: ZIP with EDF format               | EEG as .edf file|
+| 9. | Web GUI (Angular) | From EEG     |  VHDR   | Upload: ZIP with Brainvision format       | EEG as vhdr file|
+
 
 PACS<->ShServer: a direct network connection needs to exist between the PACS and the Shanoir server.
 
