@@ -50,7 +50,7 @@ The data is processed following its extension. Channels are parsed to be display
 | 2. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with DICOM files, no DICOMDIR ||
 | 3. | Web GUI (Angular) | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShServer        | c-move activated|
 | 4. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOMDIR                   ||
-| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR   | not existing yet|
+| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR   ||
 | 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
 | 7. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
 | 8. | Web GUI (Angular) | From EEG     |  EDF    | Upload: ZIP with EDF format               | EEG as .edf file|
