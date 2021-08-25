@@ -26,8 +26,24 @@ More details:
 ## 2. Bruker (Micro MR), Preclinical Extension
 Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
 that allows to complete preclinical informations on the subjects and the examinations.
-A specific preclinical subject has to be created with specific data (animal type, race, etc..).
-Anesthetics and associated diseases can be provided on that subject.
+
+Specific fields for preclinical examinations:
+1. Anesthetic (type, injection interval, injection site, injection type, Dose)
+2. Physiological data: associated file (Heart rate, respiratory rate, SaO2, temperature)
+3. Blood gas data: associated file
+These files can be downloaded
+
+Specific fields for preclinical subjects:
+1. Specy
+2. Strain
+3. Biological type
+4. Provider
+5. Stabulation
+6. Pathologies (Type of pathology, location and dates)
+7. Therapies (type of therapy, dose, molecule and dates)
+
+This informations has to be set manually during the import.
+
 ## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 The data is processed following its extension. Channels are parsed to be displayed. There is no visual data associated.
 ## 4. Processed Datasets (upcoming soon):
