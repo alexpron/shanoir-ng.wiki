@@ -1,6 +1,21 @@
 This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 ***
+## ShanoirUploader: click on Import/Importer, nothing happens
+In the su.log the following can be found:
+
+2021-09-08 11:35:37 ERROR [org.shanoir.uploader.action.ImportDialogOpenerNG] [75] 
+
+java.lang.NullPointerException
+
+	at org.shanoir.uploader.action.ImportDialogOpenerNG.getStudiesWithStudyCards(ImportDialogOpenerNG.java:119)
+	at org.shanoir.uploader.action.ImportDialogOpenerNG.openImportDialog(ImportDialogOpenerNG.java:59)
+	at org.shanoir.uploader.nominativeData.CurrentNominativeDataController$1.mouseClicked(CurrentNominativeDataController.java:112)
+
+**Solution:**
+Create a study card to make the import work.
+
+***
 ## ShanoirUploader asks for proxy settings, but the testURL is accessible
 In the su.log the following can be found:
 
