@@ -280,8 +280,8 @@ using some rules to identify the studies and series, to import automatically all
 ## NG-2021-25 Rights More Fine Grained
 * Description: The idea of this proposal is to limit some access rights for one specific center
 within a multi-centric study in Shanoir:
-- E.g. send import report mail depending on center, that made the import, to the "center responsible"
-- E.g. do not show any content from other centers to an user, that imports for one specific center to simplify his import
+1. E.g. send import report mail depending on center, that made the import, to the "center responsible"
+2. E.g. do not show any content from other centers to an user, that imports for one specific center to simplify his import
 * Proposed by: EB
 * Lead developer: tbd
 * Status: not started
