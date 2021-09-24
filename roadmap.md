@@ -30,6 +30,7 @@
   * [NG-2021-21 Browser Pseudonymisation](#NG-2021-21-browser-pseudonymisation)
   * [NG-2021-22 PACS Import Scheduling](#NG-2021-22-pacs-import-scheduling)
   * [NG-2021-23 Interoperability CRF Tool](#NG-2021-23-interoperability-crf-tool)
+  * [NG-2021-25 Rights More Fine Grained](#NG-2021-25-rights-more-fine-grained)
 
 # In Progress
 
@@ -274,4 +275,15 @@ using some rules to identify the studies and series, to import automatically all
 * Lead developer: tbd
 * Status: not started
 * Categories: interoperability
+* Related issues: none yet
+
+## NG-2021-25 Rights More Fine Grained
+* Description: The idea of this proposal is to limit some access rights for one specific center
+within a multi-centric study in Shanoir:
+- E.g. send import report mail depending on center, that made the import, to the "center responsible"
+- E.g. do not show any content from other centers to an user, that imports for one specific center to simplify his import
+* Proposed by: EB
+* Lead developer: tbd
+* Status: not started
+* Categories: rights and data access management
 * Related issues: none yet
