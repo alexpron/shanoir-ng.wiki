@@ -1,8 +1,11 @@
 # Context
 
-A dicentric study, funded by ARSEP, collects data about walking disorders from multisclerosis patients. The researchers plan to collect MRI files and hip/leg movement mesures.
+A dicentric study, funded by ARSEP, collects data about walking disorders from multiple sclerosis patients. The researchers plan to collect MRI files and hip/leg movement measures. The later measures are acquired with a motion captor and send to a smartphone (1 or 2 in this case). The smartphone is provided by the clinic and to be used only by a clinical expert.
 
-Shanoir is perfectly suited for storing and organizing thoses files, but importing those walking measures could be fastidious as the Shanoir user might not be in possession of the recording device, at the moment he imports the data in Shanoir. Here we seek a way to automate the transfer of the walking data from the recording device to Shanoir via a smartphone application.
+Shanoir is perfectly suited for storing and organizing those files, but importing those walking measures could be fastidious.
+A clinical expert would require to connect the smartphone after each usage, download the measures on his local machine,
+connect to the server of Shanoir and using the web interface to upload the CSV files. Here we seek a way to automate the
+transfer of the walking data from the recording device to Shanoir via a smartphone application.
 
 ## Constraints
 
