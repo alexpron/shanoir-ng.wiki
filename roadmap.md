@@ -31,7 +31,7 @@
   * [NG-2021-22 PACS Import Scheduling](#NG-2021-22-pacs-import-scheduling)
   * [NG-2021-23 Interoperability CRF Tool](#NG-2021-23-interoperability-crf-tool)
   * [NG-2021-25 Rights More Fine Grained](#NG-2021-25-rights-more-fine-grained)
-  * [## NG-2021-26 User Account Self Deletion](## NG-2021-26-User-Account-Self-Deletion)
+  * [## NG-2021-26 User Account Self Deletion](#NG-2021-26-User-Account-Self-Deletion)
 
 
 # In Progress
