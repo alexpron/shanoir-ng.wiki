@@ -31,6 +31,8 @@
   * [NG-2021-22 PACS Import Scheduling](#NG-2021-22-pacs-import-scheduling)
   * [NG-2021-23 Interoperability CRF Tool](#NG-2021-23-interoperability-crf-tool)
   * [NG-2021-25 Rights More Fine Grained](#NG-2021-25-rights-more-fine-grained)
+  * [## NG-2021-26 User Account Self Deletion](## NG-2021-26-User-Account-Self-Deletion)
+
 
 # In Progress
 
@@ -286,4 +288,12 @@ within a multi-centric study in Shanoir:
 * Lead developer: tbd
 * Status: not started
 * Categories: rights and data access management
+* Related issues: none yet
+
+## NG-2021-26 User Account Self Deletion
+* Description: An user should be able to delete its account himself, if desired.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: account management
 * Related issues: none yet
