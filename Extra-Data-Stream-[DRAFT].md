@@ -22,17 +22,49 @@ The expert in the clinical center will do the mapping between the subjects in Sh
 
 The solution is to provide a buffer storage on the Shanoir server where the walk recording devices will upload csv files. After that, an authorized Shanoir user will be able to select file(s) among those when importing "extra data", directly from the Shanoir user interface.
 
-## Buffer storage (Pre-Archive Folder)
+## Buffer storage (Pre-Archive Folder), per study
+
+To clearly separate the data between different studies, each study will have its own buffer storage (pre-archive folder).
+The studyId is used to separate between studies on the server.
 
 Shanoir will extend its REST API to upload csv files (HTTP Post).
 Shanoir will not modify the file name at any time, so the uploader has to assure the correct format of the file name.
 
-* The csv files name should be formatted so the Shanoir operator can identify them. The file names should contain :
+* studyId (integer number)
+* The csv file name should be formatted so the Shanoir operator can identify them. The file names should contain :
     * date
     * patient id (different from Shanoir's)
 * After being attached to an examination, a csv file is deleted from the buffer storage
 
 * The REST API will require an authentication :
+Working example in Java with below code:
+
+ 		String keycloakURL = "https://shanoir.irisa.fr/auth/realms/shanoir-ng/protocol/openid-connect/token";
+		try {
+			final StringBuilder postBody = new StringBuilder();
+			postBody.append("client_id=mobile_application_name");
+			postBody.append("&grant_type=password");
+			postBody.append("&username=").append(URLEncoder.encode(username, "UTF-8"));
+			postBody.append("&password=").append(URLEncoder.encode(password, "UTF-8"));
+			postBody.append("&scope=offline_access");
+
+			HttpResponse response = httpService.post(keycloakURL, postBody.toString(), true);
+			if(response == null) {
+				logger.error("Error while asking authentification token from: " + keycloakURL);
+				return null;
+			}
+			String responseEntityString = EntityUtils.toString(response.getEntity());
+			final int statusCode = response.getStatusLine().getStatusCode();
+			if (HttpStatus.SC_OK == statusCode) {
+				JSONObject responseEntityJson = new JSONObject(responseEntityString);
+				String refreshToken = responseEntityJson.getString("refresh_token");
+				refreshToken(keycloakURL, refreshToken);
+				return responseEntityJson.getString("access_token");
+			}
+
+
+Attention: please be aware that the smartphone application is in charge of asking the user for its username+password
+and - if desired to avoid re-login all 5 minutes - has to maintain a token refresh all 4 minutes.
 
 ## Shanoir User Interface
 
