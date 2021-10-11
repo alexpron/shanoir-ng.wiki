@@ -1,5 +1,13 @@
 # Release Notes
 
-## Release Notes v1.3?, 2021-10-19
-* Migration to Spring Boot 2 and Java 11
-* 
+## Release Notes v1.3?, 2021-10-19?
+* **Tags on subjects** (e.g. tag a subject with a clinical score value) (PR [tags on subjects](https://github.com/fli-iam/shanoir-ng/pull/1016))
+Configure available "free text tags" on study level (expert) and select them during import for each subject.
+* **Migration to Spring Boot 2 and Java 11**
+(PR [Spring Boot 2 Migration](https://github.com/fli-iam/shanoir-ng/pull/974))
+Spring Boot 1.4.1 not supported anymore since 2019. Mandatory update!
+* **FIX: new search:** subjects with "-" minus characters can be directly found in none-expert search!
+(PR [custom solr config to fix "-" minus tokenizer issue](https://github.com/fli-iam/shanoir-ng/pull/1026))
+* **Import jobs overview:** direct link to created exam (PR [direct link to exam](https://github.com/fli-iam/shanoir-ng/pull/1038))
+When the list of import jobs is displayed, the created exam can now be accessed via a direct link to avoid searching it.
+* Last deployment done on the 20.09.2021
