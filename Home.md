@@ -7,6 +7,7 @@
 ## Roadmap
 * [Roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
 * [Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
+* [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
 
 ## User documentation
 ### Roles and rights
