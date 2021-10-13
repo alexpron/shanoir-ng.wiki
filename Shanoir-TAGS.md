@@ -30,7 +30,7 @@ This link can be created on three pages:
 - Import - clinical context when selecting the subject
 
 ### 3. Filter subjects based on this tags.
-On solr display, WHEN A STUDY IS SELECTED (as tags are linked to a study), let the user be able to search by tags, and possibly to exclude some tags, with logical operator. (example: I want all subjects with no visible trauma and a glasgow < 9)
+On solr display, let the user be able to search by tags, and possibly to exclude some tags, with logical operator. (example: I want all subjects with no visible trauma and a glasgow < 9)
 On study detail, display the tags in the study tree
 On subject detail, display the tags in the data tree
 
@@ -56,8 +56,7 @@ Solr search
 As Solr is defined in datasets microservice, we need to transfer information from studies to datasets to keep the information alive for solr.
 The information will be kept in an IdName element that will have as information
 - subjectStudyID
-- The list of tags as text: ";tag1;tag2;tag3;"
-When a study is selected, we display its list of associated tags and allow the user to use the tags.
+- Tag ID
 
 ## Opening 
 
