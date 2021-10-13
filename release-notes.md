@@ -1,7 +1,7 @@
 # Release Notes
 
 ## Release Notes v1.3?, 2021-10-19?
-* **GDPR text on account request form** (PR)
+* **GDPR text on account request form** (PR [GDPR](https://github.com/fli-iam/shanoir-ng/pull/1035))
 For each account request the Inria text for GDPR compliance is displayed.
 * **Tags on subjects** (e.g. tag a subject with a clinical score value) (PR [tags on subjects](https://github.com/fli-iam/shanoir-ng/pull/1016))
 Configure available "free text tags" on study level (expert) and select them during import for each subject.
