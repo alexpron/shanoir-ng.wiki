@@ -17,6 +17,9 @@
 ### Solr search
 * [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 
+### Subject tags in Shanoir
+* [Subject Tags Specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
+
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
