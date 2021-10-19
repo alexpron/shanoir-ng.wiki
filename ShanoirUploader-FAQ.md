@@ -90,7 +90,9 @@ changed only dicom_server.properties, but not in the PACS C-FIND will work, but 
 following error will appear in the logs:
 
 2019-01-16 15:15:22 ERROR [org.dcm4che2.tool.dcmqr.DcmQR] [1249] At least one object couldn't be transfered
-java.io.IOException: At least one object couldn't be transfered
+
+**java.io.IOException: At least one object couldn't be transfered**
+
 	at org.dcm4che2.tool.dcmqr.DcmQR.query(DcmQR.java:1228)
 	at org.shanoir.uploader.dicom.query.DcmQR.query(DcmQR.java:26)
 	at org.shanoir.uploader.dicom.DicomServerClient.getFilesFromServer(DicomServerClient.java:181)
