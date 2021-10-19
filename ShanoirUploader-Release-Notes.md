@@ -1,3 +1,10 @@
+# v7.0.1 - 2021-10
+(shanoir-uploader-v7.0.1_2021_10.zip)
+- from branch develop
+- Clean-Up: all code removed necessary for shanoir-old SOAP web-services (no shanoir-ws anymore)
+- NG profiles "deleted", now default profiles OFSEP+Neurinfo use "NG" by default, as no old anymore
+
+
 # v7.0.1 - 2021-04-13
 (shanoir-uploader-v7.0.1_2021_04_13.zip)
 - from branch develop
