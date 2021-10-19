@@ -12,5 +12,5 @@ Spring Boot 1.4.1 not supported anymore since 2019. Mandatory update!
 (PR [custom solr config to fix "-" minus tokenizer issue](https://github.com/fli-iam/shanoir-ng/pull/1026))
 * **Import jobs overview:** direct link to created exam (PR [direct link to exam](https://github.com/fli-iam/shanoir-ng/pull/1038))
 When the list of import jobs is displayed, the created exam can now be accessed via a direct link to avoid searching it.
-* Import jobs overview: direct link to created exam
+* Import jobs overview: direct link to created exam added
 * Last deployment done on the 20.09.2021
