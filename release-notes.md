@@ -1,6 +1,8 @@
 # Release Notes
 
 ## Release Notes v1.1, 2021-10-19
+* **Automatic database updates** db-changes contains numbered files now, that are automatically applied on the database, if missing,
+to perfectly trace the evolution of the database for everybody.
 * **GDPR text on account request form** (PR [GDPR](https://github.com/fli-iam/shanoir-ng/pull/1035))
 For each account request the Inria text for GDPR compliance is displayed.
 * **Tags on subjects** (e.g. tag a subject with a clinical score value) (PR [tags on subjects](https://github.com/fli-iam/shanoir-ng/pull/1016))
