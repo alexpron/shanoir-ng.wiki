@@ -1,6 +1,7 @@
 # Release Notes
 
 ## Release Notes v1.1, 2021-10-19
+* **Progress bar for the import/upload**
 * **Automatic database updates** db-changes contains numbered files now, that are automatically applied on the database, if missing,
 to perfectly trace the evolution of the database for everybody.
 * **GDPR text on account request form** (PR [GDPR](https://github.com/fli-iam/shanoir-ng/pull/1035))
