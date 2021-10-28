@@ -1,9 +1,10 @@
 # Release Notes
 
-## Release Notes v1.1, 2021-10-26
-* **Increase Keycloak access lifetime to 15 minutes**
-* **Direct links added to better navigate between entities**
-* **Progress bar for the import/upload**
+## Release Notes v1.1, 2021-11-02
+* **Image preview online (Papaya) optimised** Images are better centred now for preview in browser.
+* **Increase Keycloak access token lifetime to 15 minutes** Token lifetime has been increased to 15min to avoid disturbance with very big file uploads.
+* **Direct links added to better navigate between entities** Move better between the entity hierarchy: exam -> subject/acquisition, subject -> study/exam etc.
+* **Progress bar for the import/upload** For very big uploads: now a upload progress bar is displayed.
 * **Automatic database updates** db-changes contains numbered files now, that are automatically applied on the database, if missing,
 to perfectly trace the evolution of the database for everybody.
 * **GDPR text on account request form** (PR [GDPR](https://github.com/fli-iam/shanoir-ng/pull/1035))
