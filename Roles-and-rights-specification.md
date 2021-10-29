@@ -30,6 +30,10 @@ confirmed is **true** by default. For more information, please see:
 
 Note : The Shanoir UI may check automatically some rights when selecting certains rights. For instance CAN_ADMINISTRATE will check every other right.
 
+## Study membership flags
+* **Receive Import Mail**: when this flag is true for a member of a study, this user receives a notification email for each import done within this study.
+* **Receive Member Mail**: when this flag is true for a member of a study, this user receives a notification email each time one or more new members are added to the study.
+
 ## General roles and study rights compatibility
 
 |                                | USER   | EXPERT | ADMIN  |   
