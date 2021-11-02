@@ -1,6 +1,7 @@
 # Release Notes
 
-## Release Notes v1.1, 2021-11-02
+## Release Notes v1.1, 2021-11-09
+* **Receive Member Mail** If a new member is added to a study, a study responsible can receive an email.
 * **Image preview online (Papaya) optimised** Images are better centred now for preview in browser.
 * **Increase Keycloak access token lifetime to 15 minutes** Token lifetime has been increased to 15min to avoid disturbance with very big file uploads.
 * **Direct links added to better navigate between entities** Move better between the entity hierarchy: exam -> subject/acquisition, subject -> study/exam etc.
