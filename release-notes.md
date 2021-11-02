@@ -1,6 +1,7 @@
 # Release Notes
 
 ## Release Notes v1.1, 2021-11-09
+* **New Search and all other tables: configure column width with mouse drag** In all tables with sh-ng an user can now manipulate the column settings for each table using the mouse, and for each table the configuration is stored in the browser.
 * **Receive Member Mail** If a new member is added to a study, a study responsible can receive an email.
 * **Image preview online (Papaya) optimised** Images are better centred now for preview in browser.
 * **Increase Keycloak access token lifetime to 15 minutes** Token lifetime has been increased to 15min to avoid disturbance with very big file uploads.
