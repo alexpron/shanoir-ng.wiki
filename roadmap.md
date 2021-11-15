@@ -6,7 +6,6 @@
   * [NG-2021-3 Study Administration Extension](#NG-2021-3-Study-Administration-Extension)
   * [NG-2021-4 Processed Datasets](#NG-2021-4-processed-datasets)
   * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
-  * [NG-2021-6 Spring Boot 2 Migration](#NG-2021-6-spring-boot-2-migration)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
   * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
   * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
@@ -76,16 +75,6 @@ E.g. the pseudonymisation profile can be configured for each study.
 * Proposed by: MK
 * Lead developer: JCD
 * Status: nearly finished
-* Categories: maintenance
-* Related issues: none
-
-## NG-2021-6 Spring Boot 2 Migration
-* Description: Currently Spring Boot v1.4.1 is used in all microservices. Spring Boot 1.X is not supported
-anymore: Spring Boot 1.x EOL Aug 1st 2019!!!, see more here:
-Migrate to the latest version of Spring Boot 2 to be ready for the upcoming evolutions with Java EE concerning GraalVM.
-* Proposed by: MK
-* Lead developer: MK
-* Status: started, half-finished
 * Categories: maintenance
 * Related issues: none
 
