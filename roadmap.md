@@ -31,7 +31,7 @@
   * [NG-2021-23 Interoperability CRF Tool](#NG-2021-23-interoperability-crf-tool)
   * [NG-2021-25 Rights More Fine Grained](#NG-2021-25-rights-more-fine-grained)
   * [NG-2021-26 User Account Self Deletion](#NG-2021-26-User-Account-Self-Deletion)
-
+  * [NG-2021-27 LesionViewer Integration](#NG-2021-27-LesionViewer-Integration)
 
 # In Progress
 
@@ -285,4 +285,13 @@ within a multi-centric study in Shanoir:
 * Lead developer: tbd
 * Status: not started
 * Categories: account management
+* Related issues: none yet
+
+## NG-2021-27 LesionViewer Integration
+* Description: Arthur has developed a viewer for MS lesions, based on Papaya.
+It would be intesting to integrate this viewer directly into Shanoir.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: nifti viewer
 * Related issues: none yet
