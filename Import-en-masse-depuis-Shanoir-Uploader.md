@@ -21,12 +21,10 @@ Sans IPP :
 Avec IPP :
 123456789,,, ,202,SC_CT_OPTIMA_CT,Test04,!*inj*,Crane sans IV,2017,commentaire2IPP
 
-Exemple de filtre
-!Crane			 => on exclue la valeur "Crane"
-
-!*Crane*		 => on exclue toutes les valeurs contenant crane
-
-*Crane;!*Injection* 	 => On inclue toutes les valeurs terminant par crane et ne contenant pas le terme "Injection"
+Exemple de filtre:
+- !Crane			 => on exclue la valeur "Crane"
+- !*Crane*		 => on exclue toutes les valeurs contenant crane
+- *Crane;!*Injection* 	 => On inclue toutes les valeurs terminant par crane et ne contenant pas le terme "Injection"
 
 NB : Les majuscules ne sont pas importantes
 
@@ -34,4 +32,4 @@ NB2 : le ";" indique un opérateur ET, la série/étude doit respecter toutes le
 
 NB3 : Pour réaliser un "ou", il suffit de dupliquer la ligne du patient avec des conditions spécifiques
 
-Ensuite, on peut observer l'évolution de l'import et les différents échecs (s'il y en a) sur l'écran.
+Ensuite, on peut observer l'évolution de l'import et les différents échecs (s'il y en a) sur l'écran suivant.
