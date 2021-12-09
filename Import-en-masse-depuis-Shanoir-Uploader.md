@@ -14,6 +14,7 @@ Sélectionner un fichier CSV suivant ce format, séparé par des virgules :
 - Exam comment : Commentaire qui sera affiché sur l'examen. Peut-être vide.
 
 
+
 Exemple de ligne du CSV
 Sans IPP :
 ,,NOM,PRENOM,202,SC_CT_OPTIMA_CT,Test04,!*inj*,Crane sans IV,2017,comment
@@ -22,7 +23,9 @@ Avec IPP :
 
 Exemple de filtre
 !Crane			 => on exclue la valeur "Crane"
+
 !*Crane*		 => on exclue toutes les valeurs contenant crane
+
 *Crane;!*Injection* 	 => On inclue toutes les valeurs terminant par crane et ne contenant pas le terme "Injection"
 
 NB : Les majuscules ne sont pas importantes
