@@ -4,7 +4,7 @@
 ## Release Notes v1.1.2, upcoming
 * **Email sent to user, when new user added to study:**
 
-## Release Notes v1.1.1, 24.11.2021
+## Release Notes v1.1.1, 2021-11-24
 * **Set login options clearer :** (PR [1098](https://github.com/fli-iam/shanoir-ng/pull/1098))
 * **Display correctly animal therapies / pathologies :** (PR [1097](https://github.com/fli-iam/shanoir-ng/pull/1097))
 * **[Bug Fix] Remove unnecessary study-card warning :** (PR [1095](https://github.com/fli-iam/shanoir-ng/pull/1095))
