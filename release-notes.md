@@ -1,4 +1,16 @@
 # Release Notes
+(put latest release always on top of the page)
+
+## Release Notes v1.1.2, upcoming
+* **Email sent to user, when new user added to study:**
+
+## Release Notes v1.1.1, 24.11.2021
+* **Set login options clearer :** (PR [1098](https://github.com/fli-iam/shanoir-ng/pull/1098))
+* **Display correctly animal therapies / pathologies :** (PR [1097](https://github.com/fli-iam/shanoir-ng/pull/1097))
+* **[Bug Fix] Remove unnecessary study-card warning :** (PR [1095](https://github.com/fli-iam/shanoir-ng/pull/1095))
+* **Update statistics procedure to export dates :** (PR [1089](https://github.com/fli-iam/shanoir-ng/pull/1089))
+* **Columns resizing feature :** (PR [1082](https://github.com/fli-iam/shanoir-ng/pull/1082))
+* **Send a mail to the study admin when an import fails :** (PR [1011](https://github.com/fli-iam/shanoir-ng/pull/1011))
 
 ## Release Notes v1.1, 2021-11-15
 * **New Search and all other tables: configure column width with mouse drag** In all tables with sh-ng an user can now manipulate the column settings for each table using the mouse, and for each table the configuration is stored in the browser.
@@ -22,12 +34,3 @@ Spring Boot 1.4.1 not supported anymore since 2019. Mandatory update!
 When the list of import jobs is displayed, the created exam can now be accessed via a direct link to avoid searching it.
 * **FIX: Password reset allows usage of old password #192** (PR [https://github.com/fli-iam/shanoir-ng/pull/1061](https://github.com/fli-iam/shanoir-ng/pull/1061))
 * Last deployment done on the 20.09.2021
-
-## Release note, 24.11.2021
-
-* **Set login options clearer :** (PR [1098](https://github.com/fli-iam/shanoir-ng/pull/1098))
-* **Display correctly animal therapies / pathologies :** (PR [1097](https://github.com/fli-iam/shanoir-ng/pull/1097))
-* **[Bug Fix] Remove unnecessary study-card warning :** (PR [1095](https://github.com/fli-iam/shanoir-ng/pull/1095))
-* **Update statistics procedure to export dates :** (PR [1089](https://github.com/fli-iam/shanoir-ng/pull/1089))
-* **Columns resizing feature :** (PR [1082](https://github.com/fli-iam/shanoir-ng/pull/1082))
-* **Send a mail to the study admin when an import fails :** (PR [1011](https://github.com/fli-iam/shanoir-ng/pull/1011))
