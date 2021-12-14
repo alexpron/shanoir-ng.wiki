@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v1.1.2, upcoming soon
-* **Email sent to user, when new user added to study:** (PR [1143](https://github.com/fli-iam/shanoir-ng/pull/1143)
+* **Email sent to user, when new user added to study:** (PR [1143](https://github.com/fli-iam/shanoir-ng/pull/1143))
 
 ## Release Notes v1.1.1, 2021-11-24
 * **Set login options clearer :** (PR [1098](https://github.com/fli-iam/shanoir-ng/pull/1098))
