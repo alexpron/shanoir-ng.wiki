@@ -1,6 +1,16 @@
 This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 ***
+## ShanoirUploader: double-click on .bat under Windows and nothing happens
+It might happen, that we double-click on the start-shup-windows.bat and nothing
+happens really. We only see very shortly the command line window, that closes
+directly afterwards and nothing can be found in the log files.
+
+**Solution:**
+Install Java 11 as now required for ShUp and set the JAVA_HOME to Java 11.
+An older version of Java installed will lead to the strange behaviour above.
+
+***
 ## ShanoirUploader: click on Import/Importer, nothing happens
 In the su.log the following can be found:
 
