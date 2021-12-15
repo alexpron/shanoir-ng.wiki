@@ -10,7 +10,7 @@ it runs on Windows, MacOS and Linux.
 
 ## Requirements
 * You may require Administrator rights on your machine to do the installation.
-* ShanoirUploader requires **Java 11** (or later) installed. Until today the choice of the Java Runtime
+* ShanoirUploader requires **Java 11** installed. Until today the choice of the Java Runtime
 Environment (JRE) of one specific vendor did not make a difference. See here an example how to
 install: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
 * Please set your **JAVA_HOME** (System Preferences - Env variables) to the folder of the Java installation.
@@ -89,7 +89,7 @@ il fonctionne sur Windows, MacOS et Linux.
 
 ## Prérequis
 * Vous pouvez avoir besoin des droits d'administrateur sur votre machine pour effectuer l'installation
-* ShanoirUploader nécessite **Java 11** (ou plus) installé. Jusqu'à aujourd'hui le choix du Java Runtime
+* ShanoirUploader nécessite **Java 11** installé. Jusqu'à aujourd'hui le choix du Java Runtime
 Environement (JRE) d'un fournisseur spécifique n'a pas fait de différence. Voir ici un exemple comment
 installer: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
 * Veuillez définir votre **JAVA_HOME** (System Preferences - Env variables) vers le dossier d'installation de Java.
