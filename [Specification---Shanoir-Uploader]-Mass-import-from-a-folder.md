@@ -49,4 +49,5 @@ The subject name can be automatically generated with an index added to a suffix.
 
 ## Import from BIDS
 
+BIDS has become one of the major standard in neuro-imaging for storing data. Its principal component is based around nifti.
 [To be continued]
