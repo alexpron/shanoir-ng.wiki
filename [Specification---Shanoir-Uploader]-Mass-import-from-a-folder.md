@@ -50,4 +50,17 @@ The subject name can be automatically generated with an index added to a suffix.
 ## Import from BIDS
 
 BIDS has become one of the major standard in neuro-imaging for storing data. Its principal component is based around nifti.
-[To be continued]
+
+### BidsDataset
+
+- Extra-data files.
+- Nifti files -> DatasetFiles
+
+### Iterative import
+
+Iterate over all folders to  display all subjects -> select all subjects by default, and allow selection.
+Result files should be attached to the study directly ? (allow a directory foldder for every file ?)
+
+Bids structure should be conserved. 
+
+[to be continued]
