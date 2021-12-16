@@ -4,6 +4,7 @@
 ## Release Notes v1.1.3, 2021-12-15
 * **Import Processed Dataset** (PR [1086](https://github.com/fli-iam/shanoir-ng/pull/1086))
 * **Email sent to user, when new user added to study:** (PR [1143](https://github.com/fli-iam/shanoir-ng/pull/1143))
+
 All details under: [PR List](https://github.com/fli-iam/shanoir-ng/pulls?q=is%3Apr+is%3Aclosed+merged%3A2021-11-25..2021-12-20+base%3Adevelop+sort%3Aupdated-desc)
 
 ## Release Notes v1.1.1, 2021-11-24
