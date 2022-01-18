@@ -66,7 +66,9 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
 
-### DCM4CHEE
+### DCM4CHEE (internal PACS of Shanoir-NG)
+* [DCM4CHEE GitHub page](https://github.com/dcm4che/dcm4chee-arc-light)
+* [DICOM files storage](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-files-storage)
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
 ### Coding
