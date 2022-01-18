@@ -1,5 +1,5 @@
 The DICOM files in sh-ng are stored in the internal-pacs: dcm4chee 5.
-For this sh-ng uses DICOM protocol, either DIMSE or DICOMWeb.
+For this sh-ng uses DICOM protocols, either DIMSE or DICOMWeb.
 By default DICOMWeb is used with dcm4chee 5, but DIMSE is supported
 entirely.
 
