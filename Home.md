@@ -62,6 +62,8 @@ What do I have to do to install Shanoir-NG on a new server?
 * [MR Spectroscopy](https://github.com/fli-iam/shanoir-ng/wiki/MR-Spectroscopy)
 * [PT Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
+* [Study Cards Specification](https://github.com/fli-iam/shanoir-ng/wiki/Study-Cards-specification)
+* [Re-apply Study Cards Specification](https://github.com/fli-iam/shanoir-ng/wiki/Studycard-reaplication-%5BDRAFT%5D)
 
 ### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
