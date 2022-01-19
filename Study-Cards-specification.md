@@ -2,7 +2,7 @@
 
 ## Goals
 
-The main goal of Shanoir study cards is to enrich the imported datasets metadata so it can accessed by Shanoir users and indexed to improve the Shanoir search engine features and performance.
+The main goal of Shanoir study cards (== rules engine) is to enrich the imported datasets MR metadata, so it can be accessed by Shanoir users and indexed to improve the Shanoir search engine features and performance. Study Cards apply today ONLY on the MR image modality.
 
 
 ## Serial number check
