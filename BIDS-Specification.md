@@ -2,76 +2,60 @@
 
 BIDS official spec: https://bids-specification.readthedocs.io/en/latest/02-common-principles.html
 
-## Import
+### Import from a BIDS folder
 
-Shanoir exposes an API to allow import of a BIDS dataset, which can be used from the interface or directly. Different types of import will be proposed:
-[NI] = Not Implement (yet)
-[DICOM/NIFTI]
-1) [NI] Direct import from NIFTI files in /rawData && NO sourceData (DICOM)
-2) [NI] Direct import from NIFTI files in /rawData && Keep rawData (DICOM) (Not very likely to happen)
-3) Direct import from DICOM files in /sourceData => Ignore rawData (NIFTI)
-4) [NI] Direct import from DICOM files in /sourceData => Keep rawData (NIFTI) (Shanoir does not convert)
+The import from a BIDS folder is no more available from the interface, as it's generally not relevant with huge datasets.
+We now propose the import from shanoir uploader.
 
-[EEG / SCAN / Other]
-[NI] Other data types can be imported too.
+Shanoir uploader will iterate over the files and import them into Shanoir step by step.
 
-[NI] Other files (not data) from the BIDS specification has to be copied to the destination BIDS folder to keep the logic/information.
+1) Modality agnostic files
 
-#### Using interface
+README, dataset_decription and participants.tsv files are stored in study files. The can be updated manually by the user. They are not regenerated.
 
-Order
+2) Subjects
 
-1) Upload the archive
-2) Check archive validity (voir https://github.com/bids-standard/bids-validator)
-3) Check subject, create missing one from particpants.tsv
-4) Read the data and prepare import
-5) Display the BIDS hierarchy and let the user choose Study, StudyCard, Examination, [...]
- -> Either using the interface [NI]
- -> Using a specific import.json file
-6) Import data subject by subject
+For every subject folder encountered, a new subject is created in Shanoir. If we find more relevant information on subject (more than the name) in the participants.tsv file, then we can use it. Following this criteria:
+participant_id
+sex (M/F)
+birthdate (yyyy/mm/dd)
+manual_hemispheric_dominance (LEFT/RIGHT/null)
+language_hemispheric_dominance (LEFT/RIGHT/null)
+imaged_object_category (PHANTOM/LIVING_HUMAN_BEING/HUMAN_CADAVER/ANATOMICAL_PIECE/LIVING_ANIMAL/ANIMAL_CADAVER).
 
-**shanoir-import.json **
-{
-studyId: XX,
-examinationId: XX,
-studyCardId: XX
-}
-examinationId can be set to 0 to be created dynamically
+3) Examinations
 
-**participants.tsv** file allows to list subjects and to create one if not existing in the DB.
-- participant_id (name - mandatory)
-- subject_identifier
-- sex (M/F)
-- birthdate (yyyy/mm/dd)
-- manual_hemispheric_dominance (LEFT/RIGHT/null)
-- language_hemispheric_dominance (LEFT/RIGHT/null)
-- imaged_object_category (PHANTOM/LIVING_HUMAN_BEING/HUMAN_CADAVER/ANATOMICAL_PIECE/LIVING_ANIMAL/ANIMAL_CADAVER - mandatory)
+For every session folder, an examination is created (comment = session name). If there is no session folder, an unique examination is created for every subject.
 
-#### Using the API directly
+If an examination file -> session.tsv file exists, and contains the examination date, then we set it. Otherwise, we use the file timestamp.
+Every other associated file will be kept in the examination extra-data files.
 
-When loading directly data from the API, a user has to set participants.tsv an shanoir-import.json files.
+4) Dataset.
 
-### Import from RawData
+The data type folder informs us on the type of dataset we will be creating in Shanoir (all extending from BidsDataset) :
+- func -> MrBidsDataset
+- dwi  -> MrBidsDataset
+- fmap -> MrBidsDataset
+- anat -> MrBidsDataset
+- perf -> MrBidsDataset
+- meg  -> MeegBidsDataset
+- eeg  -> EegBidsDataset
+- ieeg -> IeegBidsDataset
+- beh  -> BehaviouralBidsDataset
+- pet  -> PetBidsDataset
+- micr -> MicroscopyBidsDataset
 
-Create a BIDSDataset, with little information:
+We then create for every dataset file an adapted datasetExpression and and an adapted DatasetFile.
 
- -> Nifti files reference
+For every dataset file, the extension and file header is checked.
 
- -> Potentially informations coming from json
+5) Derivatives / Codes
 
-Keep data structure with Examination / DatasetAcquisition
+This part of the BIDS folder is not taken into account for the moment.
 
- -> Create a specific type of examination that'll not have any pertinent information (and may not be displayed directly in Examinations menu)
+6) Others
 
-Concerning subjects for BIDS import in general:
-
-- For BIDS import, subject are in general already anomyzed.
-- Subjects must be specific to a given study, based on name.
-- Based on participants.tsv => name
-
- -> if the subject already exists in the study, we use it
-
- -> Otherwise, we create dynamically a new subject
+We will ask the user to launch the BIDS validator on its folder before the import to check the folder's validity.
 
 ## Storage
 
@@ -81,62 +65,22 @@ No DICOM in this structure.
 **BidsService** (datasets)
 This class allows to create, destroy, update a BIDS folder, managing studies, subjects, exams.
 
-For MR dataset, there is a challenge to know what "kind" of data it is to know in which folder it has to go: 
-- Functionnal
-- Anatomical
-- Diffusion
-- Fmap
+There is a challenge to know what "kind" of data it is to know in which folder it has to go: 
+func (task based and resting state functional MRI)
+dwi (diffusion weighted imaging)
+fmap (field inhomogeneity mapping data such as field maps)
+anat (structural imaging such as T1, T2, PD, and so on)
+perf (perfusion)
+meg (magnetoencephalography)
+eeg (electroencephalography)
+ieeg (intracranial electroencephalography)
+beh (behavioral)
+pet (positron emission tomography)
+micr (microscopy)
 
-In BIDS, data is distributed between those 3 folders types (func/anat/dwi/fmap).
+In BIDS, data is distributed between those folders types.
 This informations has to be stored during the import, because there is no strict rules allowing us to know which type of data we are using (this is usually specific to constructor and data).
-We can link this to study card rules allowing to set informations fields on the dataset according to the DICOM.
-
-According to bidsCoin & Elise Bannier
-
-ANAT
-SeriesDescription contains:
-- T1w
-- T2w
-- T1rho
-- T1map
-- T2map
-- T2star
-- FLAIR
-- FLASH
-- PD
-- PDmap
-- PDT2
-- inplaneT1
-- inplaneT2
-- angio
-- defacemask
-- MPRAGE
-- ASL
-- T2 ISO CORO
-
-FUNC
-SeriesDescription contains:
-- bold
-- cbv
-- phase
-- events
-- physio
-- stim
-- sbref
-
-DWI
-SeriesDescription contains:
-- DIFF
-
-FMAP
-SeriesDescription contains:
-- magnitude1
-- magnitude2
-- phasediff
-- phase1
-- phase2
-- fieldmap
-- epi
+To set up this, the user can set it up in studyCards, using BidsDataType field (IRM related). Otherwise, the type of dataset defined the folder name.
 
 ## Vizualisation
 
@@ -150,4 +94,4 @@ SeriesDescription contains:
 
 ## Export
 
-The export can be done from the detail of a study. It is possible to dowload an element at every branch of the tree (file or element).
+The export can be done from the detail of a study. It is possible to download an element at every branch of the tree (file or element).
