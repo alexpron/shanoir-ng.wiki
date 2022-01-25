@@ -8,10 +8,10 @@
   * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
   * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
   * [NG-2021-9 OHIF DICOM Viewer](#NG-2021-9-new-dicom-viewer)
+  * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
-  * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
   * [NG-2021-13 Optimisations On Storage Space](#NG-2021-13-optimisations-on-storage-space)
@@ -101,6 +101,18 @@ DICOM viewer and other tool.
 * Categories: viewer
 * Related issues: none
 
+## NG-2021-10 Challenges Extensions and VIP Integration
+* Description: Manage the study members of a study, type challenge, and group the members into teams,
+that share the same data access. Finish the integration of VIP (Virtual Imaging Platform), that we can
+host an ongoing challenge, with new pipelines arriving in VIP, new results uploaded and scores in
+Shanoir.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: challenges
+* Related issues: none
+
+
 # Upcoming
 
 ## NG-2021-8 Images Defacing
@@ -112,17 +124,6 @@ that can be dis-/enabled by the study responsible.
 * Lead developer: to be defined
 * Status: not started, spec to write
 * Related issues: none yet
-
-## NG-2021-10 Challenges Extensions and VIP Integration
-* Description: Manage the study members of a study, type challenge, and group the members into teams,
-that share the same data access. Finish the integration of VIP (Virtual Imaging Platform), that we can
-host an ongoing challenge, with new pipelines arriving in VIP, new results uploaded and scores in
-Shanoir.
-* Proposed by: MK
-* Lead developer: tbd
-* Status: not started
-* Categories: challenges
-* Related issues: none
 
 ## NG-2021-11 DATS Repository
 * Description: The Canadian Open Neuroscience Platform ([CONP](https://conp.ca/)) publishes datasets.
