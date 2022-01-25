@@ -15,13 +15,15 @@ README, dataset_decription and participants.tsv files are stored in study files.
 
 2) Subjects
 
-For every subject folder encountered, a new subject is created in Shanoir. If we find more relevant information on subject (more than the name) in the participants.tsv file, then we can use it. Following this criteria:
-participant_id
-sex (M/F)
-birthdate (yyyy/mm/dd)
-manual_hemispheric_dominance (LEFT/RIGHT/null)
-language_hemispheric_dominance (LEFT/RIGHT/null)
-imaged_object_category (PHANTOM/LIVING_HUMAN_BEING/HUMAN_CADAVER/ANATOMICAL_PIECE/LIVING_ANIMAL/ANIMAL_CADAVER).
+For every subject folder encountered, a new subject is created in Shanoir. If we find more relevant information on subject (more than the name) in the participants.tsv file, then we can use it. 
+
+Following this criteria:
+- participant_id
+- sex (M/F)
+- birthdate (yyyy/mm/dd)
+- manual_hemispheric_dominance (LEFT/RIGHT/null)
+- language_hemispheric_dominance (LEFT/RIGHT/null)
+- imaged_object_category (PHANTOM/LIVING_HUMAN_BEING/HUMAN_CADAVER/ANATOMICAL_PIECE/LIVING_ANIMAL/ANIMAL_CADAVER).
 
 3) Examinations
 
@@ -66,17 +68,17 @@ No DICOM in this structure.
 This class allows to create, destroy, update a BIDS folder, managing studies, subjects, exams.
 
 There is a challenge to know what "kind" of data it is to know in which folder it has to go: 
-func (task based and resting state functional MRI)
-dwi (diffusion weighted imaging)
-fmap (field inhomogeneity mapping data such as field maps)
-anat (structural imaging such as T1, T2, PD, and so on)
-perf (perfusion)
-meg (magnetoencephalography)
-eeg (electroencephalography)
-ieeg (intracranial electroencephalography)
-beh (behavioral)
-pet (positron emission tomography)
-micr (microscopy)
+- func (task based and resting state functional MRI)
+- dwi (diffusion weighted imaging)
+- fmap (field inhomogeneity mapping data such as field maps)
+- anat (structural imaging such as T1, T2, PD, and so on)
+- perf (perfusion)
+- meg (magnetoencephalography)
+- eeg (electroencephalography)
+- ieeg (intracranial electroencephalography)
+- beh (behavioral)
+- pet (positron emission tomography)
+- micr (microscopy)
 
 In BIDS, data is distributed between those folders types.
 This informations has to be stored during the import, because there is no strict rules allowing us to know which type of data we are using (this is usually specific to constructor and data).
