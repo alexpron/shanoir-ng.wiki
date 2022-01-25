@@ -9,6 +9,7 @@
   * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
   * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
+  * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
@@ -112,6 +113,14 @@ Shanoir.
 * Categories: challenges
 * Related issues: none
 
+## NG-2022-1 BIDS-Import
+* Description: The idea is to import an existing BIDS structure with multiple subjects in
+a file system and integrate the converted nifti+json files into Shanoir-NG.
+* Proposed by: JCD+MK
+* Lead developer: JCD
+* Status: specification started
+* Categories: import + data management
+* Related issues: none
 
 # Upcoming
 
