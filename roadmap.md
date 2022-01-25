@@ -2,19 +2,15 @@
 
 - [In Progress](#in-progress)
   * [NG-2021-1 Shanoir Community Building](#NG-2021-1-Shanoir-Community-Building)
-  * [NG-2021-2 Automatic BIDS Export](#NG-2021-2-automatic-bids-export)
   * [NG-2021-3 Study Administration Extension](#NG-2021-3-Study-Administration-Extension)
-  * [NG-2021-4 Processed Datasets](#NG-2021-4-processed-datasets)
   * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
   * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
   * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
-
-[Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
+  * [NG-2021-9 OHIF DICOM Viewer](#NG-2021-9-new-dicom-viewer)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
-  * [NG-2021-9 New DICOM Viewer](#NG-2021-9-new-dicom-viewer)
   * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
   * [NG-2021-11 DATS Repository](#NG-2021-11-dats-repository)
   * [NG-2021-12 Pseudonymisation Optimisations](#NG-2021-12-pseudonymisation-optimisations)
@@ -44,15 +40,6 @@
 * Related issues: none
 * Results: currently multiple user forums have been organised to better integrate the end user feedback.
 
-## NG-2021-2 Automatic BIDS Export
-* Description: Automatic generation of a BIDS tree per study, using properly configured study cards in Shanoir-NG.
-The idea is to export dicoms+nifti files.
-* Proposed by: MK
-* Lead developer: JCD
-* Status: ongoing
-* Categories: exports
-* Related issues: https://github.com/fli-iam/shanoir-ng/issues/469 https://github.com/fli-iam/shanoir-ng/issues/605 
-
 ## NG-2021-3 Study Administration Extension
 * Description: The idea is to have a menu, where technical configurations can be made, for each study.
 E.g. the pseudonymisation profile can be configured for each study.
@@ -61,14 +48,6 @@ E.g. the pseudonymisation profile can be configured for each study.
 * Status: issue created
 * Categories: prepare for future extensions, harmonise OFSEP+Neurinfo requirements
 * Related issues: [#703](https://github.com/fli-iam/shanoir-ng/issues/703)
-
-## NG-2021-4 Processed Datasets
-* Description: Finish the migration: import of processed datasets to source datasets, see sh-old.
-* Proposed by: MK
-* Lead developers: AM
-* Status: dev is ongoing
-* Categories: nifti import
-* Related issues: [#194](https://github.com/fli-iam/shanoir-ng/issues/194)
 
 ## NG-2021-5 Study Data Transfer
 * Description: Migrate all data of an entire Shanoir study from one server instance to another.
@@ -114,6 +93,14 @@ DICOM viewer and other tool.
 * Categories: interoperability
 * Related issues: none
 
+## NG-2021-9 New DICOM Viewer
+* Description: Integration of OHIF-Viewer into sh-ng.
+* Proposed by: MK
+* Lead developer: MK
+* Status: started
+* Categories: viewer
+* Related issues: none
+
 # Upcoming
 
 ## NG-2021-8 Images Defacing
@@ -125,15 +112,6 @@ that can be dis-/enabled by the study responsible.
 * Lead developer: to be defined
 * Status: not started, spec to write
 * Related issues: none yet
-
-## NG-2021-9 New DICOM Viewer
-* Description: Today Papaya is used as the online viewer for dicoms + nifti files.
-The idea is to find a better online viewer more adapted for medical doctors.
-* Proposed by: MK
-* Lead developer: tbd
-* Status: not started
-* Categories: viewer
-* Related issues: none
 
 ## NG-2021-10 Challenges Extensions and VIP Integration
 * Description: Manage the study members of a study, type challenge, and group the members into teams,
