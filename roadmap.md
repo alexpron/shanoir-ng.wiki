@@ -118,6 +118,8 @@ Shanoir.
 ## NG-2022-1 BIDS-Import
 * Description: The idea is to import an existing BIDS structure with multiple subjects in
 a file system and integrate the converted nifti+json files into Shanoir-NG.
+ShanoirUploader is used for that purpose, to select a local disk folder and a list of
+BIDS subjects to import.
 * Proposed by: JCD+MK
 * Lead developer: JCD
 * Status: specification started
