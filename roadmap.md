@@ -10,6 +10,7 @@
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
   * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
   * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
+  * [NG-2022-2 Subject Attach Files](#NG-2022-2-subject-attach-files)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
@@ -120,6 +121,16 @@ a file system and integrate the converted nifti+json files into Shanoir-NG.
 * Lead developer: JCD
 * Status: specification started
 * Categories: import + data management
+* Related issues: none
+
+## NG-2022-2 Subject Attach Files
+### Promised for May-2022, BEGINNING
+* Description: Feature required by AS to attach movement capture files recorded
+by a smartphone to Shanoir server directly via smartphone.
+* Proposed by: AS
+* Lead developer: tbd
+* Status: specification written
+* Categories: import of extra data - movement
 * Related issues: none
 
 # Upcoming
