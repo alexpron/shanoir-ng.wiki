@@ -11,6 +11,7 @@
   * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
   * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
   * [NG-2022-2 Subject Attach Files](#NG-2022-2-subject-attach-files)
+  * [NG-2022-3 Auto Detection MR Sequences](#NG-2022-3-auto-detection-mr-sequences)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
@@ -131,6 +132,15 @@ by a smartphone to Shanoir server directly via smartphone.
 * Lead developer: tbd
 * Status: specification written
 * Categories: import of extra data - movement
+* Related issues: none
+
+## NG-2022-3 Auto Detection MR Sequences
+* Description: RC has developed a tool, that can detect MS related organs
+and sequences automatically. The idea is to integrate this tool into Shanoir.
+* Proposed by: RC
+* Lead developer: MK?
+* Status: discussions started
+* Categories: import of MR sequences
 * Related issues: none
 
 # Upcoming
