@@ -12,6 +12,7 @@
   * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
   * [NG-2022-2 Subject Attach Files](#NG-2022-2-subject-attach-files)
   * [NG-2022-3 Auto Detection MR Sequences](#NG-2022-3-auto-detection-mr-sequences)
+  * [NG-2022-4 Continuous Integration](#NG-2022-4-continuous-integration)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
@@ -144,6 +145,16 @@ and sequences automatically. The idea is to integrate this tool into Shanoir.
 * Status: discussions started
 * Categories: import of MR sequences
 * Related issues: none
+
+## NG-2022-4 Continuous Integration
+* Description: Set up a Jenkins or similar CI instance to auto-test qualif
+and different aspects, after modifications, e.g. run the SoapUI tests automatically.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: to discuss
+* Categories: testing
+* Related issues: none
+
 
 # Upcoming
 
