@@ -104,15 +104,19 @@ then you can use it in many ways: `dcd up`, `dcd build import` or `dcd up datase
 
 Now you can launch the project in Eclipse (Debug button > choose the configuration you created) or in Visual Studio Code (go to the `Run` panel `Cmd + Shift + D` and choose the configuration you created in the top left menu). This will launch the service which will connect to the waiting container.
 
-**3) Change config of Nginx to map shanoir-ng-import to local MS in shanoir-ng-nginx**
+**3) Change config of Nginx (to map to your locally running MS) in container shanoir-ng-nginx**
 
 Enter the nginx container to modify the nginx configuration and reload nginx so that it redirects to the proper development ports:
 
 `docker-compose exec nginx bash`
 
 On Windows and Mac you can use `host.docker.internal` for the host IP:
+Depending on which microservice you want to debug on your local machine,
+please find below two examples, that re-orient MS-Import or MS-Datasets
+to your local debug instance.
 
-`sed -i 's,import:9903,host.docker.internal:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
+- `sed -i 's,import:9903,host.docker.internal:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
+- `sed -i 's,datasets:9904,host.docker.internal:9924,g' /etc/nginx/shanoir.conf && nginx -s reload`
 
 This will replace `import:9903` by `host.docker.internal:9923` in `/etc/nginx/shanoir.conf`.
 It will then reload the nginx configuration.
