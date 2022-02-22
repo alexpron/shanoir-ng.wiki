@@ -1,6 +1,25 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.1.6, 2021-02-02
+* **BIDS (Brain Imaging Data Structure v1.6.1) Auto-Export**, v1.0 FINISHED
+(PR [852](https://github.com/fli-iam/shanoir-ng/pull/852))
+Please see the very nice video of Jean-Come on [shanoir.org](https://project.inria.fr/shanoir/news/):
+Upcoming imports, can now use the study cards in Shanoir-NG
+to generate automatically a compliant BIDS tree (raw NIfTIs).
+We can discuss for the future, if sharing rights dedicated to the BIDS tree
+could be interesting (not share the DICOMs, but the NIfTIs in BIDS format)
+When the re-application of study cards is implemented, this feature will
+apply on retrospective studies too.
+
+* **Subject-Name-Prefix per center**
+Concerns imports with the WebGUI only, no change for ShUp;
+Now in Edit Study you can configure a PREFIX for each center, that will be proposed
+for the Subject Name Creation during the import, to harmonise the subject naming.
+
+* **Shorter import**: you will save one click, as "Import now" is now on the
+Clinical context page of the import, what avoids clicking on Next before.
+
 ## Release Notes v1.1.3, 2021-12-15
 * **Import Processed Dataset** (PR [1086](https://github.com/fli-iam/shanoir-ng/pull/1086))
 * **Papaya now full-screen** (PR [1114](https://github.com/fli-iam/shanoir-ng/pull/1114))
