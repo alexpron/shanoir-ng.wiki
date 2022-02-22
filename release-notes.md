@@ -12,13 +12,13 @@ could be interesting (not share the DICOMs, but the NIfTIs in BIDS format)
 When the re-application of study cards is implemented, this feature will
 apply on retrospective studies too.
 
-* **Subject-Name-Prefix per center**
+* **Subject-Name-Prefix per center** (PR [1178](https://github.com/fli-iam/shanoir-ng/pull/1178))
 Concerns imports with the WebGUI only, no change for ShUp;
 Now in Edit Study you can configure a PREFIX for each center, that will be proposed
 for the Subject Name Creation during the import, to harmonise the subject naming.
 
-* **Shorter import**: you will save one click, as "Import now" is now on the
-Clinical context page of the import, what avoids clicking on Next before.
+* **Shorter import**: (PR [1185](https://github.com/fli-iam/shanoir-ng/pull/1185)) you will save one click, as "Import now" is now on the
+clinical context page of the import, what avoids clicking on Next before.
 
 ## Release Notes v1.1.3, 2021-12-15
 * **Import Processed Dataset** (PR [1086](https://github.com/fli-iam/shanoir-ng/pull/1086))
