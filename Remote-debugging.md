@@ -117,6 +117,7 @@ to your local debug instance.
 
 - `sed -i 's,import:9903,host.docker.internal:9923,g' /etc/nginx/shanoir.conf && nginx -s reload`
 - `sed -i 's,datasets:9904,host.docker.internal:9924,g' /etc/nginx/shanoir.conf && nginx -s reload`
+- `sed -i 's,datasets:9904,host.docker.internal:9924,g' /etc/nginx/server.conf && nginx -s reload` (used for debugging dicomweb)
 
 This will replace `import:9903` by `host.docker.internal:9923` in `/etc/nginx/shanoir.conf`.
 It will then reload the nginx configuration.
