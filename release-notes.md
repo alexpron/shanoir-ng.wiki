@@ -1,6 +1,25 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.1.7, 2021-02-09
+- BIDS-Import! (raw NIfTI, no DICOM required)
+	- The import of a single-subject zip file in BIDS format is now possible using the web interface
+		- We have this limit, because of the too big file sizes otherwise
+	- With multi-modality (MR, CT, EEG) and multi-session (exams) support
+	- We are moving into the direction of mass imports:
+		- This development is the first step, to allow multi-subject imports on a local BIDS structure
+		  using ShanoirUploader in the next weeks
+		- Please do not forget, that we support already a mass import using a CSV file
+		  from a clinical PACS using ShanoirUploader (used for 800 patients in two days!)
+	- THX to Jean-Come!
+- Multiple search optimisations
+	- Auto-completion and paging now in facets on all available data, not only the displayed facets
+	- THX to Julien!
+- Tabs for View/Edit Study
+	- The information on View/Edit study has become more and more over the last months
+	- Now we have introduced a tab based structure, to better display the information
+	- THX to Julien!
+
 ## Release Notes v1.1.6, 2021-02-02
 * **BIDS (Brain Imaging Data Structure v1.6.1) Auto-Export**, v1.0 FINISHED
 (PR [852](https://github.com/fli-iam/shanoir-ng/pull/852))
