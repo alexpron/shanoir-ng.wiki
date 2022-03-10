@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v1.1.7, 2021-02-09
+## Release Notes v1.1.7, 2021-03-09
 - BIDS-Import! (raw NIfTI, no DICOM required)
 	- The import of a single-subject zip file in BIDS format is now possible using the web interface
 		- We have this limit, because of the too big file sizes otherwise
