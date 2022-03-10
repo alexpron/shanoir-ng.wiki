@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v1.1.7, 2021-03-09
-- BIDS-Import! (raw NIfTI, no DICOM required)
+- **BIDS-Import! (raw NIfTI, no DICOM required)**
 	- The import of a single-subject zip file in BIDS format is now possible using the web interface
 		- We have this limit, because of the too big file sizes otherwise
 	- With multi-modality (MR, CT, EEG) and multi-session (exams) support
@@ -12,10 +12,10 @@
 		- Please do not forget, that we support already a mass import using a CSV file
 		  from a clinical PACS using ShanoirUploader (used for 800 patients in two days!)
 	- THX to Jean-Come!
-- Multiple search optimisations
+- **Multiple search optimisations**
 	- Auto-completion and paging now in facets on all available data, not only the displayed facets
 	- THX to Julien!
-- Tabs for View/Edit Study
+- **Tabs for View/Edit Study**
 	- The information on View/Edit study has become more and more over the last months
 	- Now we have introduced a tab based structure, to better display the information
 	- THX to Julien!
