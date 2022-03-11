@@ -6,6 +6,7 @@
 ## QIDO-RS
 | Method | Resource | Implemented |
 |------- | -------- | ----------- |
+| GET | SearchForPatients | Y |
 | GET | SearchForStudies | Y |
 | GET | SearchForSeries  | Y |
 | GET | SearchForInstances  | Y |
