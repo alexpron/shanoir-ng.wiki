@@ -1,5 +1,12 @@
 # DICOMWeb + OpenID Connect (OIDC)
 # Introduction
+Shanoir-NG supports DICOMWeb, please see the conformance statement below for more details.
+Shanoir-NG integrates by default the DICOM viewer [OHIF](https://ohif.org/), that is based
+on DICOMWeb and therefore the first ongoing "user" of the DICOMWeb-REST-API implementation.
+This has been implemented as a proof of concept and ongoing test for the DICOMWeb support.
+
+Internally Shanoir-NG exposes its DICOMWeb-REST-API inside the microservice **MS Datasets**
+under the URL **/dicomweb**:
 
 # Conformance statement
 
@@ -30,3 +37,5 @@ in XML form using application/dicom+xml is not supported.
 | Method | Resource | Implemented |
 |------- | -------- | ----------- |
 | POST | StoreInstances | Y |
+
+# Implementation
