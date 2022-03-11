@@ -39,7 +39,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [MS Preclinical](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui.html)
 
 ### DICOMWeb-REST-API
-* [DICOMWeb](https://github.com/fli-iam/shanoir-ng/wiki/dicomweb)
+* [DICOMWeb](https://github.com/fli-iam/shanoir-ng/wiki/DICOMWeb)
 
 ### Architecture (Macro + Micro)
 * [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
