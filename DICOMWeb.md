@@ -13,8 +13,20 @@ that offers full support for that question.
 
 Internally Shanoir-NG exposes its DICOMWeb-REST-API inside the microservice **MS Datasets**
 under the URL **/dicomweb**: [MS Datasets](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui.html).
-Shanoir-NG bases its DICOMWeb implementation on dcm4chee arc light 5, the Java PACS reference implementation.
+Shanoir-NG bases its DICOMWeb implementation on [dcm4chee arc light 5](https://github.com/dcm4che/dcm4chee-arc-light),
+the Java PACS reference implementation. Shanoir-NG wraps the access to the internal DICOMWeb of the PACS of Shanoir-NG
+and uses Apache HTTPClient to query dcm4chee arc light 5. Shanoir-NG manages the access rights and handles the wrapping
+between the two information models: Shanoir-NG and DICOM model.
 
+For this mapping:
+* **IDs (Long) in Shanoir-NG for examinations == (are equal) to the StudyInstanceUID in DICOM**
+* **IDs (Long) in Shanoir-NG for acquisitions == (are equal) to the SerieInstanceUID in DICOM**
+
+The IDs of examinations (Long values in Java) have to be used as Strings to query e.g. searchForStudies and are returned
+instead of the "classic" StudyInstanceUIDs. This does not change anything for the usage and access on the DICOMWeb client side.
+Only the returned StudyInstanceUIDs will look like "1" or "4300" instead of the typical "1.23.5.6.4444.5624523466666" format.
+As the viewer OHIF shows, the clients handle the StudyInstanceUIDs as Strings and work perfectly fine, even if the format is
+slightly different. All the access security to Shanoir-NG DICOMWeb-API is based on the examinationIds in Shanoir database.
 
 # Conformance statement
 
