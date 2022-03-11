@@ -30,7 +30,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
 
 ## Developer documentation
-### REST-API
+### Shanoir-NG-REST-API
 * [REST-Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/REST-Tutorial)
 * [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html)
 * [MS Import](https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui.html)
@@ -38,6 +38,8 @@ What do I have to do to install Shanoir-NG on a new server?
 * [MS Datasets Details](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-Rest-API)
 * [MS Preclinical](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui.html)
 
+### DICOMWeb-API
+* [DICOMWeb](https://github.com/fli-iam/shanoir-ng/wiki/dicomweb)
 
 ### Architecture (Macro + Micro)
 * [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
