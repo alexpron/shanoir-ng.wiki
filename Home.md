@@ -38,7 +38,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [MS Datasets Details](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-Rest-API)
 * [MS Preclinical](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui.html)
 
-### DICOMWeb-API
+### DICOMWeb-REST-API
 * [DICOMWeb](https://github.com/fli-iam/shanoir-ng/wiki/dicomweb)
 
 ### Architecture (Macro + Micro)
