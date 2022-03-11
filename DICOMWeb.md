@@ -1,6 +1,6 @@
 # DICOMWeb + OpenID Connect (OIDC)
 # Introduction
-Shanoir-NG supports [DICOMWeb](https://www.dicomstandard.org/using/dicomweb), please see
+Shanoir-NG **supports** [DICOMWeb](https://www.dicomstandard.org/using/dicomweb), please see
 the conformance statement below for more details.
 Shanoir-NG integrates by default the DICOM viewer [OHIF](https://ohif.org/), that is based
 on DICOMWeb and therefore the first ongoing "user" of the DICOMWeb-REST-API implementation.
