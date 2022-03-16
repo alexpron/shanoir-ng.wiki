@@ -33,10 +33,10 @@ slightly different. All the access security to Shanoir-NG DICOMWeb-API is based 
 ## QIDO-RS
 | Method | Resource | Implemented |
 |------- | -------- | ----------- |
-| GET | SearchForPatients | Y |
+| GET | SearchForPatients | N |
 | GET | SearchForStudies | Y |
 | GET | SearchForSeries  | Y |
-| GET | SearchForInstances  | Y |
+| GET | SearchForInstances  | N |
 
 ## WADO-RS
 | Method | Resource | Implemented |
@@ -45,7 +45,7 @@ slightly different. All the access security to Shanoir-NG DICOMWeb-API is based 
 | GET | RetrieveSeries | Y |
 | GET | RetrieveInstance | Y |
 | GET | RetrieveMetadata | Y |
-| GET | RetrieveBulkdata | Y |
+| GET | RetrieveBulkdata | N |
 | GET | RetrieveFrames | Y |
 | GET | RetrieveRenderedTransaction | N |
 
@@ -56,7 +56,7 @@ in XML form using application/dicom+xml is not supported.
 ## STOW-RS
 | Method | Resource | Implemented |
 |------- | -------- | ----------- |
-| POST | StoreInstances | Y |
+| POST | StoreInstances | N (coming soon) |
 
 # Implementation
 * The viewer OHIF is integrated via Docker compose and loaded as a separate Docker
