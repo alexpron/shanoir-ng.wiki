@@ -1,7 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
+## Release Notes v1.1.9, 2022-03-23
+- **Fix for Solr Search and multiple word search**
 
-## Release Notes v1.1.7, 2021-03-09
+## Release Notes v1.1.8, 2022-03-16
+- **Fix on study tabs**
+- **Fix on downloads with "/"**
+
+## Release Notes v1.1.7, 2022-03-09
 - **BIDS-Import! (raw NIfTI, no DICOM required)**
 	- The import of a single-subject zip file in BIDS format is now possible using the web interface
 		- We have this limit, because of the too big file sizes otherwise
@@ -20,7 +26,7 @@
 	- Now we have introduced a tab based structure, to better display the information
 	- THX to Julien!
 
-## Release Notes v1.1.6, 2021-02-02
+## Release Notes v1.1.6, 2022-02-02
 * **BIDS (Brain Imaging Data Structure v1.6.1) Auto-Export**, v1.0 FINISHED
 (PR [852](https://github.com/fli-iam/shanoir-ng/pull/852))
 Please see the very nice video of Jean-Come on [shanoir.org](https://project.inria.fr/shanoir/news/):
