@@ -5,6 +5,9 @@
 - Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
 
 ## User documentation
+### User tutorial
+* [User tutorial (linked on home page of Shanoir-NG Web-GUI)](https://docs.google.com/document/d/1kfsYJXxm3Ts0_qxCxDIPeSdwZnvjh2qhzb9jQbpobt4/edit#)
+
 ### Roles and rights
 * [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
 * [Specification on data user agreement (DUA) on study](https://github.com/fli-iam/shanoir-ng/wiki/data-user-agreement)
