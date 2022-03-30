@@ -24,10 +24,13 @@
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
-## Deployment and installation (administration)
+## Deployment, installation and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
+
+### Maintenance
+* [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
 
 ## Developer documentation
 ### Shanoir-NG-REST-API
