@@ -10,8 +10,8 @@
 
 ### Roles and rights
 * [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
-* [Specification on data user agreement (DUA) on study](https://github.com/fli-iam/shanoir-ng/wiki/data-user-agreement)
-* [Specification on access by center limitation in a study](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-visualization-limit-by-center)
+* [Specification on data user agreement (DUA)](https://github.com/fli-iam/shanoir-ng/wiki/data-user-agreement)
+* [Specification on access by center limitation](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-visualization-limit-by-center)
 
 ### Solr search
 * [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
