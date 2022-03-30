@@ -1,5 +1,11 @@
 # Release Notes
 (put latest release always on top of the page)
+
+## Release Notes v1.1.10, 2022-03-30
+- Fix for shanoir-issue#1234 dataset download comment contains '/' bug
+- Fix for Solr bug (can't use several keywords)
+- Fix for Clinical context bug
+
 ## Release Notes v1.1.9, 2022-03-23
 - **Fix for Solr Search and multiple word search**
 
