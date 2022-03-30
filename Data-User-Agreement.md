@@ -40,7 +40,7 @@ This specification is linked to the ideas on:
 - https://open-brain-consent.readthedocs.io/en/stable/index.html
 - https://open-brain-consent.readthedocs.io/en/stable/gdpr/data_user_agreement.html
 
-# Implementation proposal
+# Implementation
 ## MS Studies
 ### Data User Agreement PDF (charte) management
 implemented exactly similar to study protocol file
