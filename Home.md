@@ -60,6 +60,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [How redeploy a single container using docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/How-to-redeploy-a-single-micro-service-using-docker-compose)
 
 ### Contributions
+* [Contributing to Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow)
 * [Shanoir-NG Workflow based on forking workflow: The steps to follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
 
 ### Imports and exports
@@ -80,9 +81,6 @@ What do I have to do to install Shanoir-NG on a new server?
 * [DICOM files storage](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-files-storage)
 * [Connect to web interface of dcm4chee archive 5](https://github.com/fli-iam/shanoir-ng/wiki/Connect-to-web-interface-of-dcm4che-archive-5)
 
-### Coding
-* [Contributing to Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow)
-
 ### Angular frontend
 * [Web components](https://github.com/fli-iam/shanoir-ng/wiki/Web-components)
 
@@ -90,9 +88,6 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 * [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 * [How to add a new micro-service](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-microservice-to-shanoir-ng)
-
-### ShanoirToolKit (ShanoirTK)
-* not maintained anymore as separate tool, now part of ShanoirUploader to provide the same functionality
 
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
@@ -111,3 +106,6 @@ We can redeploy on qualif:
 - dk exec -t -i qualif-database mysql -uxxxx -pxxxx
 - Logs: /var/log/dk/qualif/shanoir-ng
 - https://shanoir-qualif.irisa.fr/auth/admin
+
+### ShanoirToolKit (ShanoirTK)
+* not maintained anymore as separate tool, now part of ShanoirUploader to provide the same functionality
