@@ -24,7 +24,7 @@
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
-## Deployment, installation and maintenance (administration)
+## Operations (OPS): installation, updates and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
@@ -32,7 +32,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Maintenance
 * [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
 
-## Developer documentation
+## Developer documentation (DEV)
 ### Shanoir-NG-REST-API
 * [REST-Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/REST-Tutorial)
 * [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html)
