@@ -4,11 +4,6 @@
 - From this Wiki all additional informations will be linked.
 - Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
 
-## Roadmap
-* [Roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
-* [Roadmap Planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
-* [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
-
 ## User documentation
 ### Roles and rights
 * [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
@@ -33,6 +28,12 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
 
 ## Developer documentation (DEV)
+
+### Roadmap
+* [Roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
+* [Roadmap planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
+* [Release notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
+
 ### Shanoir-NG-REST-API
 * [REST-Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/REST-Tutorial)
 * [MS Studies](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui.html)
