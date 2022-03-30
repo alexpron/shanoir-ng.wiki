@@ -4,7 +4,7 @@
 - From this Wiki all additional informations will be linked.
 - Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
 
-## User documentation
+## Users
 ### User tutorial
 * [User tutorial (linked on home page of Shanoir-NG Web-GUI)](https://docs.google.com/document/d/1kfsYJXxm3Ts0_qxCxDIPeSdwZnvjh2qhzb9jQbpobt4/edit#)
 
@@ -30,7 +30,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Maintenance
 * [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
 
-## Developer documentation (DEV)
+## Developers (DEV)
 
 ### Roadmap
 * [Roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
