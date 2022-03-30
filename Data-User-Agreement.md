@@ -45,10 +45,10 @@ This specification is linked to the ideas on:
 ### Data User Agreement PDF (charte) management
 implemented exactly similar to study protocol file
 
-### StudyUser, extend for column "isTransient"
+### StudyUser, extend for column "confirmed"
 If a DUA exists and if an user is added to a study, his StudyUser object is flagged
 as confirmed = false. For the StudyUserRights checks only StudyUser isConfirmed = true
-are considered, others have no right.
+are considered, others have no right, so the DUA has to be accepted.
 
 ### Login of user
 1. Check for an open data user agreement to display to the user after login
