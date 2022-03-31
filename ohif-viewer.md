@@ -1,19 +1,20 @@
-Shanoir-NG proposes a direct integration of the DICOM viewer OHIF v2.0,
+Shanoir-NG proposes a direct integration of the DICOM viewer OHIF v2,
 from the Open Health Imaging Foundation, see https://ohif.org.
 
 Within Shanoir-NG we can open an examination and visualise all DICOM files
 of this examination (study in DICOM) using the viewer OHIF in another tab.
 Therefore the button View DICOM has been introduced, that opens the tab.
 
-As version 3.0 of the viewer OHIF is currently under development and does not yet seem
+As version 3 of the viewer OHIF is currently under development and does not yet seem
 to support OpenID Connect (OIDC) with Keycloak (see user account control chapter empty),
-we started with v2.0 of the viewer, the React version. As the OHIF viewer requires a
+we started with v2 of the viewer, the React version. As the OHIF viewer requires a
 DICOMWeb interface (-> studies) this is now exposed by Shanoir-NG too in the microservice
 MS Datasets (see the doc on DICOMWeb), see app-config.js.
 
-Technically v2.0 is integrated into Shanoir-NG using the Docker image of the OHIF-viewer,
-see the docker-compose.yml of Shanoir-NG. A separate domain has been configured for the
-viewer in Nginx, that it can run on the root of the web path and no iframe had to be used.
+Technically v2 is integrated into Shanoir-NG using the Docker image (FROM ohif/viewer:v4.12.9.17613)
+of the OHIF-viewer, see the docker-compose.yml of Shanoir-NG. A separate domain has been configured
+for the viewer in Nginx, that it can run on the root of the web path and no iframe had to be used.
+
 The access to the viewer is protected by using OIDC, configured in the app-config.js and
 a separate client has been introduced into Keycloak for that purpose. The viewer sends
 the Keycloak token to the Shanoir-NG microservice, that answers him depending on the rights
