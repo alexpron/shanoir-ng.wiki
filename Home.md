@@ -52,6 +52,9 @@ What do I have to do to install Shanoir-NG on a new server?
 ### DICOMWeb-REST-API
 * [DICOMWeb](https://github.com/fli-iam/shanoir-ng/wiki/DICOMWeb)
 
+### Viewers
+* [OHIF-Viewer](https://github.com/fli-iam/shanoir-ng/wiki/ohif-viewer)
+
 ### Architecture (Macro + Micro)
 * [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
 
