@@ -1,3 +1,4 @@
+# OHIF-Viewer
 Shanoir-NG proposes a direct integration of the DICOM viewer OHIF v2,
 from the Open Health Imaging Foundation, see https://ohif.org.
 
