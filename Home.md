@@ -70,6 +70,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Imports overview](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
 * [Import DICOM Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Process-Steps)
 * [Import DICOM ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/Import-DICOM-ShanoirUploader)
+* [BIDS Specification](https://github.com/fli-iam/shanoir-ng/wiki/BIDS-Specification)
 * [MR Spectroscopy](https://github.com/fli-iam/shanoir-ng/wiki/MR-Spectroscopy)
 * [PT Specification](https://github.com/fli-iam/shanoir-ng/wiki/PET)
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
