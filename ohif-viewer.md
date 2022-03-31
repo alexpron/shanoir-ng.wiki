@@ -1,6 +1,9 @@
 # OHIF-Viewer
 Shanoir-NG proposes a direct integration of the DICOM viewer OHIF v2,
 from the Open Health Imaging Foundation, see https://ohif.org.
+As by version 3 of OHIF the Embedded Viewer is DEPRECATED, this
+implementation already focuses on the stand-alone viewer installation,
+even while using v2.
 
 Within Shanoir-NG we can open an examination and visualise all DICOM files
 of this examination (study in DICOM) using the viewer OHIF in another tab.
