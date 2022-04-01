@@ -2,8 +2,8 @@
 
 ## WebGUI: Solr Search
 DICOM and NIfTI files can be downloaded from Shanoir-NG server using the web interface.
-The Solr search table allows a very fine search on the datasets and can be added into a
-kind of shopping/download basket and selected for DICOM or NIfTI download.
+The Solr search table allows a very fine filter on the datasets and selected datasets
+can be added into a kind of shopping/download basket and selected for DICOM or NIfTI download.
 
 Limit: 5Gb of size for the zip file, generated for download.
 
