@@ -18,7 +18,7 @@ Find general user information and news on our website:
 * [Specification on access by center limitation](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-visualization-limit-by-center)
 
 ### Solr search/downloads
-* [Search Specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
+* [Search specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 * [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
 
 ### Subject tags
