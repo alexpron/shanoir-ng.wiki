@@ -12,7 +12,7 @@ Define an interface in the study configuration, where, for every user, you can c
 This list will be set in StudyUser Object. (and duplicated in the adapted microservices.)
 When testing if a user has access to such dataset / acquisition / examination, test if the corresponding center is in the StudyUser list.
 
-mportant points:
+Important points:
 
 Nothing has to change for a study that don't want to implement this
 
