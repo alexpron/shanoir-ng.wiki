@@ -11,7 +11,7 @@
   * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
   * [NG-2021-25 Limit Access By Center](#NG-2021-25-limit-access-by-center)
   * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
-  * [NG-2022-2 Subject Attach Files](#NG-2022-2-subject-attach-files)
+  * [NG-2022-2 Extra Data Post](#NG-2022-2-extra-data-post)
   * [NG-2022-3 Auto Detection MR Sequences](#NG-2022-3-auto-detection-mr-sequences)
   * [NG-2022-4 Continuous Integration](#NG-2022-4-continuous-integration)
 
@@ -138,8 +138,7 @@ BIDS subjects to import.
 * Categories: import + data management
 * Related issues: none
 
-## NG-2022-2 Subject Attach Files
-### Promised for May-2022, BEGINNING
+## NG-2022-2 Extra Data Post
 * Description: Feature required by AS to attach movement capture files recorded
 by a smartphone to Shanoir server directly via smartphone.
 * Proposed by: AS
