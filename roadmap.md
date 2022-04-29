@@ -1,19 +1,19 @@
 # Overview
 
 - [In Progress](#in-progress)
-  * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
-  * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
-  * [NG-2021-9 OHIF DICOM Viewer](#NG-2021-9-new-dicom-viewer)
   * [NG-2021-1 Shanoir Community Building](#NG-2021-1-Shanoir-Community-Building)
   * [NG-2021-3 Study Administration Extension](#NG-2021-3-Study-Administration-Extension)
   * [NG-2021-5 Study Data Transfer](#NG-2021-5-study-data-transfer)
   * [NG-2021-7 Homologation GDPR](#NG-2021-7-homologation-gdpr)
+  * [NG-2021-9 OHIF DICOM Viewer](#NG-2021-9-new-dicom-viewer)
   * [NG-2021-10 Challenges Extensions and VIP Integration](#NG-2021-10-challenges-extensions-and-vip-integration)
+  * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
+  * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
+  * [NG-2021-25 Limit Access By Center](#NG-2021-25-limit-access-by-center)
   * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
   * [NG-2022-2 Subject Attach Files](#NG-2022-2-subject-attach-files)
   * [NG-2022-3 Auto Detection MR Sequences](#NG-2022-3-auto-detection-mr-sequences)
   * [NG-2022-4 Continuous Integration](#NG-2022-4-continuous-integration)
-  * [NG-2021-25 Limit Access By Center](#NG-2021-25-limit-access-by-center)
 
 - [Upcoming](#upcoming)
   * [NG-2021-8 Images Defacing](#NG-2021-8-images-defacing)
