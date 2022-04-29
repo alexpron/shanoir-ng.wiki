@@ -10,7 +10,7 @@
   * [NG-2021-22 StudyCard Reapplication](#NG-2021-22-studycard-reapplication)
   * [NG-2021-24 Support DICOMWeb](#NG-2021-24-support-DICOMWeb)
   * [NG-2021-25 Limit Access By Center](#NG-2021-25-limit-access-by-center)
-  * [NG-2022-1 BIDS-Import](#NG-2022-1-bids-import)
+  * [NG-2022-1 BIDS-Import-Mass](#NG-2022-1-bids-import-mass)
   * [NG-2022-2 Extra Data Post](#NG-2022-2-extra-data-post)
   * [NG-2022-3 Auto Detection MR Sequences](#NG-2022-3-auto-detection-mr-sequences)
   * [NG-2022-4 Continuous Integration](#NG-2022-4-continuous-integration)
@@ -127,14 +127,14 @@ within a multi-centric study in Shanoir:
 * Categories: rights and data access management
 * Related issues: none yet
 
-## NG-2022-1 BIDS-Import
+## NG-2022-1 BIDS-Import-Mass
 * Description: The idea is to import an existing BIDS structure with multiple subjects in
 a file system and integrate the converted nifti+json files into Shanoir-NG.
 ShanoirUploader is used for that purpose, to select a local disk folder and a list of
 BIDS subjects to import.
 * Proposed by: JCD+MK
 * Lead developer: JCD
-* Status: specification started
+* Status: spec
 * Categories: import + data management
 * Related issues: none
 
