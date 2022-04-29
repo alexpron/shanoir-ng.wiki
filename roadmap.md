@@ -69,6 +69,25 @@ E.g. the pseudonymisation profile can be configured for each study.
 * Categories: GDPR
 * Related issues: none
 
+## NG-2021-9 New DICOM Viewer
+* Description: Integration of OHIF-Viewer into sh-ng.
+* Proposed by: MK
+* Lead developer: MK
+* State: test
+* Categories: viewer
+* Related issues: none
+
+## NG-2021-10 Challenges Extensions and VIP Integration
+* Description: Manage the study members of a study, type challenge, and group the members into teams,
+that share the same data access. Finish the integration of VIP (Virtual Imaging Platform), that we can
+host an ongoing challenge, with new pipelines arriving in VIP, new results uploaded and scores in
+Shanoir.
+* Proposed by: MK
+* Lead developer: tbd
+* Status: not started
+* Categories: challenges
+* Related issues: none
+
 ## NG-2021-22 StudyCard Reapplication
 * Description: StudyCards are rules, that allow for multi-center and therefore multi-machine studies the
 harmonization of the meta-data stored in the dedicated database of Shanoir-NG. StudyCards do NOT manipulate
@@ -95,25 +114,6 @@ DICOM viewer and other tool.
 * Lead developer: MK
 * State: test
 * Categories: interoperability
-* Related issues: none
-
-## NG-2021-9 New DICOM Viewer
-* Description: Integration of OHIF-Viewer into sh-ng.
-* Proposed by: MK
-* Lead developer: MK
-* State: test
-* Categories: viewer
-* Related issues: none
-
-## NG-2021-10 Challenges Extensions and VIP Integration
-* Description: Manage the study members of a study, type challenge, and group the members into teams,
-that share the same data access. Finish the integration of VIP (Virtual Imaging Platform), that we can
-host an ongoing challenge, with new pipelines arriving in VIP, new results uploaded and scores in
-Shanoir.
-* Proposed by: MK
-* Lead developer: tbd
-* Status: not started
-* Categories: challenges
 * Related issues: none
 
 ## NG-2022-1 BIDS-Import
