@@ -39,7 +39,6 @@ What do I have to do to install Shanoir-NG on a new server?
 
 ### Roadmap
 * [Roadmap](https://github.com/fli-iam/shanoir-ng/wiki/roadmap)
-* [Roadmap planning](https://mybox.inria.fr/f/c02abb27b490406ca8ac/)
 * [Release notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
 
 ### Shanoir-NG-REST-API
