@@ -79,7 +79,7 @@ As condition for this implementation, the production PACS will have to be migrat
 to have a support for WADO-RS -> /meta-data requests.
 * Proposed by: EB
 * Lead developer: JL
-* Status: started to work on specification
+* Status: review
 * Categories: BIDS, data harmonization
 * Related issues: none
 
@@ -93,7 +93,7 @@ only with the data accessible already inside Shanoir to the user. This interface
 DICOM viewer and other tool.
 * Proposed by: MK
 * Lead developer: MK
-* Status: dev finished
+* State: test
 * Categories: interoperability
 * Related issues: none
 
@@ -101,7 +101,7 @@ DICOM viewer and other tool.
 * Description: Integration of OHIF-Viewer into sh-ng.
 * Proposed by: MK
 * Lead developer: MK
-* Status: dev finished
+* State: test
 * Categories: viewer
 * Related issues: none
 
