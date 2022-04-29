@@ -93,7 +93,7 @@ only with the data accessible already inside Shanoir to the user. This interface
 DICOM viewer and other tool.
 * Proposed by: MK
 * Lead developer: MK
-* Status: started to work on specification
+* Status: dev finished
 * Categories: interoperability
 * Related issues: none
 
@@ -101,7 +101,7 @@ DICOM viewer and other tool.
 * Description: Integration of OHIF-Viewer into sh-ng.
 * Proposed by: MK
 * Lead developer: MK
-* Status: started
+* Status: dev finished
 * Categories: viewer
 * Related issues: none
 
