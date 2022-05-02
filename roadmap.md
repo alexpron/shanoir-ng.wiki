@@ -35,17 +35,6 @@
 
 # In Progress
 
-## NG-2021-25 Limit Access By Center
-* Description: The idea of this proposal is to limit some access rights for one specific center
-within a multi-centric study in Shanoir:
-1. E.g. send import report mail depending on center, that made the import, to the "center responsible"
-2. E.g. do not show any content from other centers to an user, that imports for one specific center to simplify his import
-* Proposed by: EB
-* Lead developer: Jean-Come
-* Status: dev
-* Categories: rights and data access management
-* Related issues: none yet
-
 ## NG-2022-1 BIDS-Import-Mass
 * Description: The idea is to import an existing BIDS structure with multiple subjects in
 a file system and integrate the converted nifti+json files into Shanoir-NG.
