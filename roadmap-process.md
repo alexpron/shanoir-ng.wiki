@@ -1,6 +1,6 @@
 # Roadmap process
 
-Current roadmap ideas: 
+Current roadmap issues: 
 [Roadmap](https://github.com/fli-iam/shanoir-ng/issues?q=is%3Aopen+is%3Aissue+label%3AROADMAP)
 
 ## 1) Create an issue in GitHub
