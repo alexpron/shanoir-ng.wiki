@@ -7,6 +7,9 @@ Current roadmap issues:
 * Issue == (bug or feature), that could become part of the roadmap and label it "ROADMAP"
 * Important bugs are not voted, but directly fixed
 * Alternative : send email to Julien and Michael
+* as agreed by the consortium, as our GitHub is public, the discussions on roadmap issues
+are open and anybody (members and not-members) can propose issues for the
+roadmap and take part in the discussions on the issues, to state its opinion
 * State : specification
 
 ## 2) Consortium member vote
