@@ -23,7 +23,7 @@ roadmap and take part in the discussions on the issues, to state its opinion
 ### 2.2) Actual vote phase (2 weeks in June, 01.06.-15.06.2022)
 * Developers estimate potential development volume for this vote, as updates and fixes might be necessary, that will require time too
 * Only estimated and fully specified issues come to the vote
-*** Voting for roadmap of 6 months (01.07. - 31.12.2022)**
+* **Voting for roadmap of 6 months (01.07. - 31.12.2022)**
 * Summary of completed list, send for vote
 * 2 weeks for votes
 
