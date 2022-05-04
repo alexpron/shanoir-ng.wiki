@@ -35,4 +35,4 @@ roadmap and take part in the discussions on the issues, to state its opinion
 Development starts
 
 ## 4) Documentation and production
-When released, added to release notes
+Documentation is done for each issue, when released, added to release notes
