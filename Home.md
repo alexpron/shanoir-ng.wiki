@@ -38,6 +38,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ## Developers (DEV)
 
 ### Roadmap
+* [Roadmap process](https://github.com/fli-iam/shanoir-ng/wiki/roadmap-process)
 * [Roadmap](https://github.com/fli-iam/shanoir-ng/issues?q=is%3Aopen+is%3Aissue+label%3AROADMAP)
 * [Release notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
 
