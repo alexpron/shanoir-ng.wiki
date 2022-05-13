@@ -58,7 +58,7 @@ We do NOT import the /sourcedata and not import the /derivates folder, but the r
 2. Analyze
 3. BIDS Derivatives (upcoming, not yet)
 
-## 5. "Unprocessed" Files:
+## 6. "Unprocessed" Files:
 1. Extra Data Files (-> Exam): any
 * Spectroscopy: rda for Siemens, spar+sdat for Philips
 * Task Logs (for functional MR)
