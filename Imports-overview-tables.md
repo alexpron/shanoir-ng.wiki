@@ -47,10 +47,15 @@ This informations has to be set manually during the import.
 
 ## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 The data is processed following its extension. Channels are parsed to be displayed. There is no visual data associated.
-## 4. Processed Datasets:
+
+## 4. Brain Imaging Data Structure (BIDS)
+1. NIfTI (raw, just converted), single-subject ZIP file via WebGUI
+We do NOT import the /sourcedata and not import the /derivates folder, but the raw NIfTI file structure.
+
+## 5. Processed Datasets:
 1. NIfTI (1. + 2.)
 2. Analyze
-3. BIDS (NIfTI)
+3. BIDS Derivatives (upcoming, not yet)
 
 ## 5. "Unprocessed" Files:
 1. Extra Data Files (-> Exam): any
