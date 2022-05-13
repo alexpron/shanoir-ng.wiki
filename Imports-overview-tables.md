@@ -43,7 +43,7 @@ Specific fields for preclinical subjects:
 6. Pathologies (Type of pathology, location and dates)
 7. Therapies (type of therapy, dose, molecule and dates)
 
-This informations has to be set manually during the import.
+This information has to be set manually during the import.
 
 ## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 The data is processed following its extension. Channels are parsed to be displayed. There is no visual data associated.
