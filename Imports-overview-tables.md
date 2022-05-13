@@ -46,10 +46,11 @@ This informations has to be set manually during the import.
 
 ## 3. EEG: European Data Format (.edf) and BrainVision (.vhdr, .vmrk, .eeg)
 The data is processed following its extension. Channels are parsed to be displayed. There is no visual data associated.
-## 4. Processed Datasets (upcoming soon):
+## 4. Processed Datasets:
 1. NIfTI (1. + 2.)
 2. Analyze
 3. BIDS (NIfTI)
+
 ## 5. "Unprocessed" Files:
 1. Extra Data Files (-> Exam): any
 * Spectroscopy: rda for Siemens, spar+sdat for Philips
