@@ -77,7 +77,6 @@ The data is processed following its extension. Channels are parsed to be display
 * PTIE == PT Image Enhanced
 
 # Import scenarios
-## DICOM/Bruker
 | No.| Tool              | Type         | Format  | Input                                     | Comment         |
 |----| ----------------- | ------------ | ------- | ----------------------------------------- | ----------------|
 | 1. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with DICOMDIR                 ||
@@ -89,6 +88,8 @@ The data is processed following its extension. Channels are parsed to be display
 | 7. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
 | 8. | Web GUI (Angular) | From EEG     |  EDF    | Upload: ZIP with EDF format               | EEG as .edf file|
 | 9. | Web GUI (Angular) | From EEG     |  VHDR   | Upload: ZIP with Brainvision format       | EEG as vhdr file|
+| 10. | Web GUI (Angular) | From BIDS   |  NIfTI  | Upload: ZIP with BIDS (one subject)       | Brain Imaging Data Structure|
+| 11. | Web GUI (Angular) | From Processed Dataset |  NIfTI   | Upload: NIfTI file            ||
 
 
 PACS<->ShServer: a direct network connection needs to exist between the PACS and the Shanoir server.
