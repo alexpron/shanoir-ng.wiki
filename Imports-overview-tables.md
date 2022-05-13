@@ -8,6 +8,7 @@ Additionally to standard MR images, in DICOMs:
 4. _RGB Secondary Captures (without PHI)
 ### Modality: CT (Original CT + Enhanced CT)
 ### Modality: PT (Original PT + Enhanced PT)
+
 The current DICOM import (zip+pacs) ignores DICOM series, that have non-imaging modalities, like structured reporting (SR) or others.
 The allowed modalities are referenced here: [AcquisitionModality.java](https://github.com/dcm4che/dcm4che/blob/master/dcm4che-dcmr/src/main/java/org/dcm4che3/dcmr/AcquisitionModality.java). Furthermore series without DICOM instances are ignored too.
 
@@ -60,6 +61,22 @@ The data is processed following its extension. Channels are parsed to be display
 3. Data User Agreement (DUA): .pdf
 
 # Import types
+| No. | Format | Type              | Modality    | DICOM IOD                       | Microservices                       |
+|---- | ------ | ----------------- | ----------- | ------------------------------- | ----------------------------------- |
+| 1.  | DICOM  | PACS, ZIP, ShUp   |  MR, CT, PT | MRI, CTI, PTI, MRIE, CTIE, PTIE | Import -> Dataset                   |
+| 2.  | Bruker | ZIP               |  MR         | MRI (as converted to DICOM)     | Import -> Dataset                   |
+| 3.1 | NIfTI  | ZIP BIDS          |  MR, CT, PT | (none, as not DICOM)            | Import -> Dataset                   |
+| 3.2 | NIfTI  | Processed Dataset |  MR, CT, PT | (none, as not DICOM)            | Import (upload) + Dataset via front |
+| 4   | EEG    | ZIP EDV or BV     |  EEG        | (none, as not DICOM)            | Import -> Dataset                   |
+
+* MRI == MR Image
+* MRIE == MR Image Enhanced
+* CTI == CT Image
+* CTIE == CT Image Enhanced
+* PTI == PT Image
+* PTIE == PT Image Enhanced
+
+# Import scenarios
 ## DICOM/Bruker
 | No.| Tool              | Type         | Format  | Input                                     | Comment         |
 |----| ----------------- | ------------ | ------- | ----------------------------------------- | ----------------|
