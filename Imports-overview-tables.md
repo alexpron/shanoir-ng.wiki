@@ -50,6 +50,7 @@ The data is processed following its extension. Channels are parsed to be display
 
 ## 4. Brain Imaging Data Structure (BIDS)
 1. NIfTI (raw, just converted), single-subject ZIP file via WebGUI
+
 We do NOT import the /sourcedata and not import the /derivates folder, but the raw NIfTI file structure.
 
 ## 5. Processed Datasets:
