@@ -1,5 +1,15 @@
 This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
+
+***
+## ShanoirUploader: **single VM** with ShUp installed, usable by **multiple users** in parallel
+Feedback from one installation site:
+2 different users on their own sessions in one VM, with their own AET
+and ports (but same PACS called) except the web port (8080 for both): 
+1) Query/retrieve different exams from different patients
+2) Send it to the shanoir server
+at the same time for both steps and it works perfectly.
+ 
 ***
 ## ShanoirUploader: double-click on .bat under Windows and nothing happens
 It might happen, that we double-click on the start-shup-windows.bat and nothing
