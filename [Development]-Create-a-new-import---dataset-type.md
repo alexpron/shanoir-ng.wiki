@@ -1,19 +1,42 @@
+The goal of this page is to describe the steps to create a new import type, and a new linked dataset type.
+This new data type will be described as [XXX] in this page.
+
 ## Use case
 
-The principal steps of an import:
-1) The connected user goes on a specific import page and upload its data file
-2) The file is uploaded on import micro-service
-2.1) Check the file consistency / validity
-2.2) Extract some metadata (if necessary) and information about the imported data
-3) The user can display the main content of its data (what kind of data ? main information) and eventually select the data to import or not
-4) The user choose the clinical context (study, subject, examination..) in Shanoir
-5) The import starts in Datasets micro-service
-5.1) An adapted Dataset is created
-5.2) Dataset file is linked to this dataset
+The principal steps of an import from the user perspective:
+1) A user connects
+2) The user goes on the left panel "Import data"/ From [XXX]
+3) The user selects an archive, usually compressed.
+4) Some metadata about the archive is displayed, the user can eventually choose to select part on the archive or all the archive to import if necessary
+5) The user select the context of the import (study, center, subject, examination, etc..)
+6) A job is displayed progressing in the "Jobs" menu on the top of the left panel
+7) Datasets are visible by the user and can be searched in solr search
+
+The principal steps of an import from shanoir perspective
+1) The archive is uploaded into import Microservice and let in "tmp" folder
+2) This archive get a security check
+3) The archive is unzipped
+4) The archive is analyzed (is it really data type [XXX]) and red to get some metadata
+5) An extended 'importJob' object is created and sent to the front for the user to choose
+6) The Datasets microservice receives the 'importjob' object with all the context
+7) New [XXX]Dataset / [XXX]DatasetAcquisition are created.
+8) The file is stored (either on PACS or on the file system) and referenced in a DatasetExpression and DatasetFile.
+9) The newly created dataset is referenced in solr
 
 ## Technically
 
-**[FRONT]** Create an adapted angular page for file upload
+**[FRONT]**
+- Add a menu option to go to the [XXX] import page
+- Add redirection to actually go to the [XXX] import page
+- Create [XXX] import page with data upload
+- Create [XXX] import data selector page if necessary
+- Create [XXX] clinical context import page
+- Create [XXX] import service page to call import/dataset API
+
+- Create a new [XXX]dataset component
+- Create a new [XXX]dataset-acquisition component
+- Adapt dataset-component page to better manage display/download
+- Adapt dataset-tree component to better manage display/download
 
 **[BACK/IMPORT]**
 In ImporterApiController, implement a new API method to receive the file (usually as zip)
@@ -31,11 +54,6 @@ This allows to
 
 At the end of this method, we create a ImportJob.java (extends ImportJob object with specfic elements) object that will hold all the information about the import.
 
-**[FRONT]** Create an adapted "data selector" angular page
--> This one isn't necessarily mandatory. We are using this for dicom because there may be lots of different exams/series in a single dicom that we don't want to see in shanoir.
-
-**[FRONT]** Add an option/new page for "Clinical context import" angular existing page too add your data type.
-This page goal is to create/select the context of the import (Study, center, subject, examination..)
 
 **[BACK/DATASETS]**
 Classes to extend
