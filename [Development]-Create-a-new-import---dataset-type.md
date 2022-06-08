@@ -39,6 +39,7 @@ The principal steps of an import from shanoir perspective
 - Adapt dataset-tree component to better manage display/download
 
 **[BACK/IMPORT]**
+
 In ImporterApiController, implement a new API method to receive the file (usually as zip)
 In this method:
 - Unzip the file
@@ -49,13 +50,13 @@ The idea here is that we don't really want just to "store" any file a user wants
 This allows to
 - Get some information to display on shanoir (not just a file name)
 - Check data consistency (the user can check if he uploaded the good file)
-- Check if the data is really an ECAT dataset
+- Check if the data is really an [XXX] dataset
 
-
-At the end of this method, we create a ImportJob.java (extends ImportJob object with specfic elements) object that will hold all the information about the import.
+At the end of this method, we create a [XXX]ImportJob.java (extends ImportJob object with specfic elements) object that will hold all the information about the import.
 
 
 **[BACK/DATASETS]**
+
 Classes to extend
 - Dataset
 - DatasetAcquisition
@@ -63,3 +64,4 @@ Implement a new method in DatasetAcquisitionApiController
 Implement a new method in ImporterService
 This method will have the responsibility to create a dataset acquisition and a dataset and to link them with the examination
 It will also have the responsibility to create a "DatasetFile" and store it intelligently on the file system.
+
