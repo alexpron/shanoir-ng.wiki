@@ -28,11 +28,8 @@ This allows to
 - Check data consistency (the user can check if he uploaded the good file)
 - Check if the data is really an ECAT dataset
 
-For this step, could be really interesting to have a tool (developed in java preferentially) to read ECAT files.
-I found LONI https://www.loni.usc.edu/research/software?name=IO%20Plugins that seems to be able to read ECAT files.
-You may have to integrate this to be able to get some metadata on the data.
 
-At the end of this method, we create a EcatImportJob.java (extends ImportJob object with specfic elements) object that will hold all the information about the import.
+At the end of this method, we create a ImportJob.java (extends ImportJob object with specfic elements) object that will hold all the information about the import.
 
 **[FRONT]** Create an adapted "data selector" angular page
 -> This one isn't necessarily mandatory. We are using this for dicom because there may be lots of different exams/series in a single dicom that we don't want to see in shanoir.
