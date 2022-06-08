@@ -35,6 +35,7 @@ The principal steps of an import from shanoir perspective
 
 - Create a new [XXX]dataset component
 - Create a new [XXX]dataset-acquisition component
+- Create a new [XXX]data-model component
 - Adapt dataset-component page to better manage display/download
 - Adapt dataset-tree component to better manage display/download
 
@@ -60,8 +61,16 @@ At the end of this method, we create a [XXX]ImportJob.java (extends ImportJob ob
 Classes to extend
 - Dataset
 - DatasetAcquisition
+- DatasetDTO
+
+Classes to create:
+- [XXX]DatasetDecorator
+- [XXX]DatasetMapper
+
 Implement a new method in DatasetAcquisitionApiController
+
 Implement a new method in ImporterService
+
 This method will have the responsibility to create a dataset acquisition and a dataset and to link them with the examination
 It will also have the responsibility to create a "DatasetFile" and store it intelligently on the file system.
 
