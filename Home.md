@@ -85,6 +85,7 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Shanoir Exchange Format (SEF)](https://github.com/fli-iam/shanoir-ng/wiki/shanoir-exchange-format)
 * [Study Cards Specification](https://github.com/fli-iam/shanoir-ng/wiki/Study-Cards-specification)
 * [Re-apply Study Cards Specification](https://github.com/fli-iam/shanoir-ng/wiki/Studycard-reaplication-%5BDRAFT%5D)
+* [Develop a new import type](https://github.com/fli-iam/shanoir-ng/wiki/%5BDevelopment%5D-Create-a-new-import---dataset-type)
 
 ### Security/Keycloak
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
