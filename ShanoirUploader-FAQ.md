@@ -2,6 +2,15 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: PACS config correct, but error in log calling-aet not recognized
+It might happen with some GE Healthcare PACS, that the DICOM server echo does NOT
+work, even when all the config values are correct. In that case, please try a query
+and everything is completely operational, just the echo is causing a problem.
+
+**Solution:**
+Edit the file "dicom_server.properties" manually and directly query without using the echo.
+
+***
 ## ShanoirUploader: **single VM** with ShUp installed, usable by **multiple users** in parallel
 Feedback from one installation site:
 2 different users on their own sessions in one VM, with their own AET
