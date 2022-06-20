@@ -79,6 +79,9 @@ Please do not forget to activate "c-move", that ShanoirUploader can actually dow
 studyDate for the query. ShanoirUploader sends a StudyRoot query in case study attributes only are used, PatientRoot
 otherwise.
 
+**Hint:** for GE Healthcare PACS it might happen, that the DICOM server echo does NOT work, even with the correct
+configuration. In that case please edit the file dicom_server.properties and test with querying the pacs directly.
+
 # Guide d'installation
 Cette page décrit l'installation de ShanoirUploader,
 à partir de la version **v6.0.3**  (v6.0.4 + v7.0.0 + v7.0.1 inclus).
@@ -158,3 +161,6 @@ N'oubliez pas d'activer "c-move" pour que ShanoirUploader puisse réellement té
 **Astuce:** si votre PACS ne prend pas en charge les requêtes PatientRoot, par ex. comme Telemis PACS, veuillez utiliser studyDescription ou
 studyDate pour la requête. ShanoirUploader envoie une requête StudyRoot dans le cas où seuls les attributs d'étude sont utilisés, PatientRoot
 autrement.
+
+**Astuce :** pour GE Healthcare PACS, il peut arriver que l'écho du serveur DICOM ne fonctionne PAS, même avec le bon
+configuration. Dans ce cas, veuillez éditer le fichier dicom_server.properties et tester en interrogeant directement les pacs.
