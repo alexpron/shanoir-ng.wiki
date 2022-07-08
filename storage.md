@@ -37,3 +37,5 @@ On your production environment you have two options to adapt the above storage t
 1. You use local mount, so called **Bind Mounts**, and mount your local disk space
 [Bind Mounts](https://docs.docker.com/storage/bind-mounts/)
 2. You use the Named Volumes with **volume drivers** etc. and configure your corresponding solution
+
+Take care of the final backup of your corresponding storage space for all data above.
