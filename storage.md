@@ -4,22 +4,22 @@ in **Named Volumes**, that are part of the local Docker Engine and Docker is tak
 of them. More info on Named Volumes: [Docker Documentation](https://docs.docker.com/storage/volumes/).
 
 Therefore, see on the bottom of the **docker-compose.yml**, the declaration of all named volumes used:
-volumes:
-  keycloak-database-data:
-  rabbitmq-data:
-  database-data:
-  datasets-data:
-  extra-data:
-  studies-data:
-  dcm4chee-ldap-data:
-  dcm4chee-sldap-data:
-  dcm4chee-database-data:
-  dcm4chee-arc-wildfly-data:
-  dcm4chee-arc-storage-data:
-  solr-data:
-  certificate-share-data:
-  tmp:
-  logs:
+* volumes:
+*   keycloak-database-data:
+*   rabbitmq-data:
+*   database-data:
+*   datasets-data:
+*   extra-data:
+*   studies-data:
+*   dcm4chee-ldap-data:
+*   dcm4chee-sldap-data:
+*   dcm4chee-database-data:
+*   dcm4chee-arc-wildfly-data:
+*   dcm4chee-arc-storage-data:
+*   solr-data:
+*   certificate-share-data:
+*   tmp:
+*   logs:
 
 Please find below the named volumes necessary to adapt for long term, persistent production
 storage:
