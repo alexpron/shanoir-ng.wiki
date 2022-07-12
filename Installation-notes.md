@@ -204,5 +204,11 @@ containers, what leads to errors with URL name resolving)
 following the docker installation guide here [install docker on fedora](https://docs.docker.com/desktop/linux/install/fedora/)
 
 2. **MySQL servers use 20Gb of RAM** and slow down the entire machine
-**Solution:** change in /docker-compose/database/Dockerfile and /docker-compose/keycloak-database/Dockerfile
-from MySQL server image 5.7 to 8.0 (known issue: [MySQL issues](https://github.com/docker-library/mysql/issues/579))
+**Solution:** add in docker-compose.yml to database and keycloak-database solves the issue
+
+`ulimits:`
+      `nofile:`
+        `soft: 262144`
+        `hard: 262144`
+
+(known issue: [MySQL issues](https://github.com/docker-library/mysql/issues/579))
