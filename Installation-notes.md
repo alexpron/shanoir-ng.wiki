@@ -193,7 +193,7 @@ http://localhost:18080/auth/admin
 #default admin pwd
 Please choose a default admin pwd for your installation
 
-# Fedora 36 VERSION
+# FEDORA 36 VERSION
 Please see above. Shanoir-NG runs on Fedora, at least as development environment,
 but two issues have to be solved before:
 
