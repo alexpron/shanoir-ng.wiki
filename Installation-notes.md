@@ -192,3 +192,17 @@ http://localhost:18080/auth/admin
 
 #default admin pwd
 Please choose a default admin pwd for your installation
+
+# Fedora 36 VERSION
+Please see above. Shanoir-NG runs on Fedora, at least as development environment,
+but two issues have to be solved before:
+
+1. **Microservices can not connect to Keycloak**: Connection refused on Keycloak URL
+can be found in the log files (the local /etc/hosts is wrongly copied into the
+containers, what leads to errors with URL name resolving)
+**Solution:** remove Podman entirely from your OS and only install docker+docker-compose
+following the docker installation guide here [install docker on fedora](https://docs.docker.com/desktop/linux/install/fedora/)
+
+2. **MySQL servers use 20Gb of RAM** and slow down the entire machine
+**Solution:** change in /docker-compose/database/Dockerfile and /docker-compose/keycloak-database/Dockerfile
+from MySQL server image 5.7 to 8.0 (known issue: [MySQL issues](https://github.com/docker-library/mysql/issues/579))
