@@ -2,6 +2,15 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: query pacs works, but nothing happens after click on downloadOrCopy
+
+In the su.log we find the following:
+0 DICOM files could be downloaded; error with download from PACS
+
+**Solution:**
+Contact PACS admin and ask for enabling c-move for AET shanoir-uploader.
+
+***
 ## ShanoirUploader: empty imports overview table
 
 After step 1) (selection of exam, completion of patient information and click on downloadOrCopy)
