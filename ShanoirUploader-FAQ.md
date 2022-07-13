@@ -2,6 +2,30 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: empty imports overview table
+
+After step 1) (selection of exam, completion of patient information and click on downloadOrCopy)
+nothing happens, the step 2) (the import overview table) remains empty, no entry appears.
+In **su.log we find no error message** and the log stops after having logged a successful
+downloadOrCopy of a number of files.
+
+Version: an older version from 2021 is used.
+
+Running ShUp from the command line shows the following error:
+
+Exception in thread "Thread-20" **java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException**
+        at org.shanoir.uploader.action.DownloadOrCopyRunnable.run(DownloadOrCopyRunnable.java:82)
+        at java.base/java.lang.Thread.run(Thread.java:834)
+Caused by: java.lang.ClassNotFoundException: javax.xml.bind.JAXBException
+        at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:581)
+        at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:178)
+        at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:521)
+        ... 2 more
+
+**Solution:**
+Verify the Java version with `java -version`. If it is Java 11, install Java 8 to make it work.
+
+***
 ## ShanoirUploader: PACS config correct, but error in log calling-aet not recognized
 It might happen with some GE Healthcare PACS, that the DICOM server echo does NOT
 work, even when all the config values are correct. In that case, please try a query
