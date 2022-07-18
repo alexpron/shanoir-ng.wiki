@@ -16,7 +16,7 @@ roadmap and take part in the discussions on the issues, to state its opinion
 
 ### 2.1) Vote preparation phase (4 weeks, in May, deadline 31.05.2022)
 * List of issues send to members, wait 4 weeks to complete with ideas
-* **Only members declare issues interesting for them**
+* **Members and Inria declare issues interesting for them**
 * Collect ideas of all members and affine them
 * Developers complete and estimate items identified as interesting for members
 * State: estimated
