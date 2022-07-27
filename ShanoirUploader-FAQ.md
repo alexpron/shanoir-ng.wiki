@@ -33,6 +33,9 @@ Caused by: java.lang.ClassNotFoundException: javax.xml.bind.JAXBException
 
 **Solution:**
 Verify the Java version with `java -version`. If it is Java 11, install Java 8 to make it work.
+Java 9 and 10: add the flag "**--add-modules java.xml.bind**" just behind the java.exe command in
+**start-shup-windows-java.bat**. This error only occurs using an older version of ShUp with a newer
+JDK. The latest version on GitHub includes JAXB itself and does therefore not produce the above error.
 
 ***
 ## ShanoirUploader: PACS config correct, but error in log calling-aet not recognized
