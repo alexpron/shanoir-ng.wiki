@@ -99,6 +99,7 @@ il fonctionne sur Windows, MacOS et Linux.
 * ShanoirUploader nécessite **Java 11** installé. Jusqu'à aujourd'hui le choix du Java Runtime
 Environement (JRE) d'un fournisseur spécifique n'a pas fait de différence. Voir ici un exemple comment
 installer: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
+* **ATTENTION** : pour le [projet OFSEP](https://ofsep.org), en utilisant la version **"shanoir-uploader-v7.0.1_2021_04_13"** de ShanoirUploader VEUILLEZ INSTALLER **Java 8** !!! Java 11 est requis pour la dernière version sur GitHub. La version OFSEP ne fonctionnera pas avec Java 11 ; et nécessitent une configuration supplémentaire avec Java 9 ou Java 10 ("--add-modules java.xml.bind"). Ceci est lié à l'évolution de Java : les bibliothèques JAXB, utilisées par ShUp, ont été désactivées par défaut dans Java 9 et Java 10 et entièrement supprimées dans Java 11+.
 * Veuillez définir votre **JAVA_HOME** (System Preferences - Env variables) vers le dossier d'installation de Java.
 * Veuillez vérifier, par ex. avec _**java -version**_, que vous utilisez la bonne version
 
