@@ -24,6 +24,17 @@ hard removal of vital data for the data structure in Shanoir-NG.
 More details:
 * If the patientBirthDate is completely removed by pre-pseudonymization: 19000101 is used instead to assure an import.
 
+#### Multiple examinations import
+It is possible to import multiple examinations for one subject in shanoir. This is possible by checking the checkbox at the beginning of the DICOM import.
+
+The archive has to be structures as follow:
+![image](https://user-images.githubusercontent.com/7604176/198588738-5b4d7eb3-7ba8-4719-82e6-b2af84e5fcd7.png)
+
+Examinations and subject are automatically created, using data from the dicom in itself.
+The fields to select are:
+- Study in which we import the data
+- Default study card that will be used during the import.
+
 ## 2. Bruker (Micro MR), Preclinical Extension
 Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
 that allows to complete preclinical informations on the subjects and the examinations.
@@ -87,15 +98,16 @@ We do NOT import the /sourcedata and not import the /derivates folder, but the r
 |----| ----------------- | ------------ | ------- | ----------------------------------------- | ----------------|
 | 1. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with DICOMDIR                 ||
 | 2. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with DICOM files, no DICOMDIR ||
-| 3. | Web GUI (Angular) | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShServer        | c-move activated|
-| 4. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOMDIR                   ||
-| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR   ||
-| 6. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
-| 7. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
-| 8. | Web GUI (Angular) | From EEG     |  EDF    | Upload: ZIP with EDF format               | EEG as .edf file|
-| 9. | Web GUI (Angular) | From EEG     |  VHDR   | Upload: ZIP with Brainvision format       | EEG as vhdr file|
-| 10. | Web GUI (Angular) | From BIDS   |  NIfTI  | Upload: ZIP with BIDS (one subject)       | Brain Imaging Data Structure|
-| 11. | Web GUI (Angular) | From Processed Dataset |  NIfTI   | Upload: NIfTI file            ||
+| 3. | Web GUI (Angular) | From file    |  DICOM  | Upload: ZIP with multiple exams DICOM     ||
+| 4. | Web GUI (Angular) | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShServer        | c-move activated|
+| 5. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOMDIR                   ||
+| 6. | ShanoirUploader   | From file    |  DICOM  | Directory with DICOM files, no DICOMDIR   ||
+| 7. | ShanoirUploader   | From PACS    |  DICOM  | DICOM Q/R to PACS: PACS<->ShUp<->ShServer | c-move activated|
+| 8. | Web GUI (Angular) | From Bruker  |  Bruker | Upload: ZIP with Bruker format            | small animal    |
+| 9. | Web GUI (Angular) | From EEG     |  EDF    | Upload: ZIP with EDF format               | EEG as .edf file|
+| 10. | Web GUI (Angular) | From EEG     |  VHDR   | Upload: ZIP with Brainvision format       | EEG as vhdr file|
+| 11. | Web GUI (Angular) | From BIDS   |  NIfTI  | Upload: ZIP with BIDS (one subject)       | Brain Imaging Data Structure|
+| 12. | Web GUI (Angular) | From Processed Dataset |  NIfTI   | Upload: NIfTI file            ||
 
 
 PACS<->ShServer: a direct network connection needs to exist between the PACS and the Shanoir server.
