@@ -203,7 +203,7 @@ e.g. "001" if centerId == 1 or e.g. "012" if centerId == 12. On using this strin
 of one study are searched in the db and the subject with the highest number for the subjectId
 is selected. Then this number, e.g. "0001" is counted up to -> 0010002 and used as common name.
 
-# Import step: A.9. Anonymization
+# Import step: A.9. Pseudonymization
 @TODO: each study will require a configuration of an anonymization profile to be used.
 
 DICOM files are anonymised in Shanoir. The anonymization module (shanoir-ng-anonymization)
