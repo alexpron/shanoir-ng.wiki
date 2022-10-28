@@ -13,7 +13,7 @@ the list of patients to import come all from the same machine -> same study card
 6. Calculate subjectIdentifier + hash values (pseudonymus mode or not)
 7. Check subject existance
 8. Create entities (subject, rel_subject_study, examination)
-9. Anonymization
+9. Pseudonymization
 
 ## B. Import
 1. Translate instances to images and read infos from first dicom file of each serie
