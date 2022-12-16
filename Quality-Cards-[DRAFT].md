@@ -95,9 +95,11 @@ So it appears that only examination-level rules are needed for QualityCards.
 | quality tags     | :heavy_check_mark:              | :heavy_multiplication_x:        |
 | report           | :heavy_check_mark:              | :heavy_multiplication_x:        |
 
-As we see Quality Cards and Study Cards have too much differences to share the same model. In the following topic we will define the new model. 
+### Database Model
 
-### Data Model
+* As we saw Quality Cards and Study Cards have too much differences to share the same model. 
+* Quality Card rules and Study Card rules have a structural difference that might justify separate tables.
+* Among Study Card rules, examination rules and dataset rules are similar enough to share the same table. 
 
 ```
                                                    NiftiConverter      DatasetAcquisition
