@@ -23,6 +23,7 @@ Find general user information and news on our website:
 
 ### Subject tags
 * [Subject Tags Specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
+* [Subject Tags tutoriel](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
 
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
