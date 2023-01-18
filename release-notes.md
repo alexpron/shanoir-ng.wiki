@@ -6,6 +6,11 @@
 - Study detail: adds pseudonymization profile to study and displays it
 - FAIR: FINDABLE: add schema.org data catalog header to login page for auto-indexation via web bots
 
+## Release Notes v1.4.1, 2022-11-15
+- Multi-exam web import (ZIP)
+- Some fixes
+
+
 ## many more, missed to update in the past
 
 ## Release Notes v1.1.10, 2022-03-30
