@@ -1,6 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.4.3, 2023-01-18
+- Fix for 4D MULTIGRE
+- Study detail: adds pseudonymization profile to study and displays it
+- FAIR: FINDABLE: add schema.org data catalog header to login page for auto-indexation via web bots
+
+## many more, missed to update in the past
+
 ## Release Notes v1.1.10, 2022-03-30
 - Fix for shanoir-issue#1234 dataset download comment contains '/' bug
 - Fix for Solr bug (can't use several keywords)
