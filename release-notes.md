@@ -6,10 +6,17 @@
 - Study detail: adds pseudonymization profile to study and displays it
 - FAIR: FINDABLE: add schema.org data catalog header to login page for auto-indexation via web bots
 
-## Release Notes v1.4.1, 2022-11-15
+## Release Notes v1.4.2, 2022-11-17
+- OHIF viewer: performance fix
+
+## Release Notes v1.4.1, 2022-11-10
 - Multi-exam web import (ZIP)
 - Some fixes
 
+## Release Notes v1.4.0, 2022-10-25
+- OHIF viewer integration
+- DICOMWeb implementation
+- New WebGUI import (clinical context)
 
 ## many more, missed to update in the past
 
