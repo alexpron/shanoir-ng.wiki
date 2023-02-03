@@ -17,7 +17,7 @@ screenshot, and expose very little meta-data publicly (no public access to the d
 
 - Roadmap issue: Migration to version 20.0.0 of Keycloak (security update)
 
-- Minor fixes: examination list fix
+- Minor fixes: examination list fix #1524
 
 ## Release Notes v1.4.3, 2023-01-18
 - Fix for 4D MULTIGRE
