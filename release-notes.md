@@ -1,6 +1,12 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.4.4, 2023-02-07
+- Roadmap issue: [Access Request](https://github.com/fli-iam/shanoir-ng/issues/1073)
+Study admins have already received an information email on the subject.
+- Roadmap issue: [FAIR - Find](https://github.com/fli-iam/shanoir-ng/issues/1363)
+Public catalog for studies, that select "Visible by default".
+
 ## Release Notes v1.4.3, 2023-01-18
 - Fix for 4D MULTIGRE
 - Study detail: adds pseudonymization profile to study and displays it
