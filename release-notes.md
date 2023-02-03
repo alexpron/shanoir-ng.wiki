@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v1.4.4, 2023-02-07
-- Roadmap issue: [Access Request](https://github.com/fli-iam/shanoir-ng/issues/1073)
+- Roadmap issue: [[NG-2021-16] Access Request](https://github.com/fli-iam/shanoir-ng/issues/1073)
 
 Study admins have already received an information email on the subject.
 users can now be invited by email address to join
@@ -10,7 +10,7 @@ studies in Shanoir. If studies are "visible by default" anonymous users or any o
 in Shanoir can ask an access to a study. Once the access request "accepted" users are directly added
 to studies, what will save everybody a lot of time and give higher control to study admins.
 
-- Roadmap issue: [FAIR - Find](https://github.com/fli-iam/shanoir-ng/issues/1363)
+- Roadmap issue: [[NG-2022-9] Towards FAIR datasets in Shanoir: step 1 "Findable"](https://github.com/fli-iam/shanoir-ng/issues/1363)
 
 Studies, that select "visible by default", are now display on a public catalog page, see
 screenshot, and expose very little meta-data publicly (no public access to the data!).
