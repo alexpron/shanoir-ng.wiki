@@ -15,6 +15,10 @@ to studies, what will save everybody a lot of time and give higher control to st
 Studies, that select "visible by default", are now display on a public catalog page, see
 screenshot, and expose very little meta-data publicly (no public access to the data!).
 
+- Roadmap issue: Migration to version 20.0.0 of Keycloak (security update)
+
+- Minor fixes: examination list fix
+
 ## Release Notes v1.4.3, 2023-01-18
 - Fix for 4D MULTIGRE
 - Study detail: adds pseudonymization profile to study and displays it
