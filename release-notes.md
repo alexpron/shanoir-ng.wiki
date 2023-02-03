@@ -3,9 +3,17 @@
 
 ## Release Notes v1.4.4, 2023-02-07
 - Roadmap issue: [Access Request](https://github.com/fli-iam/shanoir-ng/issues/1073)
+
 Study admins have already received an information email on the subject.
+users can now be invited by email address to join
+studies in Shanoir. If studies are "visible by default" anonymous users or any other user already
+in Shanoir can ask an access to a study. Once the access request "accepted" users are directly added
+to studies, what will save everybody a lot of time and give higher control to study admins.
+
 - Roadmap issue: [FAIR - Find](https://github.com/fli-iam/shanoir-ng/issues/1363)
-Public catalog for studies, that select "Visible by default".
+
+Studies, that select "visible by default", are now display on a public catalog page, see
+screenshot, and expose very little meta-data publicly (no public access to the data!).
 
 ## Release Notes v1.4.3, 2023-01-18
 - Fix for 4D MULTIGRE
