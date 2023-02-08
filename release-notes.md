@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v1.4.4, 2023-02-07
+## Release Notes v1.5.0, 2023-02-08
 - Roadmap issue: [[NG-2021-16] Access Request](https://github.com/fli-iam/shanoir-ng/issues/1073)
 
 Study admins have already received an information email on the subject.
@@ -16,6 +16,8 @@ Studies, that select "visible by default", are now display on a public catalog p
 screenshot, and expose very little meta-data publicly (no public access to the data!).
 
 - Roadmap issue: Migration to version 20.0.0 of Keycloak (security update)
+
+- Performance optimization: studies + subjects lists
 
 - Minor fixes: examination list fix #1524
 
