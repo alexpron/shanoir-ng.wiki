@@ -4,7 +4,7 @@ while installing and using ShanoirUploader within the hospital environment.
 ***
 ## ShanoirUploader: start-up fails after login box, error with authentification
 
-In the su.log we find the following: "handshake_failure" during login,
+In the su.log we find the following: "handshake_failure" during login.
 
 **Solution:**
 Maybe ShUp has been started under Windows with double-click on the .jar file.
