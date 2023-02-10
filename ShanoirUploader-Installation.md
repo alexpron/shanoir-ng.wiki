@@ -34,8 +34,10 @@ Just copy the folder with the 3 files to any place on your machine, as examples:
 - MacOS: _**/Applications**_
 
 Depending on your operating system you can now run ShanoirUploader using either:
-- Windows: start-shup-**windows**-java.bat
+- Windows: start-shup-**windows**-java.bat (double-click on .bat)
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
+
+**ATTENTION: on Windows!!** do not click on JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, but on .BAT
 
 **Special**: for the OFSEP study and for users with Mac OSX or Linux, please use the command:
 
@@ -117,8 +119,10 @@ Copiez simplement le dossier contenant les 3 fichiers à n'importe quel endroit 
 - MacOS: _**/Applications**_
 
 En fonction de votre système d'exploitation, vous pouvez désormais exécuter ShanoirUploader en utilisant:
-- Windows: start-shup-**windows**-java.bat
+- Windows: start-shup-**windows**-java.bat (double-clique sur Windows)
 - MacOS/Linux: start-shup-**linux-mac**-java.sh
+
+**ATTENTION : sous Windows !!** ne cliquez pas sur JAR shanoir-uploader-6.0.3-jar-with-dependencies.jar, mais sur .BAT
 
 **Spécial**: pour l'étude OFSEP et pour les utilisateurs avec Mac OSX ou Linux, veuillez utiliser la commande:
 
