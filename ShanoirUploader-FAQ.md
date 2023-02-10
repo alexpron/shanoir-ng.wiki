@@ -2,6 +2,16 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: start-up fails after login box, error with authentification
+
+In the su.log we find the following: "handshake_failure" during login,
+
+**Solution:**
+Maybe ShUp has been started under Windows with double-click on the .jar file.
+**ALWAYS use the start-shup-windows-java.bat file!**
+
+
+***
 ## ShanoirUploader: query pacs works, but nothing happens after click on downloadOrCopy
 
 In the su.log we find the following:
