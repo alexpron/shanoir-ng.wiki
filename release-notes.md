@@ -1,6 +1,10 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.5.1, 2023-02-15
+- Fix for account extension request
+- Fix for Solr search date filtering
+
 ## Release Notes v1.5.0, 2023-02-08
 - Roadmap issue: [[NG-2021-16] Access Request](https://github.com/fli-iam/shanoir-ng/issues/1073)
 
