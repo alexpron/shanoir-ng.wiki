@@ -65,5 +65,5 @@ constructor(private titleService: Title) {
 # 5. More built-in improvements
 Angular 14 also includes support for the latest TypeScript 4.7 release and now targets ES2020 by default, which allows the CLI to ship smaller code without paring down features.
 
-4. Extended developer diagnostics
+# 6. Extended developer diagnostics
 **More warnings and errors in the template page from your IDE.**
