@@ -36,3 +36,34 @@ var contactForm = new FormGroup({
      contactNumber: new FormControl<number>(0, { nonNullable: false })
 });
 ```
+
+# 3. Page title in routes definition
+
+**It's possible to set the current page title in the routes definition instead of calling Title service.**
+
+The "title" is the title of the web page that appear in the browser tab or in the browser history   
+
+### Before
+```typescript
+constructor(private titleService: Title) {
+    titleService.setTitle('Shanoir Home Page');
+}
+```
+
+### After
+```typescript
+{
+    path: 'home',
+    component: HomeComponent,
+    title: 'Shanoir Home Page'
+},
+```
+# 4. Bind to protected component members
+
+**A Component member doesn't have to be `public` to be visible in the html template anymore, it can now be `protected`.***
+
+# 5. More built-in improvements
+Angular 14 also includes support for the latest TypeScript 4.7 release and now targets ES2020 by default, which allows the CLI to ship smaller code without paring down features.
+
+4. Extended developer diagnostics
+**More warnings and errors in the template page from your IDE.**
