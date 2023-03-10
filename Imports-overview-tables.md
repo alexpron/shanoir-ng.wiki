@@ -104,3 +104,14 @@ PACS<->ShServer: a direct network connection needs to exist between the PACS and
 
 The Bruker file import is a special case of the DICOM import, where a Bruker ZIP file is uploaded and converted
 into DICOM format. After the conversion the import is a normal 1. import.
+
+## Multiple examinations import
+It is possible to import multiple examinations for one subject in shanoir. This is possible by checking the checkbox at the beginning of the DICOM import.
+
+The archive has to be structures as follow:
+![image](https://user-images.githubusercontent.com/7604176/198588738-5b4d7eb3-7ba8-4719-82e6-b2af84e5fcd7.png)
+
+Examinations and subject are automatically created, using data from the dicom in itself.
+The fields to select are:
+- Study in which we import the data
+- Default study card that will be used during the import.
