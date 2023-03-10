@@ -24,17 +24,6 @@ hard removal of vital data for the data structure in Shanoir-NG.
 More details:
 * If the patientBirthDate is completely removed by pre-pseudonymization: 19000101 is used instead to assure an import.
 
-#### Multiple examinations import
-It is possible to import multiple examinations for one subject in shanoir. This is possible by checking the checkbox at the beginning of the DICOM import.
-
-The archive has to be structures as follow:
-![image](https://user-images.githubusercontent.com/7604176/198588738-5b4d7eb3-7ba8-4719-82e6-b2af84e5fcd7.png)
-
-Examinations and subject are automatically created, using data from the dicom in itself.
-The fields to select are:
-- Study in which we import the data
-- Default study card that will be used during the import.
-
 ## 2. Bruker (Micro MR), Preclinical Extension
 Dicomifier is used to convert from Bruker to DICOM, and after a standard MR DICOM import is performed,
 that allows to complete preclinical informations on the subjects and the examinations.
