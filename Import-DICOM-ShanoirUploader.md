@@ -49,3 +49,5 @@ DicomImporterBean -> initFromPreArchive (set objects on using ids, when PreImpor
 ContextualImportSupportBean -> contextualImportBean.processFullImportFromNetwork(); different if auto-import: dicomQueryBean.importFromPreArchive (false or true)
 ImportDatasetAction.importDicom (where the study card is applied)
 contextualImportBean.endfullAutomaticImportFromNetwork(); or changeUploadJobToManualImport(f);
+
+# ShanoirUploader - DICOM Mass import, using CSV file to query and retrieve from PACS
