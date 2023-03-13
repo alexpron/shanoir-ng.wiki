@@ -14,4 +14,4 @@ This page summarizes all documentation on ShanoirUploader.
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 * [Configure Proxy](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirTK-configure-proxy)
-* [Massive uppload from CSV] (https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
+* [Massive uppload from CSV](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
