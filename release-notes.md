@@ -1,6 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.5.2, 2023-03-15
+- optimize VIP integration
+- massiveDownloadByExamId added (front + back)
+- fixes on access requests (e.g. mail sending and mail content)
+- Dataset search (Solr): directly open OHIF-Viewer added
+- oneshot optimization + fix version of Angular docker image
+
 ## Release Notes v1.5.1, 2023-02-15
 - Fix for account extension request
 - Fix for Solr search date filtering
