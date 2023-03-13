@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v1.5.2, 2023-03-15
+- add subject name to single dataset download
 - optimize VIP integration
 - massiveDownloadByExamId added (front + back)
 - fixes on access requests (e.g. mail sending and mail content)
