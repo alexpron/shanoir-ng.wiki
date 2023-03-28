@@ -2,6 +2,18 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: query pacs does not work, su.log: not able to sort tree
+
+ERROR [org.shanoir.uploader.action.FindDicomActionListener] [392] **Not able to sort tree**
+java.lang.NullPointerException
+                at org.shanoir.uploader.action.FindDicomActionListener.sortTree(FindDicomActionListener.java:332)
+                at org.shanoir.uploader.action.FindDicomActionListener.actionPerformed(FindDicomActionListener.java:222)
+
+**Solution:** Some PACS, e.g. Telemis, do not support Patient Root Query, so the Study Root Query
+has to be used. This means: only query with studyDate (examDate) and/or studyDescription to solve
+the problem.
+
+***
 ## ShanoirUploader: start-up fails after login box, error with authentification
 
 In the su.log we find the following: "handshake_failure" during login.
