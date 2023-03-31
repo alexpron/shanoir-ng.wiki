@@ -1,6 +1,14 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes ?v1.7.0?, 2023-04-xx (upcoming, under preparation)
+- Quality control, v1 (retrospective data)
+- Downloads (all) direct streaming of result
+- New graphical interfaces: public catalog + home page + access requests
+- Study volume counter (for new imported data)
+- Bug fix: Solr selection tab: delete datasets from selection
+- Bug fix: for parallel acquisition technique
+
 ## Release Notes v1.6.2, 2023-03-30
 - add subject name to single dataset download
 - optimize VIP (Virtual Imaging Platform, CREATIS) integration
