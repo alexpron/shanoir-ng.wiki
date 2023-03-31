@@ -82,6 +82,10 @@ We assume that an ADMIN has every right (except editing datasets)
 |   STUDY CARDS    | Create            | ✗                                        | CAN_ADMINISTRATE                           |
 |                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
+|                  | View details      | ✔                                        | CAN_SEE_ALL                                |
+|   QUALITY CARDS  | Create            | ✗                                        | CAN_ADMINISTRATE                           |
+|                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           |
+|                  |                   |                                          |                                            |
 |     IMPORT       | Import            | CAN_IMPORT                               | CAN_IMPORT                                 |
 |                  |                   |                                          |                                            |
 |                  | View              | Only names                               | Only names                                 |
