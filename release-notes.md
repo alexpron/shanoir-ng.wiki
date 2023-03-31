@@ -3,7 +3,7 @@
 
 ## Release Notes v1.6.2, 2023-03-30
 - add subject name to single dataset download
-- optimize VIP integration
+- optimize VIP (Virtual Imaging Platform, CREATIS) integration
 - massiveDownloadByExamId added (front + back)
 - fixes on access requests (e.g. mail sending and mail content)
 - Dataset search (Solr): directly open OHIF-Viewer added
