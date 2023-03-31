@@ -1,12 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v1.5.2, 2023-03-15
+## Release Notes v1.6.2, 2023-03-30
 - add subject name to single dataset download
 - optimize VIP integration
 - massiveDownloadByExamId added (front + back)
 - fixes on access requests (e.g. mail sending and mail content)
 - Dataset search (Solr): directly open OHIF-Viewer added
+- 2 fixes for examDate missing in Search datasets (Solr) + wrong version of OHIF viewer
 - oneshot optimization + fix version of Angular docker image
 
 ## Release Notes v1.5.1, 2023-02-15
