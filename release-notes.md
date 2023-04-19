@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes ?v1.7.0?, 2023-04-xx (upcoming, under preparation)
+## Release Notes v1.7.0, 2023-04-19
 - Quality control, v1 (retrospective data)
 - Downloads (all) direct streaming of result
 - New graphical interfaces: public catalog + home page + access requests
