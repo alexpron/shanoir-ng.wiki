@@ -1,7 +1,11 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v1.7.0, 2023-04-19
+## Release Notes v1.6.4, 2023-04-26
+- Quality control fixes (https://github.com/fli-iam/shanoir-ng/pull/1654)
+
+
+## Release Notes v1.6.3, 2023-04-19
 - Quality control, v1 (retrospective data)
 - Downloads (all) direct streaming of result
 - New graphical interfaces: public catalog + home page + access requests
