@@ -41,7 +41,7 @@ Note : The Shanoir UI may check automatically some rights when selecting certain
 | CAN_SEE_ALL                    |   x    |   x    |   x    |
 | CAN_DOWNLOAD                   |   x    |   x    |   x    |
 | CAN_IMPORT                     |   x    |   x    |   x    |
-| CAN_ADMINISTRATE               |        |   x    |   x    |
+| CAN_ADMINISTRATE               |   x    |   x    |   x    |
 
 
 ## Synthesis table
