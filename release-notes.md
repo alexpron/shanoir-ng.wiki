@@ -3,7 +3,7 @@
 
 ## Release Notes v1.6.4, 2023-04-26
 - Quality control fixes (https://github.com/fli-iam/shanoir-ng/pull/1654)
-
+- Import summary logs back to work (https://github.com/fli-iam/shanoir-ng/pull/1677)
 
 ## Release Notes v1.6.3, 2023-04-19
 - Quality control, v1 (retrospective data)
