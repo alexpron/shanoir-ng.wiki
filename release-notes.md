@@ -10,6 +10,7 @@
 - Bug fix: white page issue (clean cache required) (https://github.com/fli-iam/shanoir-ng/issues/1678)
 - Bug fix: create acquisition equipment from import (https://github.com/fli-iam/shanoir-ng/issues/1625)
 - Bug fix: invite new user to study using userName
+- Some GUI optimizations
 
 ## Release Notes v1.6.3, 2023-04-19
 - Quality control, v1 (retrospective data)
