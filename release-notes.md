@@ -3,6 +3,7 @@
 
 ## Release Notes v1.6.4, 2023-05-09
 - Download datasets limit to 500 (https://github.com/fli-iam/shanoir-ng/pull/1661)
+- OFSEP: new statistics procedure (export)
 - Quality control fixes (https://github.com/fli-iam/shanoir-ng/pull/1654)
 - Import summary logs back to work (https://github.com/fli-iam/shanoir-ng/pull/1677)
 - Study volume counter: include extra file(s) size (on exams)
