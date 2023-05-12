@@ -11,7 +11,7 @@ it runs on Windows, MacOS and Linux.
 ## Requirements
 * You may require Administrator rights on your machine to do the installation.
 * ShanoirUploader 8.0.0 requires now **Java 17** installed.
-* ShanoirUploader 7.0.1 requires Java 11
+* ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date)
 * ShanoirUploader 6.0.0 requires Java 8
 * Until today the choice of the Java Runtime
 Environment (JRE) of one specific vendor did not make a difference. See here an example how to
@@ -101,7 +101,7 @@ il fonctionne sur Windows, MacOS et Linux.
 ## Prérequis
 * Vous pouvez avoir besoin des droits d'administrateur sur votre machine pour effectuer l'installation
 * ShanoirUploader 8.0.0 nécessite maintentant **Java 17** installé.
-* ShanoirUploader 7.0.1 nécessite Java 11
+* ShanoirUploader 7.0.1 nécessite Java 8 ou 11 (en fonction de date)
 * ShanoirUploader 6.0.0 nécessite Java 8
 * Jusqu'à aujourd'hui le choix du Java Runtime Environement (JRE) d'un fournisseur spécifique n'a pas fait de différence.
 Voir ici un exemple comment installer: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
