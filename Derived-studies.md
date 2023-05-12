@@ -23,6 +23,8 @@ In this new study, datasets originating from another study are displayed in anot
 # Technical specifications
 A derived study is just the same as a normal study.
 
-By linking datasets from another study, we also have to link subject, examination and dataset-acquisition. A table in database already exist for subject-study relation (== related-subjects) but we have to create the new tables 'related-examination', 'related-dataset-acquisition' and 'related-datasets'.
+By linking datasets from another study, we also have to link subject, examination and dataset-acquisition. A table in database already exist for subject-study relation (== related-subjects) but we have to create the new tables 'related-examination', 'related-dataset-acquisition' and 'related-datasets'. Those table contains a (derived) study id and item (dataset, examination, dataset-acquisition) id.
 
-In the derived study "Tree" tab, for each item of the tree, we look for existing studies with an id other than the derived study's id. If it exists, it means an item comes from the origin study.
+With those tables, we have all the data needed to reconstruct the tree
+
+Members of the derived study need to see the datasets in solr page. We have to adapt the solr request to also display datasets from derived studies.
