@@ -1,6 +1,9 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.6.5, 2023-05-23
+- fix import bug ("body" in coil in studycards)
+
 ## Release Notes v1.6.4, 2023-05-09
 - Download datasets limit to 500 (https://github.com/fli-iam/shanoir-ng/pull/1661)
 - New statistics procedure (export)
