@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v1.6.6, 2023-06-06
+- Open data: DataCatalog and Datasets for bioschema and Google Dataset Search, by Pierre-Henri (https://github.com/fli-iam/shanoir-ng/pull/1726)
 - Jobs menu: better import messages, by Youenn (https://github.com/fli-iam/shanoir-ng/pull/1727)
 - Server log messages: better import logs (reduced)
 - Fix for long center names, by Julien
