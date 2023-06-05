@@ -1,6 +1,12 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.6.6, 2023-06-06
+- Jobs menu: better import messages, by Youenn (https://github.com/fli-iam/shanoir-ng/pull/1727)
+- Server log messages: better import logs (reduced)
+- Fix for long center names, by Julien
+- Infrastructure: migration to Debian Bullseye (from Stretch), by Julien
+
 ## Release Notes v1.6.5, 2023-05-23
 - fix import bug ("body" in coil in studycards)
 
