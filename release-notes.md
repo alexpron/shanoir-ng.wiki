@@ -6,6 +6,8 @@
 - Jobs menu: better import messages, by Youenn (https://github.com/fli-iam/shanoir-ng/pull/1727)
 - Server log messages: better import logs (reduced)
 - Fix for long center names, by Julien
+- Fix for subject-prefix per center, by Pierre-Henri
+- Fix for multi-exam-zip import, by Jean-Come
 - Infrastructure: migration to Debian Bullseye (from Stretch), by Julien
 
 ## Release Notes v1.6.5, 2023-05-23
