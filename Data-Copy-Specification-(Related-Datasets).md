@@ -104,6 +104,7 @@ The old version of Shanoir had a "related dataset" functionality that was used t
 
 Pros +
 * no metadata duplication
+
 Cons -
 * seems very complicated to re-wright 
     * all the "get" and "getAll" services for those entities (examination, acquisition, dataset)
@@ -183,6 +184,7 @@ We could also fine tune the entity sharing with relation tables at every level (
 
 Pros +
 * no metadata duplication
+
 Cons -
 * seems very very complicated to re-wright 
 
