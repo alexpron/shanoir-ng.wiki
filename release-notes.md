@@ -1,6 +1,12 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.6.9, 2023-07-06
+- Hot fix of hot fix: make new datasets again downloadable
+
+## Release Notes v1.6.8, 2023-06-29
+- Hot fix: block some datasets within a time range from download/access
+
 ## Release Notes v1.6.7, 2023-06-08
 - Hot fix: edit study member and change rights
 
