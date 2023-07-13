@@ -6,7 +6,7 @@ This total corresponds to the sum of the following elements size :
 - DICOM files stored on PACS
 - NIfTI files stored on disk
 - Data user agreement stored on disk
-- Additional study files stored on disk
+- Additional study (protocol) files stored on disk
 - BIDS files stored on disk
 
 The size of the DICOM files is calculated on import and stored in the `datasets.dataset_expression` table.
