@@ -21,6 +21,9 @@ Find general user information and news on our website:
 * [Search specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 * [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
 
+### Study volume storage
+* [Volume storage specification](https://github.com/fli-iam/shanoir-ng/wiki/volume-storage)
+
 ### Subject tags
 * [Subject Tags specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
 * [Subject Tags tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
