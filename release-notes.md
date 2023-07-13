@@ -1,6 +1,10 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v1.6.10, 2023-07-xx (upcoming)
+- Fix for OFSEP: NPE with isSpectro on server
+- Imports (all) better error/ignore management + display in WebGUI
+
 ## Release Notes v1.6.9, 2023-07-06
 - Hot fix of hot fix: make new datasets again downloadable
 
