@@ -4,6 +4,7 @@
 ## Release Notes v1.6.10, 2023-07-xx (upcoming)
 - Fix for OFSEP: NPE with isSpectro on server
 - Imports (all) better error/ignore management + display in WebGUI
+- Quality control: final fixes, same for re-apply study cards
 
 ## Release Notes v1.6.9, 2023-07-06
 - Hot fix of hot fix: make new datasets again downloadable
