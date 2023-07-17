@@ -46,7 +46,7 @@ Note : The Shanoir UI may check automatically some rights when selecting certain
 
 ## Synthesis table
 
-We assume that an ADMIN has every right (except editing datasets)
+We assume that an ADMIN has every right
 
 |                  |                   |                   USER                   |                   EXPERT                   |
 |------------------|-------------------|------------------------------------------|--------------------------------------------|
@@ -57,6 +57,7 @@ We assume that an ADMIN has every right (except editing datasets)
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL                                |
 |     DATASET      | Download          | CAN_DOWNLOAD                             | CAN_DOWNLOAD                               |
 |   DATASET ACQ    | Create (ds acq)   | CAN_IMPORT                               | CAN_IMPORT                                 |
+|                  | Execute a pipeline| ✗                                        | CAN_ADMINISTRATE                           | 
 |                  | Edit / Delete     | ✗                                        | CAN_ADMINISTRATE                           | 
 |                  |                   |                                          |                                            |
 |                  | View details      | CAN_SEE_ALL                              | CAN_SEE_ALL or only names                  |
