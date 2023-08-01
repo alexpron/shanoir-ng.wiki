@@ -2,6 +2,24 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: new download not displayed in "Import tab", after click on downloadOrCopy
+
+ERROR [org.shanoir.dicom.importer.UploadJobManager] [82] javax.xml.bind.UnmarshalException
+ - with linked exception:
+[org.xml.sax.SAXParseException; systemId: file:/XXXX/.su_v7.0.1/workFolder/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_2023_xx_xx_xx_xx_xx_xxx/upload-job.xml; lineNumber: 1; columnNumber: 1; Fin pr\E9matur\E9e du fichier.]
+2023-07-25 14:48:00 ERROR [org.shanoir.uploader.action.init.StartupStateContext] [44] 
+java.lang.NullPointerException
+	at org.shanoir.uploader.nominativeData.CurrentNominativeDataController.processFolder(CurrentNominativeDataController.java:211)
+	at org.shanoir.uploader.nominativeData.CurrentNominativeDataController.processWorkFolder(CurrentNominativeDataController.java:192)
+	at org.shanoir.uploader.nominativeData.CurrentNominativeDataController.<init>(CurrentNominativeDataController.java:50)
+	at org.shanoir.uploader.action.init.ReadyState.load(ReadyState.java:45)
+	at org.shanoir.uploader.action.init.StartupStateContext.nextState(StartupStateContext.java:42)
+	at org.shanoir.uploader.action.init.PacsConfigurationState.load(PacsConfigurationState.java:36)
+
+**Solution:** Close and stop ShUp. Go in the file explorer (e.g. Windows explorer) into the workFolder, see above /XXXX/.su_v7.0.1/workFolder, and delete the folder with the error (xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_2023_xx_xx_xx_xx_xx_xxx). Or clean the entire workFolder to free more space.
+
+
+***
 ## ShanoirUploader: query pacs does not work, su.log: not able to sort tree
 
 ERROR [org.shanoir.uploader.action.FindDicomActionListener] [392] **Not able to sort tree**
