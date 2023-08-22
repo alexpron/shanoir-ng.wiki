@@ -13,5 +13,5 @@ This page summarizes all documentation on ShanoirUploader.
 * [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
-* [Dev Testing C-MOVE](https://github.com/fli-iam/shanoir-ng/wiki/dev-testing-c-move)
+* [Developer Testing C-MOVE](https://github.com/fli-iam/shanoir-ng/wiki/developer-testing-c-move)
 * [Massive upload from CSV](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
