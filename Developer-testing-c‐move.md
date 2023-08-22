@@ -1,5 +1,6 @@
 It can be challenging on the local dev environment to test the "download from PACS" feature.
-Here is how it works under Linux:
+Here is how it works under Linux. The challenge is, that when you call the c-move on the pacs,
+the pacs has to resolve to the localhost from within his docker container to the "outside" ShUp:
 - Start your local Shanoir server instance, either with "docker compose up -d" or the "bootstrap.sh"
 - The backup PACS/DICOM server of Shanoir server starts automatically, as one microservice: dcm4chee-arc
 - You can import a dataset using the web GUI of Shanoir with a DICOM-ZIP file, to import data into the PACS
