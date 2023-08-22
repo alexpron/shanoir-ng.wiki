@@ -15,5 +15,5 @@ Here is how it works under Linux:
 4) Set the new AE as "Accepted calling": select DCM4CHEE from the list and check the box
 - Click on apply to create the new AET
 
-- For ShanoirUploader: open the dicom_server.properties and change to local.dicom.server.host=172.17.0.1
+- For ShanoirUploader: open the dicom_server.properties and change to **local.dicom.server.host=172.17.0.1**
 - Now start ShUp: you should be able to query with c-find and c-move the dcm4chee-arc DICOM server, when clicking on downloadOrCopy
