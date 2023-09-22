@@ -39,6 +39,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Maintenance
 * [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
 * [Storage](https://github.com/fli-iam/shanoir-ng/wiki/storage)
+* [Import from PACS configuration](https://github.com/fli-iam/shanoir-ng/wiki/import-from-pacs-configuration)
 
 ## Developers (DEV)
 
