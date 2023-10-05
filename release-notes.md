@@ -6,6 +6,7 @@
 - Beta-version for test: mass processing and integration with VIP
 - Extension for ofsep-identification-pipeline value storage
 - Multi-exam import: optimizations and fixes
+- Storage volume: now as part of the list of studies, to have an overview
 - Search extension (Solr): now filter by equipment and subject type
 - WebGUI: re-introduction of measurement units
 - WebGUI: imports (all) better error/ignore management + display
