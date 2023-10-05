@@ -4,9 +4,16 @@
 ## Release Notes v1.7.0, 2023-10-17
 - Migration to Spring Boot 3 and Java 17 (before 2 and Java 11)
 - Beta-version for test: mass processing and integration with VIP
+- Extension for ofsep-identification-pipeline value storage
 - Multi-exam import: optimizations and fixes
+- Search extension (Solr): now filter by equipment and subject type
+- WebGUI: re-introduction of measurement units
+- WebGUI: imports (all) better error/ignore management + display
+- BIDS-tree generation: fix for wrong subject prefix in dataset file names
 - Fix for OFSEP: NPE with isSpectro on server
-- Imports (all) better error/ignore management + display in WebGUI
+- Fix for EEG import
+- Fixes for quality cards
+- ShanoirUploader: big refactoring to share code with MS import + migration to dcm4che3 (before 2)
 
 ## Release Notes v1.6.9, 2023-07-06
 - Hot fix of hot fix: make new datasets again downloadable
