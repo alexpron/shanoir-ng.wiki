@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v1.7.0, 2023-10-17
-- Migration to Spring Boot 3
+- Migration to Spring Boot 3 and Java 17 (before 2 and Java 11)
 - Beta version for test: mass processing and integration with VIP
 - Multi-exam import: optimizations and fixes
 - Fix for OFSEP: NPE with isSpectro on server
