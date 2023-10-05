@@ -14,6 +14,7 @@
 - Fix for OFSEP: NPE with isSpectro on server
 - Fix for EEG import
 - Fixes for quality cards
+- Fixes for preclinical subject management
 - ShanoirUploader: big refactoring to share code with MS import + migration to dcm4che3 (before 2)
 
 ## Release Notes v1.6.9, 2023-07-06
