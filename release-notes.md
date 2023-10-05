@@ -1,10 +1,12 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v1.6.10, 2023-07-xx (upcoming)
+## Release Notes v1.7.0, 2023-10-17
+- Migration to Spring Boot 3
+- Beta version for test: mass processing and integration with VIP
+- Multi-exam import: optimizations and fixes
 - Fix for OFSEP: NPE with isSpectro on server
 - Imports (all) better error/ignore management + display in WebGUI
-- Quality control: final fixes, same for re-apply study cards
 
 ## Release Notes v1.6.9, 2023-07-06
 - Hot fix of hot fix: make new datasets again downloadable
