@@ -66,6 +66,8 @@ Please enter your proxy properties and click on save.
 Profile OFSEP: https://shanoir-ofsep.irisa.fr
 Profile Neurinfo: https://shanoir.irisa.fr
 
+We can configure a default profile to use every time by adding e.g. "profile=Neurinfo" to _basic.properties_.
+
 ## Shanoir Server
 <img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-4-EN.png" width="320">
 
@@ -151,6 +153,8 @@ Veuillez entrer vos propriétés de proxy et cliquez sur enregistrer.
 
 Profile OFSEP: https://shanoir-ofsep.irisa.fr
 Profile Neurinfo: https://shanoir.irisa.fr
+
+Nous pouvons configurer un profil par défaut à utiliser à chaque fois en ajoutant par ex. "profile=Neurinfo" vers _basic.properties_.
 
 ## Shanoir Server
 <img src="https://github.com/fli-iam/shanoir-ng/blob/develop/docs/ShanoirUploader/ShUp-Install-4-FR.png" width="320">
