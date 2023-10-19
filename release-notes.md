@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v1.7.0, 2023-10-10
+## Release Notes v2.0.0, 2023-10-10
 - Migration to Spring Boot 3 and Java 17 (before 2 and Java 11)
 - Beta-version for test: mass processing and integration with VIP
 - Extension for ofsep-identification-pipeline value storage
