@@ -1,6 +1,14 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.0.1, 2023-10-24 (upcoming)
+- Chrome browser: mass downloads via web GUI
+- Fix for import-from-pacs with multiple DICOM studies
+- import-from-pacs: performance optimization with query pacs
+- Data user agreement (DUA): fixes and optimizations
+- Refactor ShanoirUploader finished: now common code with MS Import
+and migrated to dcm4che3 library, imports from files and pacs working again
+
 ## Release Notes v2.0.0, 2023-10-10
 - Migration to Spring Boot 3 and Java 17 (before 2 and Java 11)
 - Beta-version for test: mass processing and integration with VIP
