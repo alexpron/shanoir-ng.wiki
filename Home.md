@@ -82,6 +82,7 @@ What do I have to do to install Shanoir-NG on a new server?
 
 ### Imports and exports
 * [Imports overview](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
+* [Imports architecture](https://github.com/fli-iam/shanoir-ng/wiki/Imports-architecture)
 * [Import DICOM Process Steps](https://github.com/fli-iam/shanoir-ng/wiki/DICOM-Import-Process-Steps)
 * [Import DICOM ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/Import-DICOM-ShanoirUploader)
 * [Mass Import ShanoirUploader](https://github.com/fli-iam/shanoir-ng/wiki/%5BSpecification---Shanoir-Uploader%5D-Mass-import-from-a-folder)
