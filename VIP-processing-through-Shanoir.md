@@ -1,51 +1,51 @@
 # Virtual Imaging Platform  (VIP)
 VIP (https://vip.creatis.insa-lyon.fr/) is a web portal for medical imaging applications. It allows access to scientific applications as a service, as well as distributed computing resources available in the biomed virtual organization of the EGI e-infrastructure.
 
-# Interface with Shanoir
-Shanoir allow an authenticated user to start executions on VIP platform
+Shanoir allow an authenticated user to process datasets on VIP platform pipelines.
 
-# Operation
+# How to
 ## Prerequisite
 To access VIP pipelines and start execution from Shanoir, the authenticated user must have previously created an account on the VIP platform.
 
-This user must have the **same email address than the Shanoir account**, so that the 2 account can be linked between the two application.
+This user must have the **same email address than the Shanoir account**, so that the two accounts can be linked between the two applications.
 
 To create an account on VIP, see https://vip.creatis.insa-lyon.fr/sign-up.html.
 
 ## Selecting dataset(s) to process
 
-Dataset to process through VIP pipeline are **selected through the _Dataset search (Solr)_ view**.
+Datasets to process through VIP pipeline are **selected through the _Dataset search (Solr)_ view**.
 
-Once the selection made, click the `Run a process` button. The user must have **admin rights on all the selected datasets**.
+Once the selection made, click the `Run a process` button. Users must have **admin rights on all the selected datasets**.
 
 > ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/634e261e-6ea4-42cc-823f-14515f6a623d)
 
 ## Choosing a pipeline
 
-The user can then select one of the VIP pipelines he has access to. Click Run this pipeline` button to configure the pipeline execution.
+Users can then select one of the VIP pipelines he has access to. They click `Run this pipeline` button to configure the pipeline execution.
 
 ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/721b1470-68fe-4304-acb3-c2ce3493a415)
 
 ## Configuring execution
 
 - `Execution name` is filled by default but can me modified by the user
-- `Group by`
-- `Dataset export format`
+- `Group by` 
+- `Dataset export format` allow users to select the format (NIfTI or DICOM) of the . This parameter is to be chosen depending 
 
 Other fields are execution parameters, specific to the chosen pipeline.
 
 `infile` type fields correspond to the selected datasets. User can alter their selection by using regular expressions in these fields.
 
-
 > ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/1f022821-27fc-4d82-b829-81ccc208ac1f)
 
-Once the execution started (after a few seconds), the user is redirected to the _Details on dataset processing_ view.
+Once the execution started (after a few seconds), users are redirected to the _Details on dataset processing_ view.
 
 ## Following execution
 
-The user can follow the state of the execution through the _Jobs_ view.
+Users can follow the state of the execution through the _Jobs_ view.
 
-In the _Details on dataset processing_ view, he can check the status of the execution, and download some logs from VIP.
+> ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/18f55ab0-dd60-45f7-bf44-a349199077e5)
+
+In the _Details on dataset processing_ view, they can check the status of the execution, and download some logs from VIP.
 
 > ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/0351a496-57e8-4e49-a1ae-bd0de54b9682)
 
