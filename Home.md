@@ -32,7 +32,7 @@ Find general user information and news on our website:
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### VIP processing
-* [Virtual Imaging Platform processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/vip-processing)
+* [Virtual Imaging Platform processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/Virtual-Imaging-Platform-processing-through-Shanoir)
 
 ## Operations (OPS): installation, updates and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
