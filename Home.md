@@ -22,7 +22,7 @@ Find general user information and news on our website:
 * [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
 
 ### Study storage volume
-* [Storage volume specification](https://github.com/fli-iam/shanoir-ng/wiki/storage-volume)
+* [Storage volume specification](https://github.com/fli-iam/shanoir-ng/wiki/Study-storage-volume)
 
 ### Subject tags
 * [Subject Tags specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
@@ -30,7 +30,6 @@ Find general user information and news on our website:
 
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
-
 
 ### VIP processing
 * [Virtual Imaging Platform processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/vip-processing)
