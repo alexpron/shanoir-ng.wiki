@@ -7,6 +7,7 @@ Shanoir allow an authenticated user to start executions on VIP platform
 # Operation
 ## Prerequisite
 To access VIP pipelines and start execution from Shanoir, the authenticated user must have previously created an account on the VIP platform.
+
 This user must have the **same email address than the Shanoir account**, so that the 2 account can be linked between the two application.
 
 To create an account on VIP, see https://vip.creatis.insa-lyon.fr/sign-up.html.
