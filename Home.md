@@ -21,8 +21,8 @@ Find general user information and news on our website:
 * [Search specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
 * [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
 
-### Study volume storage
-* [Volume storage specification](https://github.com/fli-iam/shanoir-ng/wiki/volume-storage)
+### Study storage volume
+* [Storage volume specification](https://github.com/fli-iam/shanoir-ng/wiki/volume-storage)
 
 ### Subject tags
 * [Subject Tags specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
@@ -30,6 +30,10 @@ Find general user information and news on our website:
 
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
+
+
+### VIP processing
+* [Virtual Imaging Platform processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/vip-processing)
 
 ## Operations (OPS): installation, updates and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
