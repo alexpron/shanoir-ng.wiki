@@ -22,7 +22,7 @@ Find general user information and news on our website:
 * [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
 
 ### Study storage volume
-* [Storage volume specification](https://github.com/fli-iam/shanoir-ng/wiki/volume-storage)
+* [Storage volume specification](https://github.com/fli-iam/shanoir-ng/wiki/storage-volume)
 
 ### Subject tags
 * [Subject Tags specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
