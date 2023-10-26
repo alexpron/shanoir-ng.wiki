@@ -1,7 +1,7 @@
 # Virtual Imaging Platform  (VIP)
 VIP (https://vip.creatis.insa-lyon.fr/) is a web portal for medical imaging applications. It allows access to scientific applications as a service, as well as distributed computing resources available in the biomed virtual organization of the EGI e-infrastructure.
 
-Shanoir allow an authenticated user to process datasets on VIP platform pipelines.
+Shanoir allow an authenticated user to process datasets on VIP platform pipelines. The resulting data is reintegrated into Shanoir as _processed datasets_.
 
 # How to
 ## Prerequisite
