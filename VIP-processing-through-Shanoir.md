@@ -28,8 +28,8 @@ Users can then select one of the VIP pipelines he has access to. They click `Run
 ## Configuring execution
 
 - `Execution name` is filled by default but can me modified by the user
-- `Group by` 
-- `Dataset export format` allow users to select the format (NIfTI or DICOM) of the . This parameter is to be chosen depending 
+- `Group by` allow users to define the level of dataset files grouping (by dataset, acquisition, examination) expected by the VIP pipeline.
+- `Dataset export format` allow users to select the dataset export format (NIfTI or DICOM) expected by the VIP pipeline.
 
 Other fields are execution parameters, specific to the chosen pipeline.
 
@@ -48,7 +48,6 @@ Users can follow the state of the execution through the _Jobs_ view.
 In the _Details on dataset processing_ view, they can check the status of the execution, and download some logs from VIP.
 
 > ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/0351a496-57e8-4e49-a1ae-bd0de54b9682)
-
 
 ## Accessing results
 
