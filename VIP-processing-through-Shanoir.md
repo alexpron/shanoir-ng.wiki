@@ -64,3 +64,10 @@ The processed dataset contains the raw results archive of the VIP execution, tha
 > ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/8eddd7ef-bd78-4930-b6a8-abf110399eed)
 
 Some pipelines (e.g. `ofsep_sequence_identification`) can trigger specifically developed post-processing.
+
+# Video demo
+
+https://github.com/fli-iam/shanoir-ng/assets/59697998/f5af13e2-62d2-4470-bafa-1763589c7a30
+
+
+
