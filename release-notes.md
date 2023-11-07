@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.0.1, 2023-10-31 (upcoming)
+## Release Notes v2.0.1, 2023-11-07
 - Chrome browser: mass downloads via web GUI + change on Firefox usage
 - Fix for import-from-pacs with multiple DICOM studies
 - import-from-pacs: performance optimization with query pacs
@@ -9,6 +9,7 @@
 - Refactor ShanoirUploader finished: now common code with MS Import
 and migrated to dcm4che3 library, imports from files and pacs working again
 - Performance optimization: getAllSubjects from study details
+- Infrastructure: migration to Debian Bookworm
 
 ## Release Notes v2.0.0, 2023-10-10
 - Migration to Spring Boot 3 and Java 17 (before 2 and Java 11)
