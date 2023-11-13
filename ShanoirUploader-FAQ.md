@@ -2,6 +2,11 @@ This page summarizes known issues/questions and solutions
 while installing and using ShanoirUploader within the hospital environment.
 
 ***
+## ShanoirUploader: better see all logs for DEBUG
+
+Replace javaw.exe with java.exe in .bat/.sh file, when you start ShUp. All logs will come to the console.
+
+***
 ## ShanoirUploader: new download not displayed in "Import tab", after click on downloadOrCopy
 
 ERROR [org.shanoir.dicom.importer.UploadJobManager] [82] javax.xml.bind.UnmarshalException
