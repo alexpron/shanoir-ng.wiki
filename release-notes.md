@@ -2,8 +2,10 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.0.2, 2023-11-28 (upcoming)
-- Bug fix: multi-frame download issue (via DICOMWeb-REST link)
+- Big refactoring on VIP-related operations
 - Bug fix: some wrong exam dates in Solr search (correct format now)
+- Bug fix: multi-frame download issue (via DICOMWeb-REST link)
+- Bug fix: Fix some small issues on dataset view
 - Auto-create release-version-tagged docker images per microservice (Kubernetes prepa)
 
 ## Release Notes v2.0.1, 2023-11-07
