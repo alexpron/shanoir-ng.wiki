@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.0.2, 2023-11-23
-- Bug fix: all DICOMs download issue
+- Bug fix: all DICOMs download issue (multi-part header in files)
 - Bug fix: Solr search: acquisition equipment errors
 - Big refactoring on VIP-related operations
 - Bug fix: some wrong exam dates in Solr search (correct format now)
