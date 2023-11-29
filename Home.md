@@ -32,6 +32,7 @@ Find general user information and news on our website:
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### Virtual Imaging Platform (VIP)
+* [Configuring connection with a VIP instance](https://github.com/fli-iam/shanoir-ng/wiki/configuring-vip-connection)
 * [VIP processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/VIP-processing-through-Shanoir)
 
 ## Operations (OPS): installation, updates and maintenance (administration)
