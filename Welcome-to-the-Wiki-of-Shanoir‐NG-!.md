@@ -2,11 +2,11 @@
 - From this Wiki all additional informations will be linked.
 - Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
 
-## Users
-Find general user information and news on our website:
+Find general information and news on our website:
 * [Project Shanoir](https://project.inria.fr/shanoir/)
 * [News](https://project.inria.fr/shanoir/news/)
 
+## Users
 ### User tutorial
 * [User tutorial (linked on home page of Shanoir-NG Web-GUI)](https://docs.google.com/document/d/1kfsYJXxm3Ts0_qxCxDIPeSdwZnvjh2qhzb9jQbpobt4/edit#)
 
