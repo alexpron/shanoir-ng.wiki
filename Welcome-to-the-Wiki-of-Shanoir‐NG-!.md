@@ -8,7 +8,7 @@ Find general information and news on our website:
 
 ## Users
 ### User tutorial
-* [User tutorial (linked on home page of Shanoir-NG Web-GUI)](https://docs.google.com/document/d/1kfsYJXxm3Ts0_qxCxDIPeSdwZnvjh2qhzb9jQbpobt4/edit#)
+* [User tutorial](https://docs.google.com/document/d/1kfsYJXxm3Ts0_qxCxDIPeSdwZnvjh2qhzb9jQbpobt4/edit#) (linked on home page of Shanoir-NG Web-GUI)
 
 ### Roles and rights
 * [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
@@ -20,11 +20,11 @@ Find general information and news on our website:
 * [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
 
 ### Study storage volume
-* [Storage volume specification](https://github.com/fli-iam/shanoir-ng/wiki/Study-storage-volume)
+* [Specifications](https://github.com/fli-iam/shanoir-ng/wiki/Study-storage-volume)
 
 ### Subject tags
-* [Subject Tags specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
-* [Subject Tags tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
+* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
+* [Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
 
 ### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
