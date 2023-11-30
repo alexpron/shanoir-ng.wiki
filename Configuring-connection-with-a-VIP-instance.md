@@ -16,19 +16,19 @@ See [docker compose documentation](https://docs.docker.com/compose/environment-v
 
 ## $VIP_URL_HOST
 
-This environment variable must be set for `nginx` and `datasets` containers.
+This environment variable must be set for `nginx` and `datasets` containers. It is used to set up VIP API address in Shanoir frontend and backend.
 
 Value must be the hostname (or IP address) of the public VIP domain (e.g. `vip.creatis.insa-lyon.fr`).
 
 ## $VIP_URL_SCHEME
 
-This environment variable must be set for `nginx` and `datasets` containers.
+This environment variable must be set for `nginx` and `datasets` containers. It is used to set up VIP API address in Shanoir frontend and backend.
 
 Value must be the VIP URL scheme, i.e. `https` or `http`.
 
 ## $VIP_CLIENT_EMAIL
 
-This environment variable must be set for `users` container.
+This environment variable must be set for `users` container. It is used to authenticate Shanoir backend on VIP API, in order to monitor execution(s) status.
 
 Value must be the email address under which the `service-account` technical user is registered in VIP (e.g. `nobody@inria.fr`). This does not necessarily have to be a real one.
 
