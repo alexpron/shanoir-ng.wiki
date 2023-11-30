@@ -16,6 +16,8 @@ In order to copy datasets from a study to another, there are a few rules:
 
 The copy is creating new examinations, dataset acquisitions and datasets. If you want to delete a dataset, you must make sure no copy exist or a warning will be displayed. The same goes for examinations and dataset acquisitions.
 
+If you select a processed dataset, it won't be copied but it won't throw an error either.
+
 # Usage
 Create a new study, let's call it 'DestinationStudy'.
 Go to solr, filter and select the datasets that you want to copy, then click on the "copy to study" button
