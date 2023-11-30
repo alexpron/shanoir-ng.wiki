@@ -34,6 +34,9 @@ Find general information and news on our website:
 ### Virtual Imaging Platform (VIP)
 * [VIP processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/VIP-processing-through-Shanoir)
 
+### Derived studies
+* [Copy of datasets](https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)
+
 ## Operations (OPS): installation, updates and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
@@ -46,9 +49,6 @@ What do I have to do to install Shanoir-NG on a new server?
 
 ### Virtual Imaging Platform (VIP)
 * [Configuring connection with a VIP instance](Configuring-connection-with-a-VIP-instance)
-
-### Derived studies
-* [Copy of datasets] (https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)
 
 ## Developers (DEV)
 
