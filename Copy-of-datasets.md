@@ -18,9 +18,12 @@ The copy is creating new examinations, dataset acquisitions and datasets. If you
 # Usage
 Create a new study, let's call it 'DestinationStudy'.
 Go to solr, filter and select the datasets that you want to copy, then click on the "copy to study" button
+
 ![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/04a66283-847a-4567-9992-c82605816af9)
 
+
 A dialog opens and asks you to select the study you want to copy those datasets in. Let's select 'DestinationStudy'.
+
 ![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/94730f68-5f56-4a68-b8bd-4e266ee75f5b)
 
 Click "Copy" to start the copy. A new task will appear in the "Job" page, and once the progress hits 100%, the copy is done.
