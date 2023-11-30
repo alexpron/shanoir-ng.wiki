@@ -9,19 +9,19 @@ When starting Shanoir through docker-compose on your local machine, these variab
 
 See https://docs.docker.com/compose/environment-variables/set-environment-variables/ for more options.
 
-## VIP_URL_HOST
+## $VIP_URL_HOST
 
 This environment variable must be set for `nginx` and `datasets` containers.
 
 Value must be the hostname of the public VIP domaine (e.g. `vip.creatis.insa-lyon.fr`)
 
-## VIP_URL_SCHEME
+## $VIP_URL_SCHEME
 
 This environment variable must be set for `nginx` and `datasets` containers.
 
 Value must be `https` or `http`.
 
-## VIP_CLIENT_EMAIL
+## $VIP_CLIENT_EMAIL
 
 This environment variable must be set for `users`.
 
