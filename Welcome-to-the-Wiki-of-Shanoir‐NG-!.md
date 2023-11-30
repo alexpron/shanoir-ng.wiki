@@ -30,7 +30,6 @@ Find general information and news on our website:
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### Virtual Imaging Platform (VIP)
-* [Configuring connection with a VIP instance](Configuring-connection-with-a-VIP-instance)
 * [VIP processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/VIP-processing-through-Shanoir)
 
 ## Operations (OPS): installation, updates and maintenance (administration)
@@ -42,6 +41,9 @@ What do I have to do to install Shanoir-NG on a new server?
 * [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
 * [Storage](https://github.com/fli-iam/shanoir-ng/wiki/storage)
 * [Import from PACS configuration](https://github.com/fli-iam/shanoir-ng/wiki/import-from-pacs-configuration)
+
+### Virtual Imaging Platform (VIP)
+* [Configuring connection with a VIP instance](Configuring-connection-with-a-VIP-instance)
 
 ## Developers (DEV)
 
