@@ -3,6 +3,7 @@
 - VIP must have been configured to allow interactions with Shanoir API and Keycloak server
   - Shanoir **API public URL** is needed for downloading input and uploading output
   - Shanoir **keycloak server public URL** is needed to authenticate end- and technical users
+  - `shanoir-ng-front ` must be configured as realm on VIP keycloak 
 - The Shanoir end-user that will launch execution on VIP must have an account with the same email address on VIP 
 - The `service-account` technical client must have an account with the same email address on VIP (see $VIP_CLIENT_EMAIL below)
 
