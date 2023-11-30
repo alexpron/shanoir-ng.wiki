@@ -28,7 +28,7 @@ Value must be the VIP URL scheme, i.e. `https` or `http`.
 
 ## $VIP_CLIENT_EMAIL
 
-This environment variable must be set for `users`.
+This environment variable must be set for `users` container.
 
 Value must be the email address under which the `service-account` technical user is registered in VIP (e.g. `nobody@inria.fr`). This does not necessarily have to be a real one.
 
