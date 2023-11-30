@@ -1,3 +1,5 @@
+# Welcome to the Wiki of Shanoir‐NG !
+
 - The Shanoir-NG Wiki is the first source of information.
 - From this Wiki all additional informations will be linked.
 - Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
