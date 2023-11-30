@@ -1,7 +1,12 @@
 # Prerequisite
 
+- VIP must have been configured to allow connection with Shanoir
+  - Shanoir API (needed for downloading input and uploading output)
+  - Shanoir keycloak (needed to authenticate end- and technical users)
+- The Shanoir end-user that will launch execution on VIP must have an account with the same email address on VIP 
+- The `service-account` technical client must have an account with the same email address on VIP (see $VIP_CLIENT_EMAIL below)
 
-# Configuration
+# Shanoir configuration
 
 The following environment variables must be set to configure the connection to VIP API by Shanoir frontend and backend.
 
@@ -25,4 +30,12 @@ Value must be the VIP URL scheme, i.e. `https` or `http`.
 
 This environment variable must be set for `users`.
 
-Value must be the email address under which the `service-account` technical user is registered in VIP (e.g. `nobody@inria.fr`)
+Value must be the email address under which the `service-account` technical user is registered in VIP (e.g. `nobody@inria.fr`).
+
+# Additional documentation
+
+## VIP API
+https://app.swaggerhub.com/apis/CARMIN/carmin-common_api_for_research_medical_imaging_network/0.3.1
+
+## Boutiques task description format
+https://github.com/boutiques/boutiques/tree/master/boutiques/schema
