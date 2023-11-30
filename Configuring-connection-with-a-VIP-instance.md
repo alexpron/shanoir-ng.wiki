@@ -1,8 +1,8 @@
 # Prerequisite
 
-- VIP must have been configured to allow connection with Shanoir
-  - Shanoir API (needed for downloading input and uploading output)
-  - Shanoir keycloak (needed to authenticate end- and technical users)
+- VIP must have been configured to allow interactctions with Shanoir
+  - Shanoir API URL (needed for downloading input and uploading output)
+  - Shanoir keycloak URL (needed to authenticate end- and technical users)
 - The Shanoir end-user that will launch execution on VIP must have an account with the same email address on VIP 
 - The `service-account` technical client must have an account with the same email address on VIP (see $VIP_CLIENT_EMAIL below)
 
