@@ -28,3 +28,7 @@ A dialog opens and asks you to select the study you want to copy those datasets 
 ![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/94730f68-5f56-4a68-b8bd-4e266ee75f5b)
 
 Click "Copy" to start the copy. A new task will appear in the "Job" page, and once the progress hits 100%, the copy is done.
+You can compare both studies and see how similare they are
+
+![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/5c3a277e-2ede-4aed-a703-aa2a8a4d2ade)
+
