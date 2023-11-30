@@ -1,5 +1,6 @@
 # Description
 The copy of datasets is a new feature that allow a user to duplicate dataset from a study to another. This can be used to share a subpart of a study to anyone instead of giving full access to all the data to someone.
+Datasets are not duplicated in PACS.
 
 In order to keep the study's tree similar, the copy of datasets will also keep the examination, dataset acquisitions, centers and subjects linked to the selected datasets.
 
