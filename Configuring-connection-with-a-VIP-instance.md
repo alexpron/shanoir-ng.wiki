@@ -12,7 +12,7 @@ The following environment variables must be set to configure the connection to V
 
 When starting Shanoir through docker-compose on your local machine, these variables can be set in the `.env` file.
 
-See https://docs.docker.com/compose/environment-variables/set-environment-variables/ for more options.
+See [docker-compose documentation](https://docs.docker.com/compose/environment-variables/set-environment-variables/) for more options.
 
 ## $VIP_URL_HOST
 
