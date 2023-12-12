@@ -28,7 +28,7 @@ Find general information and news on our website:
 * [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
 * [Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
 
-### ShanoirUploader (includes ShanoirToolKit/ShanoirTK since Shanoir-NG introduction)
+### ShanoirUploader
 * [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
 
 ### Virtual Imaging Platform (VIP)
