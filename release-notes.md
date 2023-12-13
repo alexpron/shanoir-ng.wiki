@@ -6,6 +6,7 @@
 - VIP integration: execMonitoring and more...
 - Keycloak logs to named volume
 - ShUp: rememberProfile flag added
+- [CI]: auto-generated tagged docker-images
 
 ## Release Notes v2.0.2, 2023-11-23
 - Bug fix: all DICOMs download issue (multi-part header in files)
