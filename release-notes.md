@@ -4,6 +4,8 @@
 ## Release Notes v2.0.3, 2023-12-14? (upcoming)
 - Quality control/cards: pre-final version
 - VIP integration: execMonitoring and more...
+- Keycloak logs to named volume
+- ShUp: rememberProfile flag added
 
 ## Release Notes v2.0.2, 2023-11-23
 - Bug fix: all DICOMs download issue (multi-part header in files)
