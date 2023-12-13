@@ -1,6 +1,10 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.0.3, 2023-12-14? (upcoming)
+- Quality control/cards: pre-final version
+- VIP integration: execMonitoring and more...
+
 ## Release Notes v2.0.2, 2023-11-23
 - Bug fix: all DICOMs download issue (multi-part header in files)
 - Bug fix: Solr search: acquisition equipment errors
