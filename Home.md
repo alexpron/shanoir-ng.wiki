@@ -59,15 +59,11 @@ What do I have to do to install Shanoir-NG on a new server?
 
 ### Shanoir-NG-REST-API
 * [REST-Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/REST-Tutorial)
-* [MS Studies Swagger viewer](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui/index.html)
-   * [MS Studies OpenAPI JSON](https://shanoir.irisa.fr/shanoir-ng/studies/api-docs) to type in viewer "Explore" field
-* [MS Import Swagger viewer](https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui/index.html)
-   * [MS Import OpenAPI JSON](https://shanoir.irisa.fr/shanoir-ng/import/api-docs) to type in viewer "Explore" field
-* [MS Datasets Swagger viewer](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui/index.html)
-   * [MS Studies OpenAPI JSON](https://shanoir.irisa.fr/shanoir-ng/datasets/api-docs) to type in viewer "Explore" field
-* [MS Datasets Details](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-Rest-API)
-* [MS Preclinical Swagger viewer](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui/index.html)
-   * [MS Studies OpenAPI JSON](https://shanoir.irisa.fr/shanoir-ng/preclinical/api-docs) to type in viewer "Explore" field
+* [MS Studies Swagger doc](https://shanoir.irisa.fr/shanoir-ng/studies/swagger-ui/index.html)
+* [MS Import Swagger doc](https://shanoir.irisa.fr/shanoir-ng/import/swagger-ui/index.html)
+* [MS Datasets Swagger doc](https://shanoir.irisa.fr/shanoir-ng/datasets/swagger-ui/index.html)
+   * [MS Datasets Details](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-Rest-API)
+* [MS Preclinical Swagger doc](https://shanoir.irisa.fr/shanoir-ng/preclinical/swagger-ui/index.html)
 
 ### DICOMWeb-REST-API
 * [DICOMWeb](https://github.com/fli-iam/shanoir-ng/wiki/DICOMWeb)
