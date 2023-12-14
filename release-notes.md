@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.0.3, 2023-12-14? (upcoming)
+## Release Notes v2.0.3, 2023-12-14
 - Quality control/cards: pre-final version
 - VIP integration: execMonitoring and more...
 - Keycloak logs to named volume
