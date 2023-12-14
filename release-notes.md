@@ -6,6 +6,7 @@
 - VIP integration: execMonitoring and more...
 - Keycloak logs to named volume
 - ShUp: rememberProfile flag added
+- BIDS import : [NIRS modality](https://bids-specification.readthedocs.io/en/stable/modality-specific-files/near-infrared-spectroscopy.html) now implemented
 - [CI]: auto-generated tagged docker-images
 
 ## Release Notes v2.0.2, 2023-11-23
