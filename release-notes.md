@@ -1,6 +1,15 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.0.6, 2024-01-xx (upcoming)
+- Statistics export: extended with dataset file size
+
+## Release Notes v2.0.5, 2023-12-19
+- Shanoir hotfix missing sop uid
+
+## Release Notes v2.0.4, 2023-12-19
+- Hotfix for processing
+
 ## Release Notes v2.0.3, 2023-12-14
 - Quality control/cards: pre-final version
 - VIP integration: execMonitoring and more...
