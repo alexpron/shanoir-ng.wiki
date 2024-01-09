@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.0.6, 2024-01-xx (upcoming)
+- Download: duplicate dataset_files, avoid huge logs
 - Statistics export: extended with dataset file size
 
 ## Release Notes v2.0.5, 2023-12-19
