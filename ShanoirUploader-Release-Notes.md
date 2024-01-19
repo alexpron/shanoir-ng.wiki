@@ -5,6 +5,7 @@
 - Upload performance optimization added
 - Study card filter field + error message added
 - Fixes on DICOM query/retrieve (e.g. on StudyRootLevel)
+- Wildcard introduced back into DICOM Q/R
 
 # v7.0.1 - 2021-10
 (shanoir-uploader-v7.0.1_2021_10.zip)
