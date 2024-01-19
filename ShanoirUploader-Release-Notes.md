@@ -1,9 +1,10 @@
-# v8.0.0 - 2023-05
+# v8.0.0 - 2024-01
 (shanoir-uploader-8.0.0.zip)
 - Now based on Java 17, migration of packages and libraries done
 - Device serial number better used to pre-select study cards
 - Upload performance optimization added
 - Study card filter field + error message added
+- Fixes on DICOM query/retrieve (e.g. on StudyRootLevel)
 
 # v7.0.1 - 2021-10
 (shanoir-uploader-v7.0.1_2021_10.zip)
