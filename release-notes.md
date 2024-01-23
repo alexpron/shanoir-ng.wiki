@@ -8,6 +8,7 @@
 - Download: duplicate dataset_files, avoid huge logs
 - Statistics export: extended with dataset file size + series number (sorting index)
 - vip-2-vip: mass processing extensions for PRIMUS
+- shanoir-issue#1943: use dicom data to pre-fill center and acq equipment forms during imports
 
 ## Release Notes v2.0.5, 2023-12-19
 - Shanoir hotfix missing sop uid
