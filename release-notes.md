@@ -1,10 +1,12 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.0.6, 2024-01-16 probably (upcoming)
+## Release Notes v2.0.6, 2024-01-23
+- Roadmap: derived studies!!!
 - Jobs table: fix for date format
 - Download: duplicate dataset_files, avoid huge logs
 - Statistics export: extended with dataset file size + series number (sorting index)
+- vip-2-vip: mass processing extensions for PRIMUS
 
 ## Release Notes v2.0.5, 2023-12-19
 - Shanoir hotfix missing sop uid
