@@ -2,18 +2,18 @@
 
 BIDS official spec: https://bids-specification.readthedocs.io/en/latest/02-common-principles.html
 
-### Import from a BIDS folder
+## Import from a BIDS folder
 
 The import from a BIDS folder is no more available from the interface, as it's generally not relevant with huge datasets.
 We now propose the import from shanoir uploader.
 
 Shanoir uploader will iterate over the files and import them into Shanoir step by step.
 
-1) Modality agnostic files
+### 1) Modality agnostic files
 
 README, dataset_decription and participants.tsv files are stored in study files. The can be updated manually by the user. They are not regenerated.
 
-2) Subjects
+### 2) Subjects
 
 For every subject folder encountered, a new subject is created in Shanoir. If we find more relevant information on subject (more than the name) in the participants.tsv file, then we can use it. 
 
@@ -25,14 +25,14 @@ Following this criteria:
 - language_hemispheric_dominance (LEFT/RIGHT/null)
 - imaged_object_category (PHANTOM/LIVING_HUMAN_BEING/HUMAN_CADAVER/ANATOMICAL_PIECE/LIVING_ANIMAL/ANIMAL_CADAVER).
 
-3) Examinations
+### 3) Examinations
 
 For every session folder, an examination is created (comment = session name). If there is no session folder, an unique examination is created for every subject.
 
 If an examination file -> session.tsv file exists, and contains the examination date, then we set it. Otherwise, we use the file timestamp.
 Every other associated file will be kept in the examination extra-data files.
 
-4) Dataset.
+### 4) Dataset.
 
 The data type folder informs us on the type of dataset we will be creating in Shanoir (all extending from BidsDataset) :
 - func -> MrBidsDataset
@@ -52,11 +52,16 @@ We then create for every dataset file an adapted datasetExpression and and an ad
 
 For every dataset file, the extension and file header is checked.
 
-5) Derivatives / Codes
+### 5) Equipment
+The acquisition equipment will be automatically referenced from the json metadata files, if existing.
+- "DeviceSerialNumber" will be used to check for a match in Shanoir database.
+- If not existing, an "unknown" equipment will be used.
+
+### 6) Derivatives / Codes
 
 This part of the BIDS folder is not taken into account for the moment.
 
-6) Others
+### 7) Others
 
 We will ask the user to launch the BIDS validator on its folder before the import to check the folder's validity.
 
