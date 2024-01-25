@@ -46,6 +46,7 @@ The data type folder informs us on the type of dataset we will be creating in Sh
 - beh  -> BehaviouralBidsDataset
 - pet  -> PetBidsDataset
 - micr -> MicroscopyBidsDataset
+- nirs -> MrBidsDataset
 
 We then create for every dataset file an adapted datasetExpression and and an adapted DatasetFile.
 
@@ -78,7 +79,8 @@ There is a challenge to know what "kind" of data it is to know in which folder i
 - ieeg (intracranial electroencephalography)
 - beh (behavioral)
 - pet (positron emission tomography)
-- micr (microscopy)
+- micr ([Microscopy](https://bids-specification.readthedocs.io/en/latest/modality-specific-files/microscopy.html#microscopy))
+- nirs ([Near-Infrared Spectroscopy](https://bids-specification.readthedocs.io/en/latest/modality-specific-files/near-infrared-spectroscopy.html#near-infrared-spectroscopy))
 
 In BIDS, data is distributed between those folders types.
 This informations has to be stored during the import, because there is no strict rules allowing us to know which type of data we are using (this is usually specific to constructor and data).
