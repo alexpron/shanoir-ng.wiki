@@ -1,6 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.0.8, 2024-01-25
+- Hot fix PRIMUS
+- Hot fix downloads, single-dataset
+
+## Release Notes v2.0.7, 2024-01-23
+- Hot fix PRIMUS
+
 ## Release Notes v2.0.6, 2024-01-23
 - Roadmap: derived studies!!!
 - Create new study: better indicate must-have values with *
