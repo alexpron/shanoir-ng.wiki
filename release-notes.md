@@ -1,6 +1,10 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.0.9, 2024-01-30 (upcoming)
+- Fix for ShUp import issue with raw data storage
+- Fix for PRIMUS: missing db connections
+
 ## Release Notes v2.0.8, 2024-01-25
 - Hot fix PRIMUS
 - Hot fix downloads, single-dataset
