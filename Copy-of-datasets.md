@@ -34,3 +34,9 @@ You can compare both studies and see how similare they are
 
 ![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/5c3a277e-2ede-4aed-a703-aa2a8a4d2ade)
 
+# Check the result
+Once the copy is started, a new task will appear in shanoir's Job page. If many datasets are being copied, it can take some time (1000 datasets ~= 15mn). This task allows the user to see how the copy is doing, and, once done, show a report:
+
+![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/653b3ed5-472d-4a96-a873-fe135982aca2)
+
+Since there are many condition to properly copy datasets, one could easily make a mistake (ex: select a processed dataset) and expect X datasets in the destination study. If there aren't X but Y datasets, the answer is in the task's report.
