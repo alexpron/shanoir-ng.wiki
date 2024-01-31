@@ -69,7 +69,9 @@ Some pipelines (e.g. `ofsep_sequence_identification`) can trigger specifically d
 
 # Video demo
 
-https://www.youtube.com/watch?v=_Lpb3Pvw6e8
+[Shanoir x VIP : The OFSEP Sequence Identifier use case](https://www.youtube.com/watch?v=_Lpb3Pvw6e8)
+
+[![Youtube Thumbnail](http://img.youtube.com/vi/_Lpb3Pvw6e8/0.jpg)](http://www.youtube.com/watch?v=_Lpb3Pvw6e8 "Shanoir x VIP : The OFSEP Sequence Identifier use case")
 
 
 
