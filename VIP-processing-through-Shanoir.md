@@ -69,7 +69,7 @@ Some pipelines (e.g. `ofsep_sequence_identification`) can trigger specifically d
 
 # Video demo
 
-https://github.com/fli-iam/shanoir-ng/assets/59697998/557da567-ec12-4be9-b5c9-b67785dcf3ef
+https://www.youtube.com/watch?v=_Lpb3Pvw6e8
 
 
 
