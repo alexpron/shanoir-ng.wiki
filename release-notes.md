@@ -9,6 +9,7 @@
 ## Release Notes v2.0.9, 2024-01-30
 - Fix for ShUp import issue with raw data storage (fixed on server, applies for all new imports)
 - Fix for PRIMUS: missing db connections
+- PRIMUS: statistics export extensions
 
 ## Release Notes v2.0.8, 2024-01-25
 - Hot fix PRIMUS
