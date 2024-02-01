@@ -3,6 +3,7 @@
 
 ## Release Notes v2.0.10, 2024-02-xx (upcoming)
 - Fix for PACS query: StudyRootLevel
+- Study volume storage: performance optimization
 - PACS Import: ShUp + webGUI: use wild cards again
 - Code integration v8.0.0 of ShUp (big refactor)
 
