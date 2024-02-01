@@ -1,6 +1,11 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.0.10, 2024-02-xx (upcoming)
+- Fix for PACS query: StudyRootLevel
+- PACS Import: ShUp + webGUI: use wild cards again
+- Code integration v8.0.0 of ShUp (big refactor)
+
 ## Release Notes v2.0.9, 2024-01-30
 - Fix for ShUp import issue with raw data storage (fixed on server, applies for all new imports)
 - Fix for PRIMUS: missing db connections
