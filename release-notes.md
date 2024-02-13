@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.0.10, 2024-02-xx (upcoming)
-- Manage subjects: create new subject (force selection of study)
+- Fix: manage subjects: create new subject (force selection of study)
 - Fix for PACS query: StudyRootLevel
 - Study volume storage: performance optimization
 - PACS Import: ShUp + webGUI: use wild cards again
