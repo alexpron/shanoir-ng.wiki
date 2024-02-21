@@ -1,3 +1,9 @@
+# v8.0.0 - 2024-02
+(shanoir-uploader-8.0.0.zip)
+- PACS query: modality filter introduced (MR, CT, PT, NM, none)
+- PACS query: c-find: use Association as object now, not attribute
+- PACS query: logging: time tracing and response log added
+
 # v8.0.0 - 2024-01
 (shanoir-uploader-8.0.0.zip)
 - Now based on Java 17, migration of packages and libraries done
