@@ -1,5 +1,5 @@
 # v8.0.0 - 2024-02
-(shanoir-uploader-8.0.0.zip)
+(shanoir-uploader-8.0.0-2024-02-21T09:28:09Z.zip)
 - PACS query: modality filter introduced (MR, CT, PT, NM, none)
 - PACS query: c-find: use Association as object now, not attribute
 - PACS query: logging: time tracing and response log added
