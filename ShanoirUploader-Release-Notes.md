@@ -3,6 +3,7 @@
 - PACS query: modality filter introduced (MR, CT, PT, NM, none)
 - PACS query: c-find: use Association as object now, not attribute
 - PACS query: logging: time tracing and response log added
+- Fix: DICOM server configuration: echo+configure back to work
 
 # v8.0.0 - 2024-01
 (shanoir-uploader-8.0.0.zip)
