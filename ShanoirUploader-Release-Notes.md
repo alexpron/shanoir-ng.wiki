@@ -1,4 +1,9 @@
 # v8.0.0 - 2024-02
+(shanoir-uploader-8.0.0-2024-02-22T14:21:48Z.zip)
+- I added now the StudyDate as well to the studyInstanceUID, when I query for the series, maybe this helps the pacs
+- I removed a filter criteria, SOPClassUID, that was empty anyway, but very maybe it might confuse the pacs
+- the exam dates are now ordered
+
 (shanoir-uploader-8.0.0-2024-02-21T09:28:09Z.zip)
 - PACS query: modality filter introduced (MR, CT, PT, NM, none)
 - PACS query: c-find: use Association as object now, not attribute
