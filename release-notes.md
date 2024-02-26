@@ -1,12 +1,15 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.0.10, 2024-02-xx (upcoming)
+## Release Notes v2.1.0, 2024-02-26 (upcoming)
+- Migration to Spring Boot 3.2.2 (from 3.1.2)
+- New import data type: XA DICOM Images
 - Fix: manage subjects: create new subject (force selection of study)
 - Fix for PACS query: StudyRootLevel
 - Study volume storage: performance optimization
 - PACS Import: ShUp + webGUI: use wild cards again
-- Code integration v8.0.0 of ShUp (big refactor)
+- ShUp: code integration v8.0.0 of ShUp (big refactor)
+- ShUp: create equipment + center from ShUp
 
 ## Release Notes v2.0.9, 2024-01-30
 - Fix for ShUp import issue with raw data storage (fixed on server, applies for all new imports)
