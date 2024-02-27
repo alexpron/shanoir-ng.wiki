@@ -6,6 +6,7 @@
 - New import data type: XA DICOM Images
 - Fix: manage subjects: create new subject (force selection of study)
 - Fix for PACS query: StudyRootLevel
+- Exam deletion: continue deletion, when images missing
 - Study volume storage: performance optimization
 - PACS Import: ShUp + webGUI: use wild cards again
 - ShUp: code integration v8.0.0 of ShUp (big refactor)
