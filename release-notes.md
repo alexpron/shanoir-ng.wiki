@@ -4,6 +4,7 @@
 ## Release Notes v2.1.0, 2024-02-26 (upcoming)
 - Migration to Spring Boot 3.2.2 (from 3.1.2)
 - New import data type: XA DICOM Images
+- WebGUI: error console, allow scrolling in Linux version, of Firefox
 - Fix: manage subjects: create new subject (force selection of study)
 - Fix for PACS query: StudyRootLevel
 - Exam deletion: continue deletion, when images missing
