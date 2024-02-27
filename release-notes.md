@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.1.0, 2024-02-26 (upcoming)
+## Release Notes v2.1.0, 2024-02-27 (upcoming)
 - Migration to Spring Boot 3.2.2 (from 3.1.2)
 - New import data type: XA DICOM Images
 - WebGUI: error console, allow scrolling in Linux version, of Firefox
