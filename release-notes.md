@@ -10,6 +10,7 @@
 - Exam deletion: continue deletion, when images missing
 - Study volume storage: performance optimization
 - PACS Import: ShUp + webGUI: use wild cards again
+- New API endpoint to expose study statistics
 - ShUp: code integration v8.0.0 of ShUp (big refactor)
 - ShUp: create equipment + center from ShUp
 
