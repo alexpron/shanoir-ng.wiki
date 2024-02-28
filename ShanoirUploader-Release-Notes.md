@@ -1,4 +1,7 @@
 # v8.0.0 - 2024-02
+- New feature: configure username+password into basic.properties, use always same account
+- New feature: list of existing subjects into ImportDialog for selection
+
 (shanoir-uploader-8.0.0-2024-02-22T14:21:48Z.zip)
 - I added now the StudyDate as well to the studyInstanceUID, when I query for the series, maybe this helps the pacs
 - I removed a filter criteria, SOPClassUID, that was empty anyway, but very maybe it might confuse the pacs
