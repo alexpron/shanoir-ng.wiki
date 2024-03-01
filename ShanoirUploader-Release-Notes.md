@@ -1,6 +1,7 @@
 # v8.0.0 - 2024-03
 (shanoir-uploader-8.0.0-2024-03-01T13:34:41Z.zip)
 - Query PACS: parallelStream() on all levels (patient, study, serie, instance)
+Can go down from minutes of query/retrieve to seconds.
 
 # v8.0.0 - 2024-02
 (shanoir-uploader-8.0.0-2024-02-29T09:25:58Z.zip)
