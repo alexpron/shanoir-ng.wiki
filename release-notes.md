@@ -4,7 +4,7 @@
 ## Release Notes v2.1.1, 2024-03-xx (upcoming)
 - tbd
 
-## Release Notes v2.1.0, 2024-03-01 (upcoming)
+## Release Notes v2.1.0, 2024-03-01
 - Migration to Spring Boot 3.2.2 (from 3.1.2)
 - New import data type: XA DICOM Images
 - WebGUI: error console, allow scrolling in Linux version, of Firefox
