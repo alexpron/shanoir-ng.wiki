@@ -1,9 +1,8 @@
 # v8.0.0 - 2024-03
 (shanoir-uploader-8.0.0-2024-03-06T15:00:13Z.zip)
--Logging optimized: 1) log4j (old) library removed and migrated to logback.
-All logs are now in su.log.
-2) Mechanism introduced, that a new log file is generated every day + max.
-log files are deleted either, when bigger than 1Gb or older than 60 days.
+- Logging optimized: 1) log4j (old) library removed and migrated to logback.
+All logs are now in su.log. 2) Mechanism introduced, that a new log file is generated every day + old
+log files are deleted (either when bigger than 1Gb or older than 60 days).
 
 (shanoir-uploader-8.0.0-2024-03-01T13:34:41Z.zip)
 - Query PACS: parallelStream() on all levels (patient, study, serie, instance)
