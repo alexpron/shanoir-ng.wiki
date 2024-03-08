@@ -3,6 +3,12 @@
 Lots of studies in Shanoir are not using study cards but in the import form, the user is asked to have one. This adds unecessary tasks and it happens a lot. In order to make it easier and after talking about it with the consortium, we agreed to remove study cards from imports.
 
 # Usage
+For all kinds of (MR) imports the behavior should be harmonized (Web + ShUp):
+- display the information from the DICOMs: InstitutionName, InstitutionAddress, Manufacturer, ManufacturerModelName, StationName, DeviceSerialNumber, MagneticFieldStrength
+- use the above information to pre-select, center + equipment
+- auto-create (propose) new center + new equipment
+- add a filter text field for the acquisition equipment, that users can filter on using device serial numbers
+
 ## In Shanoir web
 When importing a MR dataset, three data are extracted from the study card : the center, the acquisition equipment and the nifti converter.
 
@@ -19,4 +25,4 @@ Moreover, while creating a study, the user is prompted to create a study card. T
 
 ## In ShanoirUploader
 
-_TODO_
+In the ImportDialog of ShanoirUploader, the selection of the StudyCard will have to be removed as well.
