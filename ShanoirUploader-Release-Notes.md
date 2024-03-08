@@ -1,4 +1,8 @@
 # v8.0.0 - 2024-03
+(shanoir-uploader-8.0.0-2024-03-08T13:32:14Z.zip)
+- C-MOVE from pacs: wait loop for status-not-pending added, before sending new c-move
+- Less debug logs with PACS, to avoid too many logs
+
 (shanoir-uploader-8.0.0-2024-03-06T15:00:13Z.zip)
 - Logging optimized: 1) log4j (old) library removed and migrated to logback.
 All logs are now in su.log. 2) Mechanism introduced, that a new log file is generated every day + old
