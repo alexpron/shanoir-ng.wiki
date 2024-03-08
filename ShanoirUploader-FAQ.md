@@ -7,7 +7,7 @@ while installing and using ShanoirUploader within the hospital environment.
 The error is PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
 javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
 
-**Solution** Import the server certificate into the local cacerts keystore of Java; cert download of https://shanoir.irisa.fr pem file on using Firefox. Once the cert is imported, ShUp can connect to the server.
+**Solution** Import the server certificate into the local cacerts keystore of Java; cert download of https://shanoir.irisa.fr pem file on using Firefox. Once the cert is imported, ShUp can connect to the server. **USE the CHAIN cert** (from Firefox)!
 
 C:\ProgramFiles\Java\jdk-17\bin>**keytool -importcert -file c:\temp\shanoir-irisa-fr.pem**
 
