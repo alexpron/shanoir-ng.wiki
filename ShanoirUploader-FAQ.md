@@ -9,6 +9,8 @@ javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.pro
 
 **Solution** Import the server certificate into the local cacerts keystore of Java; cert download of https://shanoir.irisa.fr pem file on using Firefox. Once the cert is imported, ShUp can connect to the server. **USE the CHAIN cert** (from Firefox)!
 
+The same has to be done for qualif as well, so twice import-cert.
+
 C:\ProgramFiles\Java\jdk-17\bin>**keytool -importcert -file c:\temp\shanoir-irisa-fr.pem**
 
 
