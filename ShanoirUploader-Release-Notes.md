@@ -1,4 +1,7 @@
 # v8.0.0 - 2024-03
+(shanoir-uploader-8.0.0-2024-03-11T10:44:54Z.zip)
+- C-MOVE from pacs: full control now within ShUp (multi-threading issue with Telemis)
+
 (shanoir-uploader-8.0.0-2024-03-08T13:32:14Z.zip)
 - C-MOVE from pacs: wait loop for status-not-pending added, before sending new c-move
 - Less debug logs with PACS, to avoid too many logs
