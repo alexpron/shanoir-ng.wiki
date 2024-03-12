@@ -9,7 +9,7 @@ The error is PKIX path building failed: sun.security.provider.certpath.SunCertPa
 
 **Solution** Import the server certificate into the local cacerts keystore of Java; cert download of https://shanoir.irisa.fr pem file or https://shanoir-ofsep.irisa.fr pem file on using Firefox. Once the cert is imported, ShUp can connect to the server. **USE the CHAIN cert** (from Firefox)!
 
-The same has to be done for qualif as well, so twice import-cert.
+The same has to be done for qualif as well, so twice import-cert. Example below with Java 17, adapt for Java 8 etc.
 
 C:\ProgramFiles\Java\jdk-17\bin>**keytool -importcert -file c:\temp\shanoir(-ofsep)-irisa-fr.pem**
 
