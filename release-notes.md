@@ -5,10 +5,10 @@
 - Mass NIfTI conversion
 
 ## Release Notes v2.1.1, 2024-03-13
-- Security update: Keycloak, new version 23
+- Security update: Keycloak, new version 23.0.5 from 20.0.0
 - Mass downloads in Chrome, fixes for Windows
-- Fixes + refactor for downloads (WADO-URLs)
 - Mass processing with VIP: corrections/extensions/logs
+- Fixes + refactor for downloads (WADO-URLs)
 
 ## Release Notes v2.1.0, 2024-03-05
 - Migration to Spring Boot 3.2.2 (from 3.1.2)
