@@ -1,8 +1,14 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.1.1, 2024-03-xx (upcoming)
-- tbd
+## Release Notes v2.1.2, 2024-03-xx (upcoming)
+- Mass NIfTI conversion
+
+## Release Notes v2.1.1, 2024-03-13
+- Security update: Keycloak, new version 23
+- Mass downloads in Chrome, fixes for Windows
+- Fixes + refactor for downloads (WADO-URLs)
+- Mass processing with VIP: corrections/extensions/logs
 
 ## Release Notes v2.1.0, 2024-03-05
 - Migration to Spring Boot 3.2.2 (from 3.1.2)
