@@ -107,3 +107,17 @@ private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetada
 
 # Docker volumes
 
+:warning: **This operation will most certainly reset your Shanoir local environment**
+
+For the change to be taken into account on your local environment, Solr docker volume need to be recreated.
+
+Either by executing
+``` shell
+./bootstrap.sh --clean
+```
+
+Or 
+``` shell
+docker-compose down --volumes
+docker volume rm shanoir-ng_solr-data
+```
