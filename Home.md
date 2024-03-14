@@ -138,5 +138,5 @@ We can redeploy on qualif:
 - Logs: /var/log/dk/qualif/shanoir-ng
 - https://shanoir-qualif.irisa.fr/auth/admin
 
-### ShanoirToolKit (ShanoirTK)
-* not maintained anymore as separate tool, now part of ShanoirUploader to provide the same functionality
+### Solr
+* [Add a Solr facet](https://github.com/fli-iam/shanoir-ng/wiki/Solr-facet)
