@@ -11,8 +11,32 @@ Add a new `<field>` element into `docker-compose/solr/core/schema.xml` (starting
 :book: Check [Solr documentation](https://solr.apache.org/guide/solr/latest/indexing-guide/fields.html) for properties description
 
 # Datasets micro-service
+## Models
+### ShanoirMetadata.java
+Add the new property into the `ShanoirMetadata` class
+- new property
+- accessors
+- constructor parameter
+- new `@ColumnResult` annotation
 
+### ShanoirSolrDocument.java
+Add the new property into the `ShanoirSolrDocument` class
+- new `@Field` property
+- accessors
+- constructor parameter
 
+## Repository
+### ShanoirMetadataRepositoryImpl.java
+Add the new property into the SQL `SELECT` clause of the String constants of the `ShanoirMetadataRepositoryImpl` class
+- MR_QUERY
+- PET_QUERY
+- CT_QUERY
+- GENERIC_QUERY
+- EEG_QUERY
+- BIDS_QUERY
+- PROCESSED_QUERY
+- MEASUREMENT_QUERY
+- XA_QUERY
 
 # Frontend
 
