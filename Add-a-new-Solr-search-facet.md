@@ -97,10 +97,11 @@ Add the new property into the SQL `SELECT` clause of the String constants of the
 ### SolrServiceImpl.java
 Add the new property as parameter of the `ShanoirSolrDocument` class constructor in the `getShanoirSolrDocument()` method of the `SolrServiceImpl` class
 ``` java
+...
 private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetadata) {
 		return new ShanoirSolrDocument(..., shanoirMetadata.isProcessed());
 	}
-
+...
 ```
 
 # Frontend
