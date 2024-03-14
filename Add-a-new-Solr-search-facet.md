@@ -19,11 +19,66 @@ Add the new property into the `ShanoirMetadata` class
 - constructor parameter
 - new `@ColumnResult` annotation
 
+```java
+@Entity
+@SqlResultSetMapping(name = "SolrResult", classes = {@ConstructorResult(targetClass = ShanoirMetadata.class,
+		columns = {...,
+			@ColumnResult(name="processed", type = Boolean.class)
+		})
+})
+
+...
+
+	private boolean processed;
+
+	...
+
+	public ShanoirMetadata (..., boolean processed) {
+		...
+		this.processed = processed;
+	}
+
+	...
+
+	public boolean isProcessed() {
+		return processed;
+	}
+
+	public void setProcessed(boolean processed) {
+		this.processed = processed;
+	}
+...
+}
+```
+
 ### ShanoirSolrDocument.java
 Add the new property into the `ShanoirSolrDocument` class
 - new `@Field` property
 - accessors
 - constructor parameter
+```java
+...
+@Field
+private boolean processed;
+
+...
+
+public ShanoirSolrDocument (..., boolean processed) {
+	...
+	this.processed = processed;
+}
+
+...
+
+public boolean isProcessed() {
+	return processed;
+}
+
+public void setProcessed(boolean processed) {
+	this.processed = processed;
+}
+...
+```
 
 ## Repository
 ### ShanoirMetadataRepositoryImpl.java
@@ -37,6 +92,16 @@ Add the new property into the SQL `SELECT` clause of the String constants of the
 - PROCESSED_QUERY
 - MEASUREMENT_QUERY
 - XA_QUERY
+
+## Service
+### SolrServiceImpl.java
+Add the new property as parameter of the `ShanoirSolrDocument` class constructor in the `getShanoirSolrDocument()` method of the `SolrServiceImpl` class
+``` java
+private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetadata) {
+		return new ShanoirSolrDocument(..., shanoirMetadata.isProcessed());
+	}
+
+```
 
 # Frontend
 
