@@ -95,6 +95,18 @@ Add the new property into the SQL `SELECT` clause of the String constants of the
 - MEASUREMENT_QUERY
 - XA_QUERY
 
+``` java
+...
+public static final String MR_QUERY = "SELECT d.id as datasetId, " +
+	...
+	"0 as processed"
+	+ " FROM dataset d"
+	+ " LEFT JOIN dataset_acquisition da on da.id = d.dataset_acquisition_id"
+	...
+	+ " WHERE d.updated_metadata_id = dm.id AND md.id = d.id";
+...
+```
+
 ## Service
 ### SolrServiceImpl.java
 Add the new property as parameter of the `ShanoirSolrDocument` class constructor in the `getShanoirSolrDocument()` method of the `SolrServiceImpl` class
