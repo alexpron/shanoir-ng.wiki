@@ -139,4 +139,4 @@ We can redeploy on qualif:
 - https://shanoir-qualif.irisa.fr/auth/admin
 
 ### Solr
-* [Add a Solr facet](https://github.com/fli-iam/shanoir-ng/wiki/Solr-facet)
+* [Add a Solr facet](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-Solr-search-facet)
