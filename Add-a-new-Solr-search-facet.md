@@ -82,6 +82,9 @@ public void setProcessed(boolean processed) {
 ...
 ```
 
+### ShanoirSolrQuery.java
+:construction: TODO
+
 ## Repository
 ### ShanoirMetadataRepositoryImpl.java
 Add the new property into the SQL `SELECT` clause of the String constants of the `ShanoirMetadataRepositoryImpl` class
@@ -117,8 +120,15 @@ private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetada
 	}
 ...
 ```
+:construction: TODO add fields to `prepareTextFields()`
+
+### SolrJWrapperImpl.java
+
+:construction: TODO
 
 # Frontend
+
+:construction: TODO
 
 # Docker volumes
 
