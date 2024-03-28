@@ -178,7 +178,7 @@ Add a new `solr-paging-criterion` element to the Solr view
        </solr-paging-criterion>
 ...
 ```
-![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/711c6c6a-33e5-4220-a636-0c8787aa6eba)
+> ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/711c6c6a-33e5-4220-a636-0c8787aa6eba)
 
 ## solr.search.component.ts
 :construction: TODO
