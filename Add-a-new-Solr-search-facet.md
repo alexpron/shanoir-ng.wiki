@@ -85,7 +85,24 @@ public void setProcessed(boolean processed) {
 ```
 
 ### ShanoirSolrQuery.java
-:construction: TODO
+
+Add the new `Collection` property into the ShanoirSolrQuery class
+
+ * new property
+ * accessors
+
+``` java
+...
+private Collection<Boolean> processed;
+...
+public Collection<Boolean> getProcessed() {
+	return processed;
+}
+
+public void setProcessed(Collection<Boolean> processed) {
+	this.processed = processed;
+}
+```
 
 ## Repository
 ### ShanoirMetadataRepositoryImpl.java
