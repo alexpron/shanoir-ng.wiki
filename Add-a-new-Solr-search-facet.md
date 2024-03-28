@@ -131,7 +131,7 @@ public static final String MR_QUERY = "SELECT d.id as datasetId, " +
 
 ## Service
 ### SolrServiceImpl.java
-Add the new property as parameter of the `ShanoirSolrDocument` class constructor in the `getShanoirSolrDocument()` method of the `SolrServiceImpl` class
+* Add the new property as parameter of the `ShanoirSolrDocument` class constructor in the `getShanoirSolrDocument()` method of the `SolrServiceImpl` class
 ``` java
 ...
 private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetadata) {
@@ -139,7 +139,16 @@ private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetada
 	}
 ...
 ```
-:construction: TODO add fields to `prepareTextFields()`
+* Add a new `OR` condition on the new property to the `prepareTextFields()` method of the `SolrServiceImpl` class
+
+```java
+private Pageable prepareTextFields(Pageable pageable) {
+	for (Sort.Order order : pageable.getSort()) {
+		if (...
+				|| order.getProperty().equals("processed")
+		) {
+...
+```
 
 ### SolrJWrapperImpl.java
 
@@ -147,7 +156,42 @@ private ShanoirSolrDocument getShanoirSolrDocument(ShanoirMetadata shanoirMetada
 
 # Frontend
 
+## solr.document.model.ts
 :construction: TODO
+
+## solr.document.model.ts
+:construction: TODO
+
+## solr.search.component.html
+Add a new `solr-paging-criterion` element to the Solr view
+
+```html
+...
+        <solr-paging-criterion
+            label="Processed Dataset"
+            awesome="fa-solid fa-gears"
+            facetName="processed"
+            [getPage]="getFacetFieldPage.bind(this)"
+            [(ngModel)]="solrRequest.processed"
+            [ngModelOptions]="{standalone: true}"
+            (onChange)="updateSelections(); refreshTable('processed')">
+       </solr-paging-criterion>
+...
+```
+![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/711c6c6a-33e5-4220-a636-0c8787aa6eba)
+
+## solr.search.component.ts
+:construction: TODO
+
+## solr.text-search-mode.component.html
+Add the new field to the expert info block 
+```html
+...
+        <p>The present field names are :
+           <code>centerName, datasetCreationDate, studyName, subjectName, subjectType, acquisitionEquipmentName, datasetId, datasetName, datasetNature, datasetType, processed, examinationComment, examinationDate, tags, magneticFieldStrength, pixelBandwidth, sliceThickness, studyId, </code>
+....
+```
+![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/a63ab337-48bd-4ffb-944d-4bb2557e690c)
 
 # Docker volumes
 
