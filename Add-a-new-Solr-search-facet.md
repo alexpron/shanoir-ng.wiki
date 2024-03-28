@@ -154,13 +154,33 @@ private Pageable prepareTextFields(Pageable pageable) {
 
 :construction: TODO
 
+# Database
+
+Create a new SQL script into `docker-compose/database/db-changes/datasets` to add the new field into `datasets.shanoir_metadata` table
+
+```sql
+alter table shanoir_metadata add column processed bit(1);
+```
+
 # Frontend
 
 ## solr.document.model.ts
-:construction: TODO
+Add the new property into `SolrDocument` and `SolrQuery` classes
 
-## solr.document.model.ts
-:construction: TODO
+```javascript
+export class SolrDocument {
+    ...
+    processed: boolean;
+    ...
+}
+
+export class SolrRequest {
+    ...
+    processed: boolean[];
+    ...
+}
+...
+```
 
 ## solr.search.component.html
 Add a new `solr-paging-criterion` element to the Solr view
@@ -181,7 +201,20 @@ Add a new `solr-paging-criterion` element to the Solr view
 > ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/711c6c6a-33e5-4220-a636-0c8787aa6eba)
 
 ## solr.search.component.ts
-:construction: TODO
+
+Add the new property to the `TextualFacetNames` (or `RangeFacetNames` ) array
+
+```javascript
+const TextualFacetNames: string[] = [..., 'processed'];
+const RangeFacetNames: string[] = ['sliceThickness', 'pixelBandwidth', 'magneticFieldStrength'];
+```
+
+If you want to display the new property into the Solr search result table, add a new `ColumnDefinition` into the `columnDefs` array
+
+```javascript
+let columnDefs: ColumnDefinition[] = [...
+            {headerName: "", type: "boolean", cellRenderer: row => row.data.processed, awesome: "fa-solid fa-gears", color: "dimgrey", disableSorting: true, tip: item => { return item.processed ? "processed dataset" : "" }},...];
+```
 
 ## solr.text-search-mode.component.html
 Add the new field to the expert info block 
