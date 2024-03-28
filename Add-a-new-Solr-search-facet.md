@@ -2,6 +2,8 @@
 >
 > Searchers are presented with the indexed terms, along with numerical counts of how many matching documents were found for each term. Faceting makes it easy for users to explore search results, narrowing in on exactly the results they are looking for.
 
+In this example, we add a new boolean `processed` field, that will allow users to filter processed / non-processed dataset (see PR [#2146](https://github.com/fli-iam/shanoir-ng/pull/2146))
+
 # Solr configuration file
 
 Add a new `<field>` element into `docker-compose/solr/core/schema.xml` (starting from line 441)
