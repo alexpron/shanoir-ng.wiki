@@ -152,7 +152,39 @@ private Pageable prepareTextFields(Pageable pageable) {
 
 ### SolrJWrapperImpl.java
 
-:construction: TODO
+* Add a new `[property]_FACET` constant to `SolrJWrapperImpl` class
+```java
+...
+private static final String PROCESSED_FACET = "processed";
+...
+```
+* Add the new constant to the `DOCUMENT_FACET_LIST` and `TEXTUAL_FACET_LIST` String arrays in the `SolrJWrapperImpl` class
+
+```java
+...
+private static final String[] DOCUMENT_FACET_LIST = {
+			...
+			PROCESSED_FACET
+	};
+
+	private static final String[] TEXTUAL_FACET_LIST = {
+			...
+			PROCESSED_FACET
+	};
+...
+```
+
+* Add a call to the relevant `addFilterQuery*(...)` method in the `addUserFiltering()` method in the `SolrJWrapperImpl` class, based on the new property type
+```java
+...
+private void addUserFiltering(SolrQuery query, ShanoirSolrQuery shanoirQuery) {
+	/* add user's filtering */
+	...
+	addFilterQueryFromBoolean(query, PROCESSED_FACET, shanoirQuery.getProcessed());
+	...
+}
+...
+```
 
 # Database
 
@@ -202,14 +234,14 @@ Add a new `solr-paging-criterion` element to the Solr view
 
 ## solr.search.component.ts
 
-Add the new property to the `TextualFacetNames` (or `RangeFacetNames` ) array
+* Add the new property to the `TextualFacetNames` (or `RangeFacetNames` ) array
 
 ```javascript
 const TextualFacetNames: string[] = [..., 'processed'];
 const RangeFacetNames: string[] = ['sliceThickness', 'pixelBandwidth', 'magneticFieldStrength'];
 ```
 
-If you want to display the new property into the Solr search result table, add a new `ColumnDefinition` into the `columnDefs` array
+* If you want to display the new property into the Solr search result table, add a new `ColumnDefinition` into the `columnDefs` array
 
 ```javascript
 let columnDefs: ColumnDefinition[] = [...
