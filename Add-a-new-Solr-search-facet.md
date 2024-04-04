@@ -260,11 +260,13 @@ Add the new field to the expert info block
 
 # Docker volumes
 
+For the change to be taken into account, Solr docker volume need to be recreated.
+
+## Local instance
+
 :warning: **This operation will most certainly reset your Shanoir local environment**
 
-For the change to be taken into account on your local environment, Solr docker volume need to be recreated.
-
-Either by executing
+On your local environment, you can recreate said volume either by executing
 ``` shell
 ./bootstrap.sh --clean
 ```
@@ -274,3 +276,18 @@ Or
 docker-compose down --volumes
 docker volume rm shanoir-ng_solr-data
 ```
+
+## Qualif instances
+
+On qualif server, you need to remove the volume with 
+``` shell
+dk exec ofsep-qualif-solr rm -rf /var/solr/data
+```
+
+Then restart the Solr docker (and its dependences)
+``` shell
+dk stop ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
+...
+dk start ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
+...
+``` 
