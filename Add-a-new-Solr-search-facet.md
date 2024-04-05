@@ -279,7 +279,7 @@ docker volume rm shanoir-ng_solr-data
 
 ## Qualif instances
 
-On qualif server, you need to remove the volume with 
+On qualif server, after having deployed your branch, you need to remove the volume with 
 ``` shell
 dk exec ofsep-qualif-solr rm -rf /var/solr/data
 ```
