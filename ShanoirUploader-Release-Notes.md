@@ -1,3 +1,7 @@
+# v8.0.0 - 2024-04
+(shanoir-uploader-8.0.0-2024-04-05T12:52:28Z.zip)
+- Fix for ShanoirUploader: no DICOMDIR import produces tree with only SeriesInstanceUIDs #2163 
+
 # v8.0.0 - 2024-03
 (shanoir-uploader-8.0.0-2024-03-14T09:50:47Z.zip)
 - C-MOVE from pacs: all c-moves in one DICOM association now (avoid Socket reset by PACS)
