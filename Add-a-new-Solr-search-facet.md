@@ -268,6 +268,7 @@ For the change to be taken into account, Solr docker volume need to be recreated
 docker exec solr rm -rf /var/solr/data
 ```
 Then, as administrator, launch a manual indexation through the Shanoir webpage (Administration / Index to Solr) 
+> ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/99998854-a8e3-4cc0-8d01-eca1fc4ba252)
 
 Or
 
@@ -294,3 +295,4 @@ dk start ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
 ``` 
 
 Then, as administrator, launch a manual indexation through the Shanoir webpage (Administration / Index to Solr)
+> ![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/99998854-a8e3-4cc0-8d01-eca1fc4ba252)
