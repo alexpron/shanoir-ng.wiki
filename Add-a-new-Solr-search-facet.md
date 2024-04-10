@@ -264,17 +264,18 @@ For the change to be taken into account, Solr docker volume need to be recreated
 
 ## Local instance
 
-:warning: **This operation will most certainly reset your Shanoir local environment**
+``` shell
+docker exec solr rm -rf /var/solr/data
+```
+Then, as administrator, launch a manual indexation through the Shanoir webpage (Administration / Index to Solr) 
+
+Or
+
+:warning: **This operation will reset your Shanoir local environment**
 
 On your local environment, you can recreate said volume either by executing
 ``` shell
 ./bootstrap.sh --clean
-```
-
-Or 
-``` shell
-docker-compose down --volumes
-docker volume rm shanoir-ng_solr-data
 ```
 
 ## Qualif instances
@@ -291,3 +292,5 @@ dk stop ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
 dk start ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
 ...
 ``` 
+
+Then, as administrator, launch a manual indexation through the Shanoir webpage (Administration / Index to Solr)
