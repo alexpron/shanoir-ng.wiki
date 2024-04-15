@@ -66,15 +66,15 @@ The GUI of ShanoirUploader also needs to be updated. From the study's detail we 
 
 If the study card is set at **mandatory**:
 
-![ShUp](https://github.com/fli-iam/shanoir-ng/assets/117283961/5e9d0b0c-986c-409b-9616-6875bc3e6555)
+![ShUp](https://github.com/fli-iam/shanoir-ng/assets/117283961/0fe446f8-f047-4d0d-8165-cdeb23225943)
 
 
 If the study card is set at **optional**:
 
-![Sans titre](https://github.com/fli-iam/shanoir-ng/assets/117283961/94067228-39b8-464b-945a-821616f243ac)
+![ShUp1](https://github.com/fli-iam/shanoir-ng/assets/117283961/2306db8b-b49c-4708-8c3e-76c62ab876e9)
 
 
 If the study card is set at **disabled**:
 
-![ShUp2](https://github.com/fli-iam/shanoir-ng/assets/117283961/76dff562-c26e-4fb0-937c-865f6a5d52fe)
+![ShUp2](https://github.com/fli-iam/shanoir-ng/assets/117283961/ad89d523-4b36-426e-a58b-583f3a33ecf1)
 
