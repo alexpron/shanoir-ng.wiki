@@ -47,12 +47,14 @@ Just like before
 
 ### If the study card is **optional**:
 
-![Study cards optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/ff833c87-de37-4d22-a4bd-a8a6997db423)
+
+![Study cards optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/e84d832c-a42e-44a2-8dae-fd14438530b2)
 
 
 ### If the study card is **disabled**:
 
-![CT](https://github.com/fli-iam/shanoir-ng/assets/117283961/2e92a072-8c55-4cf6-88de-55cf935e89e9)
+![Study cards disabled](https://github.com/fli-iam/shanoir-ng/assets/117283961/3c39447f-c391-4e4f-bbe3-268e315d9758)
+
 
 ### Pre-filling the fields
 
