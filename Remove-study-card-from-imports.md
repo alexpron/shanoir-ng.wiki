@@ -56,7 +56,8 @@ Just like before
 
 ### Pre-filling the fields
 
-From the DICOM's serialNumber, we can find an already existing equipment which belongs to a center. From a serialNumber, we can find both equipment and center.
+From the DICOM's serialNumber, we can find an already existing equipment which belongs to a center. This means that from a single value we can find both equipment and center.
+
 If the serialNumber doesn't match any existing equipment (and center), we look for institution name and institution address to help create a new center. If those fields are empty, we pre-fill the form with 'Unknown center'. We also pre-fill the equipment with the serialNumber.
 
 
