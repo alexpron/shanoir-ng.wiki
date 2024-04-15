@@ -9,49 +9,28 @@ For all kinds of (MR) imports the behavior should be harmonized (Web + ShUp):
 - auto-create (propose) new center + new equipment
 - add a filter text field for the acquisition equipment, that users can filter on using device serial numbers
 
-## In Shanoir web
-When importing a MR dataset, three data are extracted from the study card : the center, the acquisition equipment and the nifti converter.
-
-This is what an MR import form looks like:
-
-![MR](https://github.com/fli-iam/shanoir-ng/assets/117283961/77f7ff10-0306-4049-aa3f-ac4abda1529a)
-
-The aim is to remove the auto-read of study card to fill these fields and to make it a manual input, like in a CT import:
-
-![CT](https://github.com/fli-iam/shanoir-ng/assets/117283961/f6fde194-3969-47e5-89a4-ae6c23303054)
-
-In order to make it quicker to fill the import form, we will re-use all the data that we can to pre-fill the form.
-Moreover, while creating a study, the user is prompted to create a study card. This pop-up will be removed.
-
-## In ShanoirUploader
-
-In the ImportDialog of ShanoirUploader, the selection of the StudyCard will have to be removed as well.
-
-
-
-## After the meeting
+## New field
 We will add a field in study's detail:
 
 ![StudyCards at import](https://github.com/fli-iam/shanoir-ng/assets/117283961/43abfd34-ec6a-4ab2-97bc-84c84dc2d2d4)
 
 
-
 Whenever a user wants to import data into this study, depending on this field, the import form will change a bit.
 
-### If the study card is **mandatory**:
+If the study card is **mandatory**:
 
 ![image](https://github.com/fli-iam/shanoir-ng/assets/117283961/d1cce861-a0e7-4a14-86ff-2cf877a01776)
 
 Just like before
 
 
-### If the study card is **optional**:
+If the study card is **optional**:
 
 
 ![Study cards optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/e84d832c-a42e-44a2-8dae-fd14438530b2)
 
 
-### If the study card is **disabled**:
+If the study card is **disabled**:
 
 ![Study cards disabled](https://github.com/fli-iam/shanoir-ng/assets/117283961/3c39447f-c391-4e4f-bbe3-268e315d9758)
 
