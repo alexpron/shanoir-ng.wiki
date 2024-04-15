@@ -12,7 +12,8 @@ For all kinds of (MR) imports the behavior should be harmonized (Web + ShUp):
 ## New field
 We will add a field in study's detail:
 
-![StudyCards at import](https://github.com/fli-iam/shanoir-ng/assets/117283961/43abfd34-ec6a-4ab2-97bc-84c84dc2d2d4)
+
+![StudyCards at import](https://github.com/fli-iam/shanoir-ng/assets/117283961/c243f71e-28e4-486d-b2fc-ec45042452f1)
 
 
 Whenever a user wants to import data into this study, depending on this field, the import form will change a bit.
@@ -24,10 +25,10 @@ If the study card is **mandatory**:
 Just like before
 
 
-If the study card is **optional**:
+If the study card is **optional** (no -> yes):
 
 
-![Study cards optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/e84d832c-a42e-44a2-8dae-fd14438530b2)
+![Study cards optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/cf25ad3b-a58a-4a74-96a1-73555dcd8bb6)
 
 
 If the study card is **disabled**:
