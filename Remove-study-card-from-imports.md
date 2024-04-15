@@ -58,3 +58,23 @@ Just like before
 
 From the DICOM's serialNumber, we can find an already existing equipment which belongs to a center. From a serialNumber, we can find both equipment and center.
 If the serialNumber doesn't match any existing equipment (and center), we look for institution name and institution address to help create a new center. If those fields are empty, we pre-fill the form with 'Unknown center'. We also pre-fill the equipment with the serialNumber.
+
+
+## ShanoirUploader
+
+The GUI of ShanoirUploader also needs to be updated. From the study's detail we can get the study card nature (disabled, mandatory, optional) and adapt the GUI accordingly.
+
+If the study card is set at **mandatory**:
+
+![ShUp](https://github.com/fli-iam/shanoir-ng/assets/117283961/5e9d0b0c-986c-409b-9616-6875bc3e6555)
+
+
+If the study card is set at **optional**:
+
+![Sans titre](https://github.com/fli-iam/shanoir-ng/assets/117283961/94067228-39b8-464b-945a-821616f243ac)
+
+
+If the study card is set at **disabled**:
+
+![ShUp2](https://github.com/fli-iam/shanoir-ng/assets/117283961/76dff562-c26e-4fb0-937c-865f6a5d52fe)
+
