@@ -54,7 +54,7 @@ If the study card is set at **mandatory**:
 
 If the study card is set at **optional**:
 
-![ShUp optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/0af5b52d-a79d-4d98-b1f1-3e2f59649e11)
+![ShUp optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/b1b58e08-2662-440c-98c4-878a16a9d211)
 
 
 If the study card is set at **disabled**:
