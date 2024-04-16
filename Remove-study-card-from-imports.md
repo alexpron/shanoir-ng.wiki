@@ -54,6 +54,8 @@ If the study card is set at **mandatory**:
 
 If the study card is set at **optional**:
 
+We'll add the possibility to create centers and equipment, just like in shanoir web
+
 ![ShUp optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/b1b58e08-2662-440c-98c4-878a16a9d211)
 
 
