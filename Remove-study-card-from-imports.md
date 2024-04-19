@@ -56,11 +56,13 @@ If the study card is set at **optional**:
 
 We'll add the possibility to create centers and equipment, just like in shanoir web
 
-![ShUp optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/b1b58e08-2662-440c-98c4-878a16a9d211)
+
+![ShUp optional](https://github.com/fli-iam/shanoir-ng/assets/117283961/097c0908-c6db-44c7-a333-d64f68f9f7da)
+
 
 
 If the study card is set at **disabled**:
 
-![Study cards disabled](https://github.com/fli-iam/shanoir-ng/assets/117283961/a68d60e7-cbc4-4c46-9c0d-6c0a6a9a72ae)
+![ShUp disabled](https://github.com/fli-iam/shanoir-ng/assets/117283961/9929283f-8820-41d2-9fcf-3e9de6b5307b)
 
 
