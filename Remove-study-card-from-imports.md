@@ -61,5 +61,6 @@ We'll add the possibility to create centers and equipment, just like in shanoir 
 
 If the study card is set at **disabled**:
 
-![ShUp2](https://github.com/fli-iam/shanoir-ng/assets/117283961/ad89d523-4b36-426e-a58b-583f3a33ecf1)
+![Study cards disabled](https://github.com/fli-iam/shanoir-ng/assets/117283961/a68d60e7-cbc4-4c46-9c0d-6c0a6a9a72ae)
+
 
