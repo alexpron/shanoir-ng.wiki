@@ -4,10 +4,10 @@
 ## Release Notes v2.1.2, 2024-05-14
 - Mass NIfTI conversion
 - CoilType SYNERGY added for ofsep-import-bug-fix
-- add S to ScanningSequence for ofsep-import-bug-fix
+- Add S to ScanningSequence for ofsep-import-bug-fix
 - New properties API endpoints
 - Add examination.comment to examination-list
-- filter tasks by user
+- Filter tasks/jobs by user
 - shanoir-issue#2155: improve delete of examination
 - Migration Angular 15 to 17
 
