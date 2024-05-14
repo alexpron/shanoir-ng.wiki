@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.1.2, 2024-05-14
+## Release Notes v2.2.0, 2024-05-14
 - Mass NIfTI conversion
 - CoilType SYNERGY added for ofsep-import-bug-fix
 - Add S to ScanningSequence for ofsep-import-bug-fix
