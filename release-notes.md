@@ -3,7 +3,13 @@
 
 ## Release Notes v2.1.2, 2024-05-14
 - Mass NIfTI conversion
-- 
+- CoilType SYNERGY added for ofsep-import-bug-fix
+- add S to ScanningSequence for ofsep-import-bug-fix
+- New properties API endpoints
+- Add examination.comment to examination-list
+- filter tasks by user
+- shanoir-issue#2155: improve delete of examination
+- Migration Angular 15 to 17
 
 ## Release Notes v2.1.1, 2024-03-13
 - Security update: Keycloak, new version 23.0.5 from 20.0.0
