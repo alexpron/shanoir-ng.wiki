@@ -1,8 +1,9 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.1.2, 2024-03-xx (upcoming)
+## Release Notes v2.1.2, 2024-05-14
 - Mass NIfTI conversion
+- 
 
 ## Release Notes v2.1.1, 2024-03-13
 - Security update: Keycloak, new version 23.0.5 from 20.0.0
