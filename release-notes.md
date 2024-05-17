@@ -10,6 +10,7 @@
 - Filter tasks/jobs by user
 - shanoir-issue#2155: improve delete of examination
 - Migration Angular 15 to 17
+- Filter processed datasets in Solr
 
 ## Release Notes v2.1.1, 2024-03-13
 - Security update: Keycloak, new version 23.0.5 from 20.0.0
