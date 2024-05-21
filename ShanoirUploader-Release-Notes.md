@@ -1,3 +1,11 @@
+# v8.0.0 - 2024-05 (BIG RELEASE soon to come)
+(shanoir-uploader-8.0.0)
+- MULTI-EXAM import now possible from pacs and local disk, select multi-exams at once and copy/download them
+- Spring introduced to ShUp (AppContext), now usage of Spring as on server
+- Spring migration of entire StartupDialog
+- Bug fix for studyDate tree order from local disk (with or without DICOMDIR)
+- Removal of legacy library quartz, now usage of Spring scheduler for upload job
+
 # v8.0.0 - 2024-04
 (shanoir-uploader-8.0.0-2024-04-05T12:52:28Z.zip)
 - Fix for ShanoirUploader: no DICOMDIR import produces tree with only SeriesInstanceUIDs #2163 
