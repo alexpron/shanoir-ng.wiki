@@ -1,6 +1,7 @@
 # v8.0.0 - 2024-05 (BIG RELEASE soon to come)
 (shanoir-uploader-8.0.0)
 - MULTI-EXAM import now possible from pacs and local disk, select multi-exams at once and copy/download them
+- Bug fix for issue: exams not correctly ordered in tree by studyDate
 - Spring introduced to ShUp (AppContext), now usage of Spring as on server
 - Spring migration of entire StartupDialog
 - Bug fix for studyDate tree order from local disk (with or without DICOMDIR)
