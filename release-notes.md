@@ -1,6 +1,9 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.2.1, 2024-05-22
+- Mass NIfTI conversion: fix for /tmp space usage (disk saturation problem)
+
 ## Release Notes v2.2.0, 2024-05-14
 - Mass NIfTI conversion
 - CoilType SYNERGY added for ofsep-import-bug-fix
