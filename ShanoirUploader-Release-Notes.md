@@ -1,10 +1,12 @@
-# v8.0.0 - 2024-05 (BIG RELEASE soon to come)
-(shanoir-uploader-8.0.0)
-- MULTI-EXAM import now possible from pacs and local disk, select multi-exams at once and copy/download them
+# v8.0.0 - 2024-06 - Release Brehat (major release)
+(shanoir-uploader-8.0.0-2024-06-03T09:15:25Z.zip)
+- **MULTI-EXAM import now possible from pacs and local disk**, select multi-exams at once and copy/download them,
+what creates multiple new lines in the Import tab. It requires to finish these imports exam-by-exam, as before,
+but we can now download n-exams from pacs per patient.
 - Bug fix for issue: exams not correctly ordered in tree by studyDate
 - Spring introduced to ShUp (AppContext), now usage of Spring as on server
+- UploadJobService now running as Spring scheduler job (not Quartz anymore)
 - Spring migration of entire StartupDialog
-- Bug fix for studyDate tree order from local disk (with or without DICOMDIR)
 - Removal of legacy library quartz, now usage of Spring scheduler for upload job
 
 # v8.0.0 - 2024-04
