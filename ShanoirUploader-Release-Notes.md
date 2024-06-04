@@ -1,4 +1,8 @@
-# v8.0.0 - 2024-06 - Release Brehat (major release)
+# v8.0.0 - 2024-06-04 - Release Brehat Paon (bug fix release)
+(shanoir-uploader-8.0.0-2024-06-04T13:32:57Z.zip)
+- OFSEP-profile: disable selection list of existing subjects https://github.com/fli-iam/shanoir-ng/issues/2237
+
+# v8.0.0 - 2024-06-03 - Release Brehat (major release)
 (shanoir-uploader-8.0.0-2024-06-03T09:15:25Z.zip)
 - **MULTI-EXAM import now possible from pacs and local disk**, select multi-exams at once and copy/download them,
 what creates multiple new lines in the Import tab. It requires to finish these imports exam-by-exam, as before,
