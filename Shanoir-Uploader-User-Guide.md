@@ -51,6 +51,7 @@ Use your Shanoir username and password. If you do not have a Shanoir user accoun
 
 You can import multiple datasets at once from a PACS using a configured CSV file.
 In order to do this, got to import -> from a CSV File
+
 ![image](https://user-images.githubusercontent.com/7604176/224770666-fd54f55d-49cb-44b9-874c-1419353c36cd.png)
 
 Then select a CSV file, respecting this format:
