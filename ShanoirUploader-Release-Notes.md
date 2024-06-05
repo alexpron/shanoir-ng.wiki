@@ -1,3 +1,7 @@
+# v8.0.0 - 2024-06-05 16:13 - Release Brehat Pont Ar Prat (bug fix release)
+(shanoir-uploader-8.0.0-2024-06-05T14:14:44Z.zip)
+- Bug fix for performance issue: https://github.com/fli-iam/shanoir-ng/issues/2238
+
 # v8.0.0 - 2024-06-04 - Release Brehat Paon (bug fix release)
 (shanoir-uploader-8.0.0-2024-06-04T13:32:57Z.zip)
 - OFSEP-profile: disable selection list of existing subjects https://github.com/fli-iam/shanoir-ng/issues/2237
