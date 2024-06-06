@@ -4,8 +4,6 @@ Shanoir Uploader allows you to request a PACS and select examinations to import 
 
 ## Installation
 
-The last Shanoir Uploader release is available at [this link](https://mybox.inria.fr/f/402c5b9e98874830b3b7/?dl=1).
-
 The installation process is detailed in [this wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Installation).
 
 ## Use
