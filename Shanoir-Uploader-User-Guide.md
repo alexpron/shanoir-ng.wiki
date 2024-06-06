@@ -1,4 +1,4 @@
-Shanoir Uploader allows you to request a PACS and select examinations to import into the Shanoir database as new elements of a clinical study.
+ShanoirUploader allows you to query a PACS (or a local file system folder) and select examinations to import into the Shanoir database as new elements of a clinical study.
 
 [The Shanoir web interface](https://shanoir.irisa.fr/shanoir-ng/welcome) then allows you to administer this study and explore its content.
 
