@@ -8,13 +8,6 @@ The installation process is detailed in [this wiki](https://github.com/fli-iam/s
 
 ## Use
 
-### Proxy test
-
-At startup, Shanoir Uploader attempts to call the Shanoir server.
-If this test fails, a page allowing you to enter your network configuration parameters appears:
-
-<img width="400" alt="proxy_error" src="https://github.com/fli-iam/shanoir-ng/assets/26709236/cce5bfcd-52ff-4846-a09e-9a8ecbe0e04b">
-
 ### Profile choice and authentication
 
 If your network configuration allows access to the URL of the Shanoir web interface, then the application will ask you to choose a profile:
