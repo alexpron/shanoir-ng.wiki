@@ -27,9 +27,10 @@ You are asked to save the profile chosen in the application configuration.
 
 The profile is saved in the basic.properties file, you can reset this choice at any time or modify it with the 'profile' parameter in your basic.properties file.
 
-If the Shanoir server is accessible and a profile is entered in the basic.properties file, Shanoir Uploader displays an authentication page.
+If the Shanoir server is accessible and a profile is entered in the basic.properties file, ShanoirUploader displays an authentication page.
 
-Use your Shanoir username and password. If you do not have a Shanoir user account, you can request one on the [Shanoir web interface](https://shanoir.irisa.fr/shanoir-ng/account-request).
+Use your Shanoir username and password. If you do not have a Shanoir user account, you can request one via the Shanoir web interface [for Neurinfo](https://shanoir.irisa.fr/shanoir-ng/account-request) or [for OFSEP](https://shanoir-ofsep.irisa.fr/shanoir-ng/account-request).
+Depending on your profile "Neurinfo" (shanoir.irisa.fr) or "OFSEP" (shanoir-ofsep.irisa.fr) orient yourself to the matching server URL.
 
 ### Importing DICOM data
 
