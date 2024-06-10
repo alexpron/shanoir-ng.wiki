@@ -1,3 +1,5 @@
+Une version anglaise est disponible à [cette page](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide).
+
 Shanoir Uploader permet de requêter un PACS et d'y sélectionner des examens à importer dans la base de donnée Shanoir comme nouveaux éléments d'une étude clinique.
 
 [L'interface web Shanoir](https://shanoir.irisa.fr/shanoir-ng/welcome) permet ensuite d'administrer cette étude et d'en explorer le contenu.
@@ -15,6 +17,8 @@ Si votre configuration réseau permet d'accéder à l'url de l'interface web Sha
 ![login](https://github.com/fli-iam/shanoir-ng/assets/26709236/cfc556b1-84c1-41cd-9f52-4ad0f92d0a90)
 
 Le choix du profil dépend de votre étude d'intérêt et de l'environnement Shanoir vers lequel vous désirez importer vos examens DICOM.
+
+Vous pouvez choisir de sauvegarder le profil choisi dans la configuration de l'application. Le profil est alors sauvegardé dans le fichier basic.properties (crée dans un dossier .su_v8.0.0/ pour la version 8.0, dans votre répertoire personnel), vous pouvez modifier ce choix à tout moment en modifiant la valeur du paramète 'profile' dans le fichier basic.properties.
 
 Si le serveur Shanoir est accessible et qu'un profil est renseigné, Shanoir Uploader affiche la page d'authentification.
 
