@@ -1,4 +1,6 @@
-ShanoirUploader allows you to query a PACS (or a local file system folder) and select examinations to import into the Shanoir database as new elements of a clinical study.
+A French version is available [here](https://github.com/fli-iam/shanoir-ng/wiki/Mode-d'emploi).
+
+Shanoir Uploader allows you to query a PACS (or a local file system folder) and select examinations to import into the Shanoir database as new elements of a clinical study.
 
 [The Shanoir web interface](https://shanoir.irisa.fr/shanoir-ng/welcome) then allows you to administer this study and explore its content.
 
@@ -18,9 +20,9 @@ The choice of profile depends on your study of interest and the Shanoir environm
 
 You are asked to save the profile chosen in the application configuration.
 
-The profile is saved in the basic.properties file, you can reset this choice at any time or modify it with the 'profile' parameter in your basic.properties file.
+The profile is saved in the basic.properties file (created in a ~/.su_v8.0.0/ directory for the version 8.0), you can reset this choice at any time or modify it with the 'profile' parameter in your basic.properties file.
 
-If the Shanoir server is accessible and a profile is entered in the basic.properties file, ShanoirUploader displays an authentication page.
+If the Shanoir server is accessible and a profile is entered, Shanoir Uploader displays an authentication page.
 
 Use your Shanoir username and password. If you do not have a Shanoir user account, you can request one via the Shanoir web interface [for Neurinfo](https://shanoir.irisa.fr/shanoir-ng/account-request) or [for OFSEP](https://shanoir-ofsep.irisa.fr/shanoir-ng/account-request).
 Depending on your profile "Neurinfo" (shanoir.irisa.fr) or "OFSEP" (shanoir-ofsep.irisa.fr) orient yourself to the matching server URL.
@@ -78,3 +80,8 @@ The 2nd tab allows you to select multiple informations in order to import the DI
 
 You can import multiple datasets at once from a PACS using a configured CSV file.
 This feature is detailed on [this page](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV).
+
+#### Import a whole study from a directory
+
+Shanoir Uploader allows you to import a whole study into Shanoir or a part of this study.
+Your folder containing the study must be unzipped and following the Brain Imaging Data Structure standards.
