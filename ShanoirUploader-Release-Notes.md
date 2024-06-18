@@ -1,3 +1,8 @@
+# upcoming soon
+- Much better query filtering via PACS for the users, see below:
+- PACS Query: radio button: switch between patient and study root queries
+- PACS Query: use now patient name for study root queries as well
+
 # v8.0.0 - 2024-06-05 16:13 - Release Brehat Pont Ar Prat (bug fix release)
 (shanoir-uploader-8.0.0-2024-06-05T14:14:44Z.zip)
 - Bug fix for performance issue: https://github.com/fli-iam/shanoir-ng/issues/2238
