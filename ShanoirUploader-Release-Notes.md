@@ -3,6 +3,8 @@
 - PACS Query: radio button: switch between patient and study root queries
 - PACS Query: use now patient name for study root queries as well
 - Performance optimization: only query instances before c-move (faster c-find)
+- Order patients list in tree now alphabetically in v8
+- Order studies list now as well for study root queries
 
 # v8.0.0 - 2024-06-05 16:13 - Release Brehat Pont Ar Prat (bug fix release)
 (shanoir-uploader-8.0.0-2024-06-05T14:14:44Z.zip)
