@@ -1,4 +1,5 @@
 # upcoming soon
+- Fix for CHN NumberFormatException with instanceNumber: https://github.com/fli-iam/shanoir-ng/issues/2254
 - Much better query filtering via PACS for the users, see below:
 - PACS Query: radio button: switch between patient and study root queries
 - PACS Query: use now patient name for study root queries as well
