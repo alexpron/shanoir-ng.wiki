@@ -1,6 +1,11 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.3.0?, 2024-06-25 (upcoming)
+- Based on Java 21 Temurin now, usage of Virtual Threads
+- Fix for delete processed datasets
+- Tags on datasets
+
 ## Release Notes v2.2.1, 2024-05-22
 - Mass NIfTI conversion: fix for /tmp space usage (disk saturation problem)
 
