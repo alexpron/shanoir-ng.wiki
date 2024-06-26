@@ -1,10 +1,15 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.3.0?, 2024-06-25 (upcoming)
-- Based on Java 21 Temurin now, usage of Virtual Threads
-- Fix for delete processed datasets
-- Tags on datasets
+## Release Notes v2.3.0?, 2024-06-26
+- Bugfix on processed datasets & processing (processing display and deletion, processed datasets in solr, etc..)
+- Bugfix on study copy for preclinical subjects
+- Bugfix on studycard with dicom fields multiplicity
+- Tags on datasets (not from the interface yet)
+- Tags are now displayed in solr
+- Migration to java 21 (temurin)
+- Update swagger (API interface) to make it functional
+- Studycard policy (after import or only on demand)
 
 ## Release Notes v2.2.1, 2024-05-22
 - Mass NIfTI conversion: fix for /tmp space usage (disk saturation problem)
