@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.3.0?, 2024-06-26
+## Release Notes v2.3.0, 2024-06-26
 - Bugfix on processed datasets & processing (processing display and deletion, processed datasets in solr, etc..)
 - Bugfix on study copy for preclinical subjects
 - Bugfix on studycard with dicom fields multiplicity
