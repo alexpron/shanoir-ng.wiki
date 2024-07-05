@@ -36,6 +36,7 @@ To create an account on VIP, see https://vip.creatis.insa-lyon.fr/sign-up.html.
 
 To deploy your pipeline, its Boutiques descriptor needs to be provided to a VIP admin that will deploy it.
 
+Contact the VIP team : https://vip.creatis.insa-lyon.fr/index.html#team
 
 ### Push your docker image
 Your pipeline Docker image needs to be available either :
