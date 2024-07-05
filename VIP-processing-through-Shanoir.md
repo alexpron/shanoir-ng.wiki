@@ -7,18 +7,40 @@ Shanoir allow an authenticated user to process datasets on VIP platform pipeline
 
 Access VIP user documentation here : https://vip.creatis.insa-lyon.fr/documentation/
 
-## Containerize you pipeline
+## Containerizing you pipeline
 
-## Describe you pipeline
+Your pipeline (i.e. script, executable) needs to be packaged into a docker container.
+For that you need to :
+- [install Docker](https://docs.docker.com/engine/install/) on your machine
+- write a [Dockerfile](https://docs.docker.com/reference/dockerfile/)
+- [build the Docker](https://docs.docker.com/build/guide/intro/) image from Docker file and test it
+- [export the image](https://docs.docker.com/reference/cli/docker/image/save/) as an archive
 
-## Create an account on VIP
+You can follow this step-by-step official tutorial : https://docs.docker.com/guides/workshop/
+
+## Describing you pipeline
+
+In order to be integrated into VIP, your pipeline needs to be described following the Boutiques specification : https://github.com/boutiques/boutiques/tree/master/boutiques/schema
+
+![image](https://github.com/fli-iam/shanoir-ng/assets/59697998/eb918b7b-64a0-448c-93ac-6d959e054474)
+
+## Pushing your pipeline to VIP
+### Create a VIP user account
 To access VIP pipelines and start execution from Shanoir, the authenticated user must have previously created an account on the VIP platform.
 
 This user must have the **same email address than the Shanoir account**, so that the two accounts can be linked between the two applications.
 
 To create an account on VIP, see https://vip.creatis.insa-lyon.fr/sign-up.html.
 
-## Contact the team
+### Contact a VIP admin
+
+To deploy your pipeline, its Boutiques descriptor needs to be provided to a VIP admin that will deploy it.
+
+
+### Push your docker image
+Your pipeline Docker image needs to be available either :
+- on the Docker official public repository : https://hub.docker.com/
+- on the VIP private repository : your image needs to be provided to a VIP admin
 
 # How to process your Shanoir data on VIP
 ## Selecting dataset(s) to process
