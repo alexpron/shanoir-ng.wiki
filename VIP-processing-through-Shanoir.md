@@ -3,16 +3,24 @@
 
 Shanoir allow an authenticated user to process datasets on VIP platform pipelines. The resulting data is reintegrated into Shanoir as _processed datasets_.
 
-# How to
-## Prerequisite
+# How to deploy your pipeline on VIP
+
+Access VIP user documentation here : https://vip.creatis.insa-lyon.fr/documentation/
+
+## Containerize you pipeline
+
+## Describe you pipeline
+
+## Create an account on VIP
 To access VIP pipelines and start execution from Shanoir, the authenticated user must have previously created an account on the VIP platform.
 
 This user must have the **same email address than the Shanoir account**, so that the two accounts can be linked between the two applications.
 
 To create an account on VIP, see https://vip.creatis.insa-lyon.fr/sign-up.html.
 
-Access VIP user documentation here : https://vip.creatis.insa-lyon.fr/documentation/
+## Contact the team
 
+# How to process your Shanoir data on VIP
 ## Selecting dataset(s) to process
 
 Datasets to process through VIP pipeline are **selected through the _Dataset search (Solr)_ view**.
