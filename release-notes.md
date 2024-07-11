@@ -1,6 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.3.1, 2024-07-11
+- Second migration to java 21
+- Bugfix on tag on OFSEP server
+- Bugfix on examination update (subject update)
+- Bugfix on dataset-metadata for old datasets
+- Technical upgrade
+
 ## Release Notes v2.3.0, 2024-06-26
 - Bugfix on processed datasets & processing (processing display and deletion, processed datasets in solr, etc..)
 - Bugfix on study copy for preclinical subjects
