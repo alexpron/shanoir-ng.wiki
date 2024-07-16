@@ -3,7 +3,7 @@
 
 ## Release Notes v2.3.1, 2024-07-11
 - Second migration to java 21
-- Bugfix on tag on OFSEP server
+- Bugfix on tag on OFSEP server (study edition too slow)
 - Bugfix on examination update (subject update)
 - Bugfix on dataset-metadata for old datasets
 - Technical upgrade
