@@ -9,6 +9,12 @@ The below test cases apply for each new release of ShanoirUploader.
 | 4.  | Profile OFSEP, Import from disk - single-exam copy | see below |  ? | ? |
 | 5.  | Profile OFSEP, Import from disk - multi-exam copy | see below |  ? | ? |
 | 6.  | Profile OFSEP, Import from disk - mass import Folder | see below |  ? | ? |
+| 7.  | Profile Neurinfo, Import from PACS - single-exam download | see below |  ? | ? |
+| 8.  | Profile Neurinfo, Import from PACS - multi-exam download | see below |  ? | ? |
+| 9.  | Profile Neurinfo, Import from PACS - mass import Excel | see below |  ? | ? |
+| 10.  | Profile Neurinfo, Import from disk - single-exam copy | see below |  ? | ? |
+| 11.  | Profile Neurinfo, Import from disk - multi-exam copy | see below |  ? | ? |
+| 12.  | Profile Neurinfo, Import from disk - mass import Folder | see below |  ? | ? |
 
 # Test steps, by test case
 ## 1. Profile OFSEP, Import from PACS - single-exam download
