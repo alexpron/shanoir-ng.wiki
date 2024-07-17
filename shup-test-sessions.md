@@ -4,3 +4,4 @@
 - Download works from PACS for one exam
 - OK: new subject + new exam created, download works
 - OK: existing subject used, new exam created, download works
+## Test case 3. tested: ?
