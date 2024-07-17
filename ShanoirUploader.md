@@ -16,3 +16,4 @@ This page summarizes all documentation on ShanoirUploader.
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 * [Developer Testing C-MOVE](https://github.com/fli-iam/shanoir-ng/wiki/Developer-testing-c‐move)
 * [Test cases](https://github.com/fli-iam/shanoir-ng/wiki/shup-test-cases)
+* [Test sessions](https://github.com/fli-iam/shanoir-ng/wiki/shup-test-sessions)
