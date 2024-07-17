@@ -12,6 +12,6 @@
 
 Download works from PACS for one exam
 
-KO: Error in create new subject: with subject null (status code: 500, message: unexpected error)
+OK: new subject + exam created, download works
 
-OK: with existing subject found
+OK: existing subject used, download works
