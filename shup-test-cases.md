@@ -41,12 +41,20 @@ the existing exam.
 | 24.  | Profile Neurinfo/dev, Import from disk - mass import Folder existing subjects | see below |  ? | ? |
 
 # Test steps, by test case
-## 1. Profile OFSEP, Import from PACS - single-exam download and import
+## Test case 1. - Profile OFSEP, Import from PACS - single-exam download and import
 - Select profile OFSEP
-- Login to server
+- Login to server with user name
 - Query PACS with patient name + study date
 - Select entire exam for download
 - Verify in import tab if downloaded and READY state
 - Import into server: create new subject + new exam
 - Verify data on server: can download all series?
+
+## Test case 3. - Profile OFSEP, Import from PACS - mass import Excel new subjects
+- Select profile OFSEP
+- Login to server with user name
+- Select mass import from Excel
+- Open Excel file with at least 2 subjects and 1 exam each in PACS
+- Run import and verify, that both 2 new subjects have been created with the correct exam
+- Verify if download works
 
