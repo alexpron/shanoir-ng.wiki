@@ -17,12 +17,12 @@ the existing exam.
 | 4.  | Profile OFSEP, Import from disk - single-exam copy and import new subject | see below |  ? | ? |
 | 5.  | Profile OFSEP, Import from disk - multi-exam copy and import new subject | see below |  ? | ? |
 | 6.  | Profile OFSEP, Import from disk - mass import Folder new subjects | see below |  ? | ? |
-| 7.  | Profile Neurinfo, Import from PACS - single-exam download and import new subject | see below |  ? | ? |
-| 8.  | Profile Neurinfo, Import from PACS - multi-exam download and import new subject | see below |  ? | ? |
-| 9.  | Profile Neurinfo, Import from PACS - mass import Excel new subjects | see below |  ? | ? |
-| 10.  | Profile Neurinfo, Import from disk - single-exam copy and import new subject | see below |  ? | ? |
-| 11.  | Profile Neurinfo, Import from disk - multi-exam copy and import new subject | see below |  ? | ? |
-| 12.  | Profile Neurinfo, Import from disk - mass import Folder new subjects | see below |  ? | ? |
+| 7.  | Profile Neurinfo/dev, Import from PACS - single-exam download and import new subject | see below |  ? | ? |
+| 8.  | Profile Neurinfo/dev, Import from PACS - multi-exam download and import new subject | see below |  ? | ? |
+| 9.  | Profile Neurinfo/dev, Import from PACS - mass import Excel new subjects | see below |  ? | ? |
+| 10.  | Profile Neurinfo/dev, Import from disk - single-exam copy and import new subject | see below |  ? | ? |
+| 11.  | Profile Neurinfo/dev, Import from disk - multi-exam copy and import new subject | see below |  ? | ? |
+| 12.  | Profile Neurinfo/dev, Import from disk - mass import Folder new subjects | see below |  ? | ? |
 
 # Test cases (template), existing subject
 | No. | Name | Steps              | Result    | Comment                       | 
@@ -33,12 +33,12 @@ the existing exam.
 | 16.  | Profile OFSEP, Import from disk - single-exam copy and import existing subject | see below |  ? | ? |
 | 17.  | Profile OFSEP, Import from disk - multi-exam copy and import existing subject | see below |  ? | ? |
 | 18.  | Profile OFSEP, Import from disk - mass import Folder existing subjects | see below |  ? | ? |
-| 19.  | Profile Neurinfo, Import from PACS - single-exam download and import existing subject | see below |  ? | ? |
-| 20.  | Profile Neurinfo, Import from PACS - multi-exam download and import existing subject | see below |  ? | ? |
-| 21.  | Profile Neurinfo, Import from PACS - mass import Excel existing subjects | see below |  ? | ? |
-| 22.  | Profile Neurinfo, Import from disk - single-exam copy and import existing subject | see below |  ? | ? |
-| 23.  | Profile Neurinfo, Import from disk - multi-exam copy and import existing subject | see below |  ? | ? |
-| 24.  | Profile Neurinfo, Import from disk - mass import Folder existing subjects | see below |  ? | ? |
+| 19.  | Profile Neurinfo/dev, Import from PACS - single-exam download and import existing subject | see below |  ? | ? |
+| 20.  | Profile Neurinfo/dev, Import from PACS - multi-exam download and import existing subject | see below |  ? | ? |
+| 21.  | Profile Neurinfo/dev, Import from PACS - mass import Excel existing subjects | see below |  ? | ? |
+| 22.  | Profile Neurinfo/dev, Import from disk - single-exam copy and import existing subject | see below |  ? | ? |
+| 23.  | Profile Neurinfo/dev, Import from disk - multi-exam copy and import existing subject | see below |  ? | ? |
+| 24.  | Profile Neurinfo/dev, Import from disk - mass import Folder existing subjects | see below |  ? | ? |
 
 # Test steps, by test case
 ## 1. Profile OFSEP, Import from PACS - single-exam download and import
