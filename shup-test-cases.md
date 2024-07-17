@@ -1,5 +1,7 @@
 The below test cases apply for each new release of ShanoirUploader.
 
+We start with profile OFSEP as most distributed usage.
+
 # Test cases (template)
 | No. | Name | Steps              | Result    | Comment                       | 
 |---- | ------ | ----------------- | ----------- | ------------------------------- | 
