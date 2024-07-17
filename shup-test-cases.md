@@ -2,6 +2,12 @@ The below test cases apply for each new release of ShanoirUploader.
 
 We start with profile OFSEP as most distributed usage.
 
+It is important for ShanoirUploader to detect existing subjects automatically for the profile OFSEP.
+For the profile Neurinfo a subject proposal is made, but the user can still change this proposal.
+Two different hash functions are used depending on the profile. The same applies for existing exams:
+If an exam with the same date for the same subject exists already, the new series should be added to
+the existing exam.
+
 # Test cases (template), new subject
 | No. | Name | Steps              | Result    | Comment                       | 
 |---- | ------ | ----------------- | ----------- | ------------------------------- | 
