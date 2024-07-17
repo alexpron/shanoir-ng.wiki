@@ -2,7 +2,7 @@ The below test cases apply for each new release of ShanoirUploader.
 
 We start with profile OFSEP as most distributed usage.
 
-# Test cases (template)
+# Test cases (template), new subject
 | No. | Name | Steps              | Result    | Comment                       | 
 |---- | ------ | ----------------- | ----------- | ------------------------------- | 
 | 1.  | Profile OFSEP, Import from PACS - single-exam download and import new subject | see below |  ? | ? |
@@ -17,6 +17,10 @@ We start with profile OFSEP as most distributed usage.
 | 10.  | Profile Neurinfo, Import from disk - single-exam copy and import new subject | see below |  ? | ? |
 | 11.  | Profile Neurinfo, Import from disk - multi-exam copy and import new subject | see below |  ? | ? |
 | 12.  | Profile Neurinfo, Import from disk - mass import Folder new subjects | see below |  ? | ? |
+
+# Test cases (template), existing subject
+| No. | Name | Steps              | Result    | Comment                       | 
+|---- | ------ | ----------------- | ----------- | ------------------------------- | 
 | 13.  | Profile OFSEP, Import from PACS - single-exam download and import existing subject | see below |  ? | ? |
 | 14.  | Profile OFSEP, Import from PACS - multi-exam download and import existing subject | see below |  ? | ? |
 | 15.  | Profile OFSEP, Import from PACS - mass import Excel existing subjects | see below |  ? | ? |
