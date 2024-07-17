@@ -50,16 +50,3 @@ the existing exam.
 - Import into server: create new subject + new exam
 - Verify data on server: can download all series?
 
-# Test session, 17.07.2024
-| No. | Name | Steps              | Result    | Comment                       | 
-|---- | ------ | ----------------- | ----------- | ------------------------------- | 
-| 1.  | Profile OFSEP, Import from PACS - single-exam download | see below |  OK | ? |
-| 2.  | Profile OFSEP, Import from PACS - multi-exam download | see below |  ? | ? |
-| 3.  | Profile OFSEP, Import from PACS - mass import Excel | see below |  ? | ? |
-| 4.  | Profile OFSEP, Import from disk - single-exam copy | see below |  ? | ? |
-| 5.  | Profile OFSEP, Import from disk - multi-exam copy | see below |  ? | ? |
-| 6.  | Profile OFSEP, Import from disk - mass import Folder | see below |  ? | ? |
-
-1. Details on test case 1.: existing subject found with hash, 0010009, create new exam with new comment
-KO: Error in createSubject: with subject null (status code: 500, message: unexpected error)
-
