@@ -288,9 +288,9 @@ dk exec ofsep-qualif-solr rm -rf /var/solr/data
 
 Then restart the Solr docker (and its dependences)
 ``` shell
-dk stop ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
+dk stop ofsep-qualif-nginx ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
 ...
-dk start ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr
+dk start ofsep-qualif-nifti-conversion ofsep-qualif-datasets ofsep-qualif-solr ofsep-qualif-nginx
 ...
 ``` 
 
