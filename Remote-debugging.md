@@ -4,7 +4,7 @@ Example with **shanoir-ng-studies**
 
 # Step 1) Modify Dockerfile (/docker-compose/Dockerfile)
 
-Run the microservice, e.g. studies, to wait for remote connection on port 9912.
+Edit the microservice, e.g. studies, to wait for remote connection on port 9912.
 
 Therefore switch the lines (comment the 2. line, use the first line):
 
