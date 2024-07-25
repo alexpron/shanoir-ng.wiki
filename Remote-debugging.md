@@ -14,7 +14,7 @@ Therefore switch the lines (comment the 2. line, use the first line):
 
 # Step 2) Build new docker image
 
-Use `docker compose build studies`
+Use `docker compose build studies` (to bring your change in the Dockerfile into the container)
 
 # Step 3) Start shanoir-ng locally
 
