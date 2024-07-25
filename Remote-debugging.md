@@ -34,6 +34,9 @@ Launch projet with docker-compose or bootstrap.sh:
 `alias dcd="docker-compose -f docker-compose.yml -f docker-compose-dev.yml"`
 then you can use it in many ways: `dcd up`, `dcd build import` or `dcd up datasets`...
 
+**You should see this in the logs of studies (with docker compose logs studies):**
+`studies  | Listening for transport dt_socket at address: 9912`
+
 # Step 4) Your IDE
 
 Run and debug the microservice in your corresponding IDE.
