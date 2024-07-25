@@ -8,12 +8,15 @@ Edit the microservice, e.g. studies, to wait for remote connection on port 9912.
 
 Therefore switch the lines (comment the 2. line, use the first line):
 
-#CMD ["-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=0.0.0.0:9912", "-jar", "/shanoir-ng-studies.jar"]
+`#CMD ["-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=0.0.0.0:9912", "-jar", "/shanoir-ng-studies.jar"]`
 
-CMD ["-jar", "/shanoir-ng-studies.jar"]
+`CMD ["-jar", "/shanoir-ng-studies.jar"]`
 
+# Step 2) Build new docker image
 
-# Step 2) Start shanoir-ng locally
+Use `docker compose build studies`
+
+# Step 3) Start shanoir-ng locally
 
 Make sure your local project can write in `/var/log/shanoir-ng-logs/`.
 If not, create the directory: `sudo mkdir /var/log/shanoir-ng-logs/`
@@ -31,7 +34,7 @@ Launch projet with docker-compose or bootstrap.sh:
 `alias dcd="docker-compose -f docker-compose.yml -f docker-compose-dev.yml"`
 then you can use it in many ways: `dcd up`, `dcd build import` or `dcd up datasets`...
 
-# Step 3) Your IDE
+# Step 4) Your IDE
 
 Run and debug the microservice in your corresponding IDE.
 
