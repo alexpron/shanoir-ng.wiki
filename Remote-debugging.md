@@ -93,6 +93,7 @@ Be sure beforehand that you have updated your DockerFile
 **0) Install Spring Boot plugin**
 
 **1) Launch shanoir**
+
 In Service tab / Docker, every service should be green:
 
 ![image](https://github.com/user-attachments/assets/91a82e6d-7811-4f7c-b899-f1ec1b0507c9)
