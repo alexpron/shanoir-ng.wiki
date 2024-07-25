@@ -92,16 +92,16 @@ Be sure beforehand that you have updated your DockerFile
 
 **0) Install Spring Boot plugin**
 
-**1) Launch shanoir
+**1) Launch shanoir**
 In Service tab / Docker, every service should be green:
 
 ![image](https://github.com/user-attachments/assets/91a82e6d-7811-4f7c-b899-f1ec1b0507c9)
 
-**2) Deploy the microservice studies and click on the container
+**2) Deploy the microservice studies and click on the container**
 
 ![image](https://github.com/user-attachments/assets/ed1e2b7e-5b16-4658-ac6c-8b09fbd29bfb)
 
-**3) The logs of the application should appear, check for the following log:
+**3) The logs of the application should appear, check for the following log:**
 Listening for transport dt_socket at address: 9912
 Then click on the button on the right side of it: "Attach debugger"
 
