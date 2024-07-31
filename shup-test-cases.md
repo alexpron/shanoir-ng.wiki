@@ -44,6 +44,19 @@ the existing exam.
 | 23.  | Profile Neurinfo/dev, Import from disk - multi-exam copy and import existing subject | see below |  ? | ? |
 | 24.  | Profile Neurinfo/dev, Import from disk - mass import Folder existing subjects | see below |  ? | ? |
 
+# Test cases for OFSEP: find-by-hash
+5 test cases: profile OFSEP, adapt dev profile for OFSEP
+1) new subject not existing with hash in entire database
+test: OK, new subject created, new exam
+2) subject exists with hash in study-no-access
+test: OK, new subject created, new exam
+3) subject existing with hash in another accessible study
+test: OK, existing subject used, new exam created in other study
+4) subject existing with hash in importing study, new exam
+test: OK, existing subject used, new exam created in same study
+5) subject existing with hash in importing study, existing exam
+test: OK, existing subject used, existing exam used, double amount of series
+
 # Test steps, by test case
 ## Test case 1. - Profile OFSEP, Import from PACS - single-exam download and import
 - Select profile OFSEP
