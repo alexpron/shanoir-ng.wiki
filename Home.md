@@ -37,6 +37,9 @@ Find general information and news on our website:
 ### Derived studies
 * [Copy of datasets](https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)
 
+### Administration
+* [Statistics export](https://github.com/fli-iam/shanoir-ng/wiki/Statistics-export)
+
 ## Operations (OPS): installation, updates and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
