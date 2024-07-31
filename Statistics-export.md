@@ -19,7 +19,7 @@ Before launching download, regular expressions can be defined to **filter result
 
 # Fields description
 
-| Label | Description | Database field | Source | Format | Updatable | Note |
+| Label | Description | Database | Source | Format | :pencil: | Note |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | `patient_id` | Unique identifier of the subject in Shanoir | `subjects.subject.id`| generated (sequence) | number | :x: | |
 | `shanoir_name` | Name of the subject in Shanoir | `subjects.subject.name`| TODO | string | :x: | |
@@ -31,43 +31,23 @@ Before launching download, regular expressions can be defined to **filter result
 | `sex` | Sex of the subject in Shanoir | `subjects.subject.name`| TODO | `M` or `F` | :x: |  |
 | `birthyear` | Birth year of the subject in Shanoir | `subjects.subject.name`| Extracted from `birthdate1` | `YYYY` | :x: | |
 | `study_id` | Unique identifier of the study in Shanoir | `studies.study.id`| generated (sequence) | number | :x: | |
-| `study_name` | Name of the study in Shanoir | `studies.study.name`| generated | string | :heavy_check_mark: | |
+| `study_name` | Name of the study in Shanoir | `studies.study.name`| TODO | string | :heavy_check_mark: | |
 | `sequence_id` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated (sequence) | number | :x: | |
-| `norm_sequence_name` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | string | :heavy_check_mark: | |
-| `sequence_name` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | string | :heavy_check_mark: | |
+| `norm_sequence_name` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
+| `sequence_name` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
 | `center_id` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated (sequence) | number | :x: | |
-| `center` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | string | :heavy_check_mark: | |
-| `center_postcode` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
-| `center_city` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
-| `device_manufacturer` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
-| `device_model` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
-| `device_field_strength` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
-| `device_serial_number` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
+| `center` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
+| `center_postcode` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
+| `center_city` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
+| `device_manufacturer` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
+| `device_model` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
+| `device_field_strength` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | number (float) | :heavy_check_mark: | In Tesla (T) |
+| `device_serial_number` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :heavy_check_mark: | |
 | `examination_id` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated (sequence) | number | :x: | |
-| `examination_date` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
-| `import_date` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated (sequence) | number  | |
-| `creation_date` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated (sequence) | number sequence | |
-| `series_number` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated (sequence) | number | |
-| `protocol_type` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| generated | number sequence | |
+| `examination_date` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
+| `import_date` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | `YYYY-MM-DD` | :x: | |
+| `creation_date` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
+| `series_number` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | number | :x: | |
+| `protocol_type` | Unique identifier of the dataset in Shanoir | `datasets.dataset.id`| TODO | string | :x: | |
 | `dicom_size_mo` | Size of DICOM files on Shanoir PACS | `datasets.dataset.id`| calculated | number | :x: | In megabyte (MB) |
-| `execution` | VIP execution results | `datasets.dataset.id`| VIP | JSON | |
-
-## `examination_date`
-`YYYY-MM-DD`
-
-## `import_date`
-`YYYY-MM-DD`
-
-## `creation_date`
-`YYYY-MM-DD`
-
-## `series_number`
-
-## `protocol_type`
-Corresponding Dicom information : (0018,1030) Protocol name
-
-## `dicom_size_mo`
-In Megabyte (MB)
-
-## `execution`
-JSON
+| `execution` | VIP execution results | `datasets.dataset.id`| VIP | JSON | :x: | |
