@@ -1,6 +1,10 @@
-The below test cases apply for each new release of ShanoirUploader.
+The below test cases apply for **each new release** of ShanoirUploader.
 
-We start with profile OFSEP as most distributed usage.
+We start with **profile OFSEP** as most distributed usage.
+
+The tests should be done with all different roles: user, expert, admin. The priority is on the **user**
+**role**, as this role is the most frequent role of the ShanoirUploader users, so please test at first
+with role user.
 
 It is important for ShanoirUploader to detect existing subjects automatically for the profile OFSEP.
 For the profile Neurinfo a subject proposal is made, but the user can still change this proposal.
