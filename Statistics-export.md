@@ -19,35 +19,37 @@ Before launching download, regular expressions can be defined to **filter result
 
 # Fields description
 
+All data are exported from `datasets` microservice database.
+
 | Label | Description | Database | Source | Format | :pencil: | Note |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| `patient_id` | Subject unique id | `datasets.subject.id`| generated (sequence) | number | :x: | |
-| `shanoir_name` | Subject name | `datasets.subject.name`| TODO | string | :x: | |
-| `double_hash` | TODO | `datasets.subject.name`| TODO | string | :x: | |
-| `birthname1..3` | TODO | `datasets.subject.name`| TODO | string | :x: | |
-| `lastname1..3` | TODO | `datasets.subject.name`| TODO | string | :x: | |
-| `firstname1..3` | TODO | `datasets.subject.name`| TODO | string | :x: | |
-| `birthdate1` | Subject date of birth | `datasets.subject.name`| TODO | `YYYY-MM-DD` | :x: | always at first day of the month (01) |
-| `sex` | Subject sex | `datasets.subject.sex`| TODO | `M` or `F` | :x: |  |
-| `birthyear` | Subject birth year | year(`datasets.subject.birthdate`)| Extracted from birth date | `YYYY` | :x: | |
-| `study_id` | Study unique id | `datasets.study.id`| generated (sequence) | number | :x: | |
-| `study_name` | Study name | `datasets.study.name`| TODO | string | :heavy_check_mark: | |
-| `sequence_id` | Dataset unique id | `datasets.dataset.id`| generated (sequence) | number | :x: | |
-| `norm_sequence_name` | Dataset name | `datasets.dataset_metadata.name`| TODO | string | :heavy_check_mark: | |
-| `sequence_name` | Dataset comment | `datasets.dataset_metadata.comment`| TODO | string | :heavy_check_mark: | |
-| `center_id` | Acquisition center unique id | `datasets.center.id`| generated (sequence) | number | :x: | |
-| `center` | Acquisition center name | `datasets.center.name`| TODO | string | :heavy_check_mark: | |
-| `center_postcode` | Acquisition center postcode | `datasets.center.postal_code`| TODO | string | :heavy_check_mark: | |
-| `center_city` | Acquisition center city name | `datasets.center.city`| TODO | string | :heavy_check_mark: | |
-| `device_manufacturer` | Acquisition equipment name | `datasets.manufacturer.name`| TODO | string | :heavy_check_mark: | |
-| `device_model` | Acquisition equipment model name | `datasets.manufacturer_model.name`| TODO | string | :heavy_check_mark: | |
-| `device_field_strength` | Acquisition equipment field strength | `datasets.manufacturer_model.magnetic_field` | TODO | number (float) | :heavy_check_mark: | In Tesla (T) |
-| `device_serial_number` | Acquisition equipment serial number | `datasets.acquisition_equipment.serial_number`| TODO | string | :heavy_check_mark: | |
-| `examination_id` | Examination unique id | `datasets.examination.id`| generated (sequence) | number | :x: | |
-| `examination_date` | Examination date | `datasets.examination.examination_date`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
-| `import_date` | Acquisition import date | `datasets.dataset_acquisition.import_date`| TODO | `YYYY-MM-DD` | :x: | |
-| `creation_date` | Dataset/sequence creation date | `datasets.dataset.creation_date`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
-| `series_number` | Acquisition series number | `datasets.dataset_acquisition.sorting_index`| DICOM : (0020,0011) Series number | number | :x: | |
-| `protocol_type` | Acquisition protocol name | `datasets.mr_protocol_metadata.name`| DICOM : (0018,1030) Protocol name | string | :x: | |
-| `dicom_size_mo` | Dataset DICOM files size on Shanoir PACS | sum(`datasets.dataset_expression.size`) | calculated | number | :x: | In megabyte (MB) |
-| `execution` | VIP execution results | `datasets.dataset_property.*`| VIP | JSON | :x: | |
+| `patient_id` | Subject unique id | `subject.id`| generated (sequence) | number | :x: | |
+| `shanoir_name` | Subject name | `subject.name`| TODO | string | :x: | |
+| `double_hash` | TODO | `subject.name`| TODO | string | :x: | |
+| `birthname1..3` | TODO | `subject.name`| TODO | string | :x: | |
+| `lastname1..3` | TODO | `subject.name`| TODO | string | :x: | |
+| `firstname1..3` | TODO | `subject.name`| TODO | string | :x: | |
+| `birthdate1` | Subject date of birth | `subject.name`| TODO | `YYYY-MM-DD` | :x: | always at first day of the month (01) |
+| `sex` | Subject sex | `subject.sex`| TODO | `M` or `F` | :x: |  |
+| `birthyear` | Subject birth year | year(`subject.birthdate`)| Extracted from birth date | `YYYY` | :x: | |
+| `study_id` | Study unique id | `study.id`| generated (sequence) | number | :x: | |
+| `study_name` | Study name | `study.name`| TODO | string | :heavy_check_mark: | |
+| `sequence_id` | Dataset unique id | `dataset.id`| generated (sequence) | number | :x: | |
+| `norm_sequence_name` | Dataset name | `dataset_metadata.name`| TODO | string | :heavy_check_mark: | |
+| `sequence_name` | Dataset comment | `dataset_metadata.comment`| TODO | string | :heavy_check_mark: | |
+| `center_id` | Acquisition center unique id | `center.id`| generated (sequence) | number | :x: | |
+| `center` | Acquisition center name | `center.name`| TODO | string | :heavy_check_mark: | |
+| `center_postcode` | Acquisition center postcode | `center.postal_code`| TODO | string | :heavy_check_mark: | |
+| `center_city` | Acquisition center city name | `center.city`| TODO | string | :heavy_check_mark: | |
+| `device_manufacturer` | Acquisition equipment name | `manufacturer.name`| TODO | string | :heavy_check_mark: | |
+| `device_model` | Acquisition equipment model name | `manufacturer_model.name`| TODO | string | :heavy_check_mark: | |
+| `device_field_strength` | Acquisition equipment field strength | `manufacturer_model.magnetic_field` | TODO | number (float) | :heavy_check_mark: | In Tesla (T) |
+| `device_serial_number` | Acquisition equipment serial number | `acquisition_equipment.serial_number`| TODO | string | :heavy_check_mark: | |
+| `examination_id` | Examination unique id | `examination.id`| generated (sequence) | number | :x: | |
+| `examination_date` | Examination date | `examination.examination_date`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
+| `import_date` | Acquisition import date | `dataset_acquisition.import_date`| TODO | `YYYY-MM-DD` | :x: | |
+| `creation_date` | Dataset/sequence creation date | `dataset.creation_date`| TODO | `YYYY-MM-DD` | :heavy_check_mark: | |
+| `series_number` | Acquisition series number | `dataset_acquisition.sorting_index`| DICOM : (0020,0011) Series number | number | :x: | |
+| `protocol_type` | Acquisition protocol name | `mr_protocol_metadata.name`| DICOM : (0018,1030) Protocol name | string | :x: | |
+| `dicom_size_mo` | Dataset DICOM files size on Shanoir PACS | sum(`dataset_expression.size`) | calculated | number | :x: | In megabyte (MB) |
+| `execution` | VIP execution results | `dataset_property.*`| VIP | JSON | :x: | |
