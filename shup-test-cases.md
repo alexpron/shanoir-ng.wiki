@@ -57,6 +57,17 @@ test: OK, existing subject used, new exam created in same study
 5) subject existing with hash in importing study, existing exam
 test: OK, existing subject used, existing exam used, double amount of series
 
+# Test cases for Neurinfo: user decides and names subjects
+4 test cases: profile Neurinfo, user decides
+1) new subject not existing with hash in entire database
+test: OK, new subject created, new exam
+2) subject exists with hash in study-no-access test: OK, new subject created, new exam
+test: OK, new subject created, new exam
+3) subject existing with hash in another accessible study test: OK, existing subject used, new exam created in other study
+test: OK, as user wishes
+4) subject existing with hash in importing study, existing exam test: OK, existing subject used, existing exam used, double amount of series
+test: OK, even tested with multiple-exams
+
 # Test steps, by test case
 ## Test case 1. - Profile OFSEP, Import from PACS - single-exam download and import
 - Select profile OFSEP
