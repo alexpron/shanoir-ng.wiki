@@ -6,6 +6,9 @@ Either the user selects an existing one, or creates a new one. The identifier do
 not limit anything.
 - An existing subject in one study can be selected during the import, but can not
 be added with a new exam into another study.
+- Either an existing exam can be used or a new exam can be created. If the date is
+matching an existing exam with the same date is pre-selected.
+- A specific subject-identifier can be given on subject-study.
 
 # Profile OFSEP:
 - A unique hash is created based on patient values and using the pseudonymus tool.
@@ -23,3 +26,6 @@ The center is taken from the studycard. The subject name is cross-study and rela
 the center only, so subject 0010001 can be in study A and subject 0010002 can be in study B
 as long as the center is part of each study and a study card has been selected with the same
 center behind.
+- Either an existing exam can be used or a new exam can be created. If the date is
+matching an existing exam with the same date is pre-selected.
+- NO specific subject-identifier can be given on subject-study.
