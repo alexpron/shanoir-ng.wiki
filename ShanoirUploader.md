@@ -9,9 +9,10 @@ This page summarizes all documentation on ShanoirUploader.
 
 * [**Installation Guide**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Installation)
 * [User Guide](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide)
+* [Profiles](https://github.com/fli-iam/shanoir-ng/wiki/Profiles)
+* [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Massive upload from CSV](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
 * [System Center Configuration Manager (SCCM) Packaging Guide](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-SCCM)
-* [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 * [Developer Testing C-MOVE](https://github.com/fli-iam/shanoir-ng/wiki/Developer-testing-c‐move)
