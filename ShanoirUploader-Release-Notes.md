@@ -1,11 +1,13 @@
 # v9.0.0 (upcoming)
 - Final development for Profile Neurinfo (**many bug fixes**: filter exams + subject study by subject, disable existing subject when new subject name entered, select exam with same date in case)
-- All 7 test cases working locally and in production (neurinfo+ofsep)
+- Full support for both profiles: https://github.com/fli-iam/shanoir-ng/wiki/Profiles
+- All 7 profile test cases working locally and in production (neurinfo+ofsep)
 - Fixes for Profile OFSEP: add subject to other study, if existing
 - Mass import via Excel file, v1 (switch from CSV to Excel, new columns added, profile taken into consideration)
 - Big refactor: all know centered around ImportJobs
 - Account added to menu bar
 - Import tab: import list: always in the same order now
+- Patient sex: extended for "O", in case of Phantom data
 
 # v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido (feature release)
 (shanoir-uploader-8.0.0-2024-07-01T13:25:22Z.zip)
