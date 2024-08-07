@@ -5,8 +5,8 @@
 - Fixes for Profile OFSEP: add subject to other study, if existing
 - Mass import via Excel file, v1 (switch from CSV to Excel, new columns added, profile taken into consideration)
 - Big refactor: all know centered around ImportJobs
-- Account added to menu bar
-- Import tab: import list: always in the same order now
+- Account name of user logged-in added to menu bar
+- Import tab: import list: always in the same order now (no switches anymore)
 - Patient sex: extended for "O", in case of Phantom data
 
 # v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido (feature release)
