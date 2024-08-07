@@ -9,6 +9,7 @@
 - Big refactor: all know centered around ImportJobs
 - Account name of user logged-in added to menu bar
 - Import tab: import list: always in the same order now (no switches anymore)
+- Import-from-disk: keep same exam open and use n-times for copy (faster testing)
 - Patient sex: extended for "O", in case of Phantom data
 
 # v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido (feature release)
