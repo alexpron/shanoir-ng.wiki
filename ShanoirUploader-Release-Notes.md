@@ -1,4 +1,5 @@
 # v9.0.0 - 2024-08-07
+- Code now on Java 21, but exec available in Java 17 (to keep in line with update-delay in hospitals)
 - Final development for Profile Neurinfo (**many bug fixes**: filter exams + subject study by subject, disable existing subject when new subject name entered, select exam with same date in case)
 - Full support for both profiles: https://github.com/fli-iam/shanoir-ng/wiki/Profiles
 - All 7 profile test cases working locally and in production (neurinfo+ofsep)
