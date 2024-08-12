@@ -4,6 +4,9 @@
 ## Release Notes v2.3.2, 2024-08-xx
 - No more redirecting Users to homepage when opening a page requiring to be Expert or Admin
 - Fix error message when creating an account with an already existing email address
+- (not merged yet) Study's history
+- (not merged yet) Tag creation: autofocus and validate with 'Enter' key
+- (not merged yet) Show full content of cell on mouse-hover
 
 ## Release Notes v2.3.1, 2024-07-11
 - Second migration to java 21
