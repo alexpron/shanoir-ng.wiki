@@ -2,7 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.3.2, 2024-08-xx
-- Do not redirect Users to /home when opening a page requiering to be Expert or Admin
+- Do not redirect Users to /home when opening a page requiring to be Expert or Admin
 - Fix error message when creating an account with an already existing email address
 
 ## Release Notes v2.3.1, 2024-07-11
