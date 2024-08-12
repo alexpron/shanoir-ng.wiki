@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.3.2, 2024-08-xx
+- Do not redirect Users to /home when rights
 
 ## Release Notes v2.3.1, 2024-07-11
 - Second migration to java 21
