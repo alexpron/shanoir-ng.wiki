@@ -11,8 +11,8 @@
 - Import tab: import list: always in the same order now (no switches anymore)
 - Import-from-disk: keep same exam open and use n-times for copy (faster testing)
 - Patient sex: extended for "O", in case of Phantom data
-- Progress bar added for download from pacs (as very long sometimes)
-- Bug fix: import-from-disk: corrupted serie found and ignore
+- Progress bar added for copy or download from pacs (as very long sometimes)
+- Bug fix: import-from-disk: corrupted serie found and ignore them now (e.g. SR modalities etc.)
 
 # v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido (feature release)
 (shanoir-uploader-8.0.0-2024-07-01T13:25:22Z.zip)
