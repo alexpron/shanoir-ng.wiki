@@ -1,4 +1,4 @@
-# v9.0.0 - 2024-08-07
+# v9.0.0 - 2024-08-13
 (shanoir-uploader-9.0.0-2024-08-07T07:55:32Z.zip)
 - Code now on Java 21, but exec available in Java 17 (to keep in line with update-delay in hospitals)
 - Final development for Profile Neurinfo (**many bug fixes**: filter exams + subject study by subject, disable existing subject when new subject name entered, select exam with same date in case)
@@ -11,6 +11,8 @@
 - Import tab: import list: always in the same order now (no switches anymore)
 - Import-from-disk: keep same exam open and use n-times for copy (faster testing)
 - Patient sex: extended for "O", in case of Phantom data
+- Progress bar added for download from pacs (as very long sometimes)
+- Bug fix: import-from-disk: corrupted serie found and ignore
 
 # v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido (feature release)
 (shanoir-uploader-8.0.0-2024-07-01T13:25:22Z.zip)
