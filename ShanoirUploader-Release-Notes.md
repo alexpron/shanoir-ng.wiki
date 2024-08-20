@@ -1,6 +1,7 @@
 # v9.0.0 - 2024-08-20
 (shanoir-uploader-9.0.0-2024-08-20T08:25:12Z.zip)
 - DownloadOrCopy report added
+- Mass import via Excel file: auto-create all: manufacturer + model + equipment + empty study card
 - Progress bar added for copy or download from pacs (as very long sometimes)
 - Bug fix: import-from-disk: corrupted serie found and ignore them now (e.g. SR modalities etc.)
 
