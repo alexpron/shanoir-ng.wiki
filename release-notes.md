@@ -4,6 +4,7 @@
 ## Release Notes v2.3.2, 2024-08-xx
 - **OHIF-viewer migration from v2 to v3 (big step)**, now on latest v3.9.74
 - No more redirecting Users to homepage when opening a page requiring to be Expert or Admin
+- Fix for import date filter in Solr search
 - Fix error message when creating an account with an already existing email address
 - Fix for very big series with n-folder for their images (VHD)
 - Fix for Bruker import: select study card (as MR)
