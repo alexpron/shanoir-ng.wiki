@@ -6,6 +6,8 @@
 - No more redirecting Users to homepage when opening a page requiring to be Expert or Admin
 - Fix error message when creating an account with an already existing email address
 - Fix for very big series with n-folder for their images (VHD)
+- Legacy architecture pattern: open-session-in-view removed from microservices import, users
+and studies
 - (not merged yet) Study's history
 - (not merged yet) Tag creation: autofocus and validate with 'Enter' key
 - (not merged yet) Show full content of cell on mouse-hover
