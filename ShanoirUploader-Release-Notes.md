@@ -19,7 +19,7 @@
 - Import-from-disk: keep same exam open and use n-times for copy (faster testing)
 - Patient sex: extended for "O", in case of Phantom data
 
-# v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido (feature release)
+# v8.0.0 - 2024-07-01 15:24 - Release Brehat Plage Du Guerzido
 (shanoir-uploader-8.0.0-2024-07-01T13:25:22Z.zip)
 - New feature: enter birthDate and studyDate manually, instead of using DatePicker (faster for old dates)
 - Fix for CHN NumberFormatException with instanceNumber: https://github.com/fli-iam/shanoir-ng/issues/2254
