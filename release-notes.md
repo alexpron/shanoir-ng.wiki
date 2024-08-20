@@ -6,7 +6,7 @@
 - No more redirecting Users to homepage when opening a page requiring to be Expert or Admin
 - Fix for import date filter in Solr search
 - Fix error message when creating an account with an already existing email address
-- Fix for very big series with n-folder for their images (VHD)
+- Fix for very big series with n-folder for their images (VHD + zip file import (not ShUp))
 - Fix for Bruker import: select study card (as MR)
 - Legacy architecture pattern: open-session-in-view removed from microservices import, users
 and studies
