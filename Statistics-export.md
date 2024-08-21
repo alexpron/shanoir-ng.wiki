@@ -20,7 +20,8 @@ Before launching download, regular expressions can be defined to **filter result
 # Fields description
 
 All data are exported from `datasets` microservice database.
-:memo: = editable after import
+
+:pencil: = editable after import
 
 | Label | Description | Database | Source | Format | :pencil: | Note |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
