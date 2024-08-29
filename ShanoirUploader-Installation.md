@@ -2,7 +2,7 @@
 
 # Installation Guide
 This page describes the installation of ShanoirUploader,
-starting from version **v6.0.3** (includes v6.0.4 + v7.0.0 + v7.0.1 + v8.0.0).
+starting from version **v6.0.3** (includes v6.0.4 + v7.0.0 + v7.0.1 + v8.0.0 and v9.0.0).
 
 ## Introduction
 ShanoirUploader is written in Java. Following the slogan of Java, write once run everywhere,
@@ -10,14 +10,15 @@ it runs on Windows, MacOS and Linux.
 
 ## Requirements
 * You may require Administrator rights on your machine to do the installation.
-* ShanoirUploader 8.0.0 requires now **Java 17** installed.
-* ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date)
-* ShanoirUploader 6.0.0 requires Java 8
+* ShanoirUploader 9.0.0 requires **Java 21** installed.
+* ShanoirUploader 8.0.0 requires **Java 17** installed.
+* ShanoirUploader 7.0.1 requires Java 8 or 11 (depending on date).
+* ShanoirUploader 6.0.0 requires Java 8.
 * Until today the choice of the Java Runtime
 Environment (JRE) of one specific vendor did not make a difference. See here an example how to
 install: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
 * **ATTENTION**: for the **[OFSEP project](https://ofsep.org)**, using version **"shanoir-uploader-v7.0.1_2021_04_13"** of ShanoirUploader PLEASE INSTALL **Java 8**!!!
-Java 17 is required for the latest version on GitHub. The OFSEP version will not work with Java 11; and require extra
+Java 21 is required for the latest version on GitHub. The OFSEP version will not work with Java 11; and require extra
 configuration with Java 9 or Java 10 ("--add-modules java.xml.bind"). This is related to the evolution of Java:
 JAXB libraries, used by ShUp, have been deactivated by default in Java 9 and Java 10 and entirely removed in Java 11+.
 * Please set your **JAVA_HOME** (System Preferences - Env variables) to the folder of the Java installation.
@@ -94,7 +95,7 @@ otherwise.
 configuration. In that case please edit the file dicom_server.properties and test with querying the pacs directly.
 
 # Guide d'installation
-Cette page décrit l'installation de ShanoirUploader, à partir de la version **v6.0.3**  (v6.0.4 + v7.0.0 + v7.0.1 + v8.0.0 inclus).
+Cette page décrit l'installation de ShanoirUploader, à partir de la version **v6.0.3**  (v6.0.4 + v7.0.0 + v7.0.1 + v8.0.0 + v9.0.0 inclus).
 
 ## Introduction
 ShanoirUploader est écrit en Java. Suivant le slogan de Java, "write once run everywhere",
@@ -102,9 +103,10 @@ il fonctionne sur Windows, MacOS et Linux.
 
 ## Prérequis
 * Vous pouvez avoir besoin des droits d'administrateur sur votre machine pour effectuer l'installation
-* ShanoirUploader 8.0.0 nécessite maintentant **Java 17** installé.
-* ShanoirUploader 7.0.1 nécessite Java 8 ou 11 (en fonction de date)
-* ShanoirUploader 6.0.0 nécessite Java 8
+* ShanoirUploader 9.0.0 nécessite maintenant **Java 21** installé.
+* ShanoirUploader 8.0.0 nécessite **Java 17**.
+* ShanoirUploader 7.0.1 nécessite Java 8 ou 11 (en fonction de date).
+* ShanoirUploader 6.0.0 nécessite Java 8.
 * Jusqu'à aujourd'hui le choix du Java Runtime Environement (JRE) d'un fournisseur spécifique n'a pas fait de différence.
 Voir ici un exemple comment installer: [Oracle Installation](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html).
 * **ATTENTION** : pour le [projet OFSEP](https://ofsep.org), en utilisant la version **"shanoir-uploader-v7.0.1_2021_04_13"** de ShanoirUploader VEUILLEZ INSTALLER **Java 8** !!! Java 17 est requis pour la dernière version sur GitHub. La version OFSEP ne fonctionnera pas avec Java 11 ; et nécessitent une configuration supplémentaire avec Java 9 ou Java 10 ("--add-modules java.xml.bind"). Ceci est lié à l'évolution de Java : les bibliothèques JAXB, utilisées par ShUp, ont été désactivées par défaut dans Java 9 et Java 10 et entièrement supprimées dans Java 11+.
