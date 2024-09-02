@@ -4,6 +4,7 @@
 ## Release Notes v2.3.2, 2024-08-xx
 - **OHIF-viewer migration from v2 to v3 (big step)**, now on latest v3.9.74
 (see more here https://project.inria.fr/shanoir/new-version-of-viewer-ohif-integrated/)
+- OHIF viewer: select 1-10 timepoints to compare examinations in one view (browser tab)
 - No more redirecting Users to homepage when opening a page requiring to be Expert or Admin
 - Fix for import date filter in Solr search
 - Fix error message when creating an account with an already existing email address
@@ -11,8 +12,8 @@
 - Fix for Bruker import: select study card (as MR)
 - Legacy architecture pattern: open-session-in-view removed from microservices import, users
 and studies
-- (not merged yet) Study's history
-- (not merged yet) Tag creation: autofocus and validate with 'Enter' key
+- Study's history: study-admins can now see all events, that happened on their study
+- (not merged yet) Tag creation: auto-focus and validate with 'Enter' key
 - (not merged yet) Show full content of cell on mouse-hover
 
 ## Release Notes v2.3.1, 2024-07-11
