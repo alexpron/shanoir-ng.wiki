@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.3.2, 2024-08-xx
+## Release Notes v2.3.2, 2024-09-xx
 - **OHIF-viewer migration from v2 to v3 (big step)**, now on latest v3.9.74
 (see more here https://project.inria.fr/shanoir/new-version-of-viewer-ohif-integrated/)
 - OHIF viewer: select 1-10 timepoints to compare examinations in one view (browser tab)
