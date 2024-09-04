@@ -14,7 +14,7 @@
 - Solr search: fix for import date filter in facets (left column)
 - Solr search: show full content of cell in table with on-mouse-over
 - Fix error message when creating an account with an already existing email address
-- Fix for very big series with n-folder for their images (VHD + zip file import (not ShUp))
+- Fix for very big series with n-folders for their images (VHD + zip file import (not ShUp))
 - Fix for Bruker import: select study card (as MR)
 - Legacy architecture pattern: open-session-in-view removed from microservices import, users
 and studies
