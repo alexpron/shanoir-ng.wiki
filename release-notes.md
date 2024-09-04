@@ -1,21 +1,24 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.3.2, 2024-09-xx
-- **OHIF-viewer migration from v2 to v3 (big step)**, now on latest v3.9.74
+## Release Notes v2.3.2, 2024-09-10
+- **Web GUI: New tree view**: keep study tree always open and open details on the right
+(see more here: https://project.inria.fr/shanoir/new-study-tree-navigation/)
+- **OHIF-viewer migration from v2 to v3 (big step)**, now on latest **v3.9.74**
 (see more here https://project.inria.fr/shanoir/new-version-of-viewer-ohif-integrated/)
 - OHIF viewer: select 1-10 timepoints to compare examinations in one view (browser tab)
-- Important security hot fix on com.mysql:mysql-connector-j
+- **Study's history**: study-admins can now see all events, that happened on their study
+- Important **security hot fix** on com.mysql:mysql-connector-j
+- **Security update**: latest version of Keycloak migrated (**v25.0.4**)
 - No more redirecting Users to homepage when opening a page requiring to be Expert or Admin
-- Fix for import date filter in Solr search
+- Solr search: fix for import date filter in facets (left column)
+- Solr search: show full content of cell in table with on-mouse-over
 - Fix error message when creating an account with an already existing email address
 - Fix for very big series with n-folder for their images (VHD + zip file import (not ShUp))
 - Fix for Bruker import: select study card (as MR)
 - Legacy architecture pattern: open-session-in-view removed from microservices import, users
 and studies
-- Study's history: study-admins can now see all events, that happened on their study
 - Tag creation: auto-focus and validate with 'Enter' key
-- Show full content of cell on mouse-hover
 
 ## Release Notes v2.3.1, 2024-07-11
 - Second migration to java 21
