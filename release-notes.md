@@ -7,6 +7,7 @@
 - **OHIF-viewer migration from v2 to v3 (big step)**, now on latest **v3.9.74**
 (see more here https://project.inria.fr/shanoir/new-version-of-viewer-ohif-integrated/)
 - OHIF viewer: select 1-10 timepoints to compare examinations in one view (browser tab)
+- New download options: all DICOM files (unzipped) in one folder
 - **Study's history**: study-admins can now see all events, that happened on their study
 - Important **security hot fix** on com.mysql:mysql-connector-j
 - **Security update**: latest version of Keycloak migrated (**v25.0.4**)
