@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.3.2, 2024-09-10
+## Release Notes v2.3.2, 2024-09-17?
 - **Web GUI: New tree view**: keep study tree always open and open details on the right
 (see more here: https://project.inria.fr/shanoir/new-study-tree-navigation/)
 - **OHIF-viewer migration from v2 to v3 (big step)**, now on latest **v3.9.74**
