@@ -42,3 +42,8 @@ On your production environment you have two options to adapt the above storage t
 2. You use the Named Volumes with **volume drivers** etc. and configure your corresponding solution
 
 Take care of the final backup of your corresponding storage space for all data above.
+
+In our config the volumes **datasets-data**, **dcm4chee-arc-storage-data** and **studies-data** are hosted directly on a NAS.
+The other volumes are local to the VM. In terms of volume, it is mainly the first two (datasets-data, dcm4chee-arc-storage-data)
+that are big (NIfTI and DICOM files). _studies-data_ and _extra-data_ contain the additional files attached to studies or datasets.
+We are in the order of 10 gigabytes for studies-data. extra-data is almost empty so we did not deport it.
