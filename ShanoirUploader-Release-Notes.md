@@ -1,3 +1,7 @@
+# v9.0.0 - 2024-10-22
+(shanoir-uploader-9.0.0-2024-10-22T10:00:36Z.zip) compiled with Java 17
+- Fix for special chars in import-from-disk (square or French chars)
+
 # v9.0.0 - 2024-08-20
 (shanoir-uploader-9.0.0-2024-08-20T08:25:12Z.zip) compiled with Java 17
 - DownloadOrCopy report added
