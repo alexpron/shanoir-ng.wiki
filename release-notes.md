@@ -1,6 +1,9 @@
 # Release Notes
 (put latest release always on top of the page)
 
+## Release Notes v2.4.1, 2024-10-xx (upcoming)
+- 
+
 ## Release Notes v2.4.0, 2024-10-01
 - **Web GUI: New tree view**: keep study tree always open and open details on the right
 (see more here: https://project.inria.fr/shanoir/new-study-tree-navigation/)
