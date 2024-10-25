@@ -1,5 +1,7 @@
 # v9.0.0 - 2024-10-22
 (shanoir-uploader-9.0.0-2024-10-22T10:00:36Z.zip) compiled with Java 17
+- Tree view: number of images added after seriesDescription
+- Query PACS: Telemis: order series alphabetically (by seriesDescription), if seriesNumber missing from pacs
 - Introduction of profile OFSEP-VHD and OFSEP-VHD-Qualif for Neurinfo
 - Fix for search in pacs (c-find query): usage of IPP only fixed (no patient name)
 - Fix for special chars in import-from-disk NO-DICOMDIR (square or French chars)
