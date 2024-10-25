@@ -1,5 +1,6 @@
 # v9.0.0 - 2024-10-22
 (shanoir-uploader-9.0.0-2024-10-22T10:00:36Z.zip) compiled with Java 17
+- Introduction of profile OFSEP-VHD and OFSEP-VHD-Qualif for Neurinfo
 - Fix for search in pacs (c-find query): usage of IPP fixed to query pacs
 - Fix for special chars in import-from-disk NO-DICOMDIR (square or French chars)
 
