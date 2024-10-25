@@ -5,6 +5,8 @@
 - Introduction of profile OFSEP-VHD and OFSEP-VHD-Qualif for Neurinfo
 - Fix for search in pacs (c-find query): usage of IPP only fixed (no patient name)
 - Fix for special chars in import-from-disk NO-DICOMDIR (square or French chars)
+- Always replace local properties: profiles.properties and endpoint.properties, to allow the addition of new
+profiles and the addition of new endpoints within the same version
 
 # v9.0.0 - 2024-08-20
 (shanoir-uploader-9.0.0-2024-08-20T08:25:12Z.zip) compiled with Java 17
