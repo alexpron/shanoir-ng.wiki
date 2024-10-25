@@ -1,6 +1,7 @@
 # v9.0.0 - 2024-10-22
 (shanoir-uploader-9.0.0-2024-10-22T10:00:36Z.zip) compiled with Java 17
-- Fix for special chars in import-from-disk (square or French chars)
+- Fix for search in pacs (c-find query): usage of IPP fixed to query pacs
+- Fix for special chars in import-from-disk NO-DICOMDIR (square or French chars)
 
 # v9.0.0 - 2024-08-20
 (shanoir-uploader-9.0.0-2024-08-20T08:25:12Z.zip) compiled with Java 17
