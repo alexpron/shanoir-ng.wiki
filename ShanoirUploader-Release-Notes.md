@@ -1,4 +1,4 @@
-# v9.0.0 - 2024-10-22
+# v9.0.0 - 2024-10-25
 (shanoir-uploader-9.0.0-2024-10-25T09:16:33Z.zip) compiled with Java 17
 - Tree view: number of images added after seriesDescription
 - Query PACS: Telemis: order series alphabetically (by seriesDescription), if seriesNumber missing from pacs
