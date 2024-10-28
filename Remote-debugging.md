@@ -27,11 +27,11 @@ You can use development mode below, but you do not have to, so a simple
 
 Launch projet with docker-compose or bootstrap.sh: 
  - in the root folder: 
-   - `docker-compose -f docker-compose.yml -f docker-compose-dev.yml build`,
-   - `docker-compose -f docker-compose.yml -f docker-compose-dev.yml up`.
+   - `docker-compose -f docker-compose-dev.yml -f docker-compose-dev-front.yml build`,
+   - `docker-compose -f docker-compose-dev.yml -f docker-compose-dev-front.yml up`.
 
 **Note:** you can create a nice alias in your `~/.bashrc` (or equivalent, `.zshrc` on mac): 
-`alias dcd="docker-compose -f docker-compose.yml -f docker-compose-dev.yml"`
+`alias dcd="docker-compose -f docker-compose-dev.yml -f docker-compose-dev-front.yml"`
 then you can use it in many ways: `dcd up`, `dcd build import` or `dcd up datasets`...
 
 **You should see this in the logs of studies (with docker compose logs studies):**
