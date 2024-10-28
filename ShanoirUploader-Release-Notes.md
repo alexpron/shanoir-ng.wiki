@@ -1,10 +1,13 @@
-# v9.0.0 - 2024-10-25
-(shanoir-uploader-9.0.0-2024-10-25T09:16:33Z.zip) compiled with Java 17
+# v9.0.0 - 2024-10-28
+(shanoir-uploader-9.0.0-2024-10-28T09:33:06Z.zip) compiled with Java 17
+- Fix Neurinfo: in case of images download error: set import directly on ERROR state
+- Fix Neurinfo: Query PACS: order series alphabetically (by seriesDescription), if seriesNumber missing from pacs
+- Neurinfo: Better log for PrivateSiemensCSANonImageStorage: transfer capabilities (issue with pacs)
+- Neurinfo: Introduction of profile OFSEP-VHD and OFSEP-VHD-Qualif for Neurinfo
+- Multi-exam-download-report summary, added to download report
 - Tree view: number of images added after seriesDescription
-- Query PACS: Telemis: order series alphabetically (by seriesDescription), if seriesNumber missing from pacs
-- Introduction of profile OFSEP-VHD and OFSEP-VHD-Qualif for Neurinfo
-- Fix for search in pacs (c-find query): usage of IPP only fixed (no patient name)
-- Fix for special chars in import-from-disk NO-DICOMDIR (square or French chars)
+- Fix Bordeaux: for search in pacs (c-find query): usage of IPP only fixed (no patient name)
+- Fix OFSEP: for special chars in import-from-disk NO-DICOMDIR (square or French chars)
 - Always replace local properties: profiles.properties and endpoint.properties, to allow the addition of new
 profiles and the addition of new endpoints within the same version
 
