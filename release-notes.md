@@ -1,9 +1,11 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.4.1, 2024-10-xx (upcoming)
+## Release Notes v2.4.1, 2024-11-04 (upcoming)
 - New tree view: filter by subject name alphabetically, or by id, or by keyword
 - Stats download export (OFSEP), now as async task in Job list, to avoid connection timeout in hospital env
+- Ignore series, with BurnedInAnnotation == YES, by default and do not import them
+- New releases of ShanoirUploader, see here: https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes
 
 ## Release Notes v2.4.0, 2024-10-01
 - **Web GUI: New tree view**: keep study tree always open and open details on the right
