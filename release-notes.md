@@ -6,6 +6,7 @@
 - Stats download export (OFSEP), now as async task in Job list, to avoid connection timeout in hospital env
 - Ignore series, with BurnedInAnnotation == YES, by default and do not import them
 - New releases of ShanoirUploader, see here: https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes
+- We used to convert and store niftis at the import, this is not the case anymore. We are now able to delete, study by study, the existing niftis (for environemental, or financial purpose). Please send us an email in case you want the niftis of your study deleted.
 
 ## Release Notes v2.4.0, 2024-10-01
 - **Web GUI: New tree view**: keep study tree always open and open details on the right
