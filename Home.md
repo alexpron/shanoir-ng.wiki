@@ -2,11 +2,15 @@
 
 - The Shanoir-NG Wiki is the first source of information.
 - From this Wiki all additional informations will be linked.
-- Some additional documentations (mostly old) can be found in /shanoir-ng/docs folder.
 
 Find general information and news on our website:
 * [Project Shanoir](https://project.inria.fr/shanoir/)
 * [News](https://project.inria.fr/shanoir/news/)
+
+>[!NOTE]
+> Some additional documentations (mostly deprecated) can be found in [/shanoir-ng/docs](https://github.com/fli-iam/shanoir-ng/tree/develop/docs) folder.
+
+
 
 ## Users
 ### User tutorial
