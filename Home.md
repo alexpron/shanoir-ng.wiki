@@ -19,4 +19,3 @@
 > in the [/shanoir-ng/docs](https://github.com/fli-iam/shanoir-ng/tree/develop/docs) 
 > folder.
 
-
