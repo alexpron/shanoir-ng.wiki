@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.4.1, 2024-11-04 (upcoming)
+## Release Notes v2.5.0, 2024-11-05
 - New tree view: filter by subject name alphabetically, or by id, or by keyword
 - Stats download export (OFSEP), now as async task in Job list, to avoid connection timeout in hospital env
 - Ignore series, with BurnedInAnnotation == YES, by default and do not import them
