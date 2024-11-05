@@ -68,13 +68,9 @@ Find general information and news on the Shanoir website:
 
 ### Shanoir Architecture (Macro + Micro)
 
-* [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
 
 #### Microservices
-* [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
-* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 * [How to add a new micro-service](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-microservice-to-shanoir-ng)
-
 
 #### Imports and exports
 * [Imports overview](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
@@ -92,6 +88,7 @@ Find general information and news on the Shanoir website:
 * [Remove study cards from import](https://github.com/fli-iam/shanoir-ng/wiki/Remove-study-card-from-imports)
 
 #### Security/Keycloak
+* [Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak)
 * [Securing Keycloak](https://github.com/fli-iam/shanoir-ng/wiki/Keycloak-Securing)
 
 #### DCM4CHEE (internal PACS of Shanoir-NG)
@@ -108,7 +105,9 @@ Find general information and news on the Shanoir website:
 #### Viewers
 * [OHIF-Viewer](https://github.com/fli-iam/shanoir-ng/wiki/ohif-viewer)
 
-
+#### Miscelleaneous 
+* [Integration of new MS Boutiques](https://github.com/fli-iam/shanoir-ng/wiki/Integration-Boutiques)
+* [Challenge scores](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Challenge-scores-microservice-design)
 
 
 ## Operations (OPS): Shanoir Instance Administration
