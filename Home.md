@@ -1,71 +1,52 @@
 # Welcome to the Wiki of Shanoir‐NG !
 
 - The Shanoir-NG Wiki is the first source of information.
-- From this Wiki all additional informations will be linked.
+- From this Wiki all additional information will be linked.
 
 Find general information and news on our website:
 * [Project Shanoir](https://project.inria.fr/shanoir/)
 * [News](https://project.inria.fr/shanoir/news/)
 
 >[!NOTE]
-> Some additional documentations (mostly deprecated) can be found in [/shanoir-ng/docs](https://github.com/fli-iam/shanoir-ng/tree/develop/docs) folder.
+> Some additional documentation (mostly deprecated) can be found 
+> in the [/shanoir-ng/docs](https://github.com/fli-iam/shanoir-ng/tree/develop/docs) 
+> folder.
 
 
 
 ## Users
-### User tutorial
+### Main tutorials
 * [User tutorial](https://github.com/fli-iam/shanoir-ng/wiki/User-Tutorial)
+* [ShanoirUploader User Guide](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide)
 
-### Roles and rights
-* [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
-* [Specification on data user agreement (DUA)](https://github.com/fli-iam/shanoir-ng/wiki/data-user-agreement)
-* [Specification on access by center limitation](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-visualization-limit-by-center)
-
-### Solr search/downloads
-* [Search specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
-* [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
-
-### Study storage volume
-* [Specifications](https://github.com/fli-iam/shanoir-ng/wiki/Study-storage-volume)
-
-### Subject tags
-* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
-* [Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
-
-### ShanoirUploader
-* [ShanoirUploader Wiki](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader)
-
+### Features Tutorial
+#### Shanoir
+1. [Subject Tags Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)
+2. [Copy of datasets](https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)
+3. [Statistics export](https://github.com/fli-iam/shanoir-ng/wiki/Statistics-export)
 ### Virtual Imaging Platform (VIP)
 * [VIP processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/VIP-processing-through-Shanoir)
 
-### Derived studies
-* [Copy of datasets](https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)
 
-### Administration
-* [Statistics export](https://github.com/fli-iam/shanoir-ng/wiki/Statistics-export)
 
 ### Shanoir & ShanoirUploader Pseudonymization process
 * [Pseudonymization](https://github.com/fli-iam/shanoir-ng/wiki/Pseudonymization)
 
 ## Operations (OPS): installation, updates and maintenance (administration)
-What do I have to do to install Shanoir-NG on a new server?
+### Installation 
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
 
 ### Maintenance
 * [Scheduled tasks](https://github.com/fli-iam/shanoir-ng/wiki/Scheduled-tasks)
+
+### Configuration
 * [Storage](https://github.com/fli-iam/shanoir-ng/wiki/storage)
 * [Import from PACS configuration](https://github.com/fli-iam/shanoir-ng/wiki/import-from-pacs-configuration)
+* [Connection with a VIP instance](Configuring-connection-with-a-VIP-instance)
 
-### Virtual Imaging Platform (VIP)
-* [Configuring connection with a VIP instance](Configuring-connection-with-a-VIP-instance)
 
 ## Developers (DEV)
-
-### Roadmap
-* [Roadmap process](https://github.com/fli-iam/shanoir-ng/wiki/roadmap-process)
-* [Roadmap](https://github.com/fli-iam/shanoir-ng/issues?q=is%3Aopen+is%3Aissue+label%3AROADMAP)
-* [Release notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
 
 ### Shanoir-NG-REST-API
 * [REST-Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/REST-Tutorial)
@@ -156,3 +137,25 @@ We can redeploy on qualif:
 
 ### Virtual Imaging Platform (VIP)
 * [VIP executions source code](https://github.com/fli-iam/shanoir-ng/wiki/VIP-executions-source-code)
+
+## Shanoir Project Management
+
+* [Project Shanoir](https://project.inria.fr/shanoir/)
+
+### Roadmap
+* [Roadmap process](https://github.com/fli-iam/shanoir-ng/wiki/roadmap-process)
+* [Roadmap](https://github.com/fli-iam/shanoir-ng/issues?q=is%3Aopen+is%3Aissue+label%3AROADMAP)
+* [Release notes](https://github.com/fli-iam/shanoir-ng/wiki/release-notes)
+
+### Functional specifications
+#### Roles and rights
+* [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
+* [Specification on data user agreement (DUA)](https://github.com/fli-iam/shanoir-ng/wiki/data-user-agreement)
+* [Specification on access by center limitation](https://github.com/fli-iam/shanoir-ng/wiki/Dataset-visualization-limit-by-center)
+#### Solr search/downloads
+* [Search specification](https://github.com/fli-iam/shanoir-ng/wiki/Solr)
+* [Download options](https://github.com/fli-iam/shanoir-ng/wiki/download-options)
+#### Study storage volume
+* [Specifications](https://github.com/fli-iam/shanoir-ng/wiki/Study-storage-volume)
+### Subject tags
+* [Specification](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS)
