@@ -32,7 +32,7 @@ Find general information and news on our website:
 ### Shanoir & ShanoirUploader Pseudonymization process
 * [Pseudonymization](https://github.com/fli-iam/shanoir-ng/wiki/Pseudonymization)
 
-## Operations (OPS): installation, updates and maintenance (administration)
+## Shanoir Instance Administration (OPS)
 ### Installation 
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)
