@@ -12,8 +12,6 @@
 ## [Project Management Documentation]()
 
 
-## Deprecated but sometimes useful documentation
-
 >[!NOTE]
 > Some additional documentation (mostly deprecated) can be found 
 > in the [/shanoir-ng/docs](https://github.com/fli-iam/shanoir-ng/tree/develop/docs) 
