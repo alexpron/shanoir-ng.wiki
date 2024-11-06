@@ -1,6 +1,6 @@
 # Welcome to the Wiki of Shanoir‐NG !
 
-- The Shanoir-NG Wiki is the first source of information.
+- The Shanoir-NG Wiki is the main source of information about Shanoir
 - From this Wiki all additional information will be linked.
 
 ## [Users Documentation](shanoir-users-doc.md)                                                      
