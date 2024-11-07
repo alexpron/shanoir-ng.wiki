@@ -1,6 +1,6 @@
 This section gives the minimal instructions for bootstrapping a Shanoir development environment.
 
-1. Install Shanoir Requirements 
+1. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
 
 2. Add the following line in your **/etc/hosts** :
   ```
