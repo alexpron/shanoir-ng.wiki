@@ -5,7 +5,7 @@
 > - The Shanoir-NG Wiki is the main source of information about Shanoir-NG
 > - From this Wiki all additional information will be linked.
 
-## [Users Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-users-doc)                                                      
+## [Users Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Users-Documentation)                                                      
 
 ## [Developers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-dev-doc)
 
