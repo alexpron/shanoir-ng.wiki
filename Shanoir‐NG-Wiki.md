@@ -1,4 +1,4 @@
-:wave: **Welcome on the Shanoir-NG Wiki ! **
+:wave:  **Welcome on the Shanoir-NG Wiki !**
 
 
 > [!IMPORTANT]  
