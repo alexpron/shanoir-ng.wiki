@@ -11,7 +11,7 @@
 
 ## [Maintainers Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Maintainer-Documentation)
 
-## [Project Management Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-project-management-doc)
+## [Project Management Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Project-Management-Documentation)
 
 
 >[!NOTE]
