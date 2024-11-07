@@ -7,7 +7,7 @@
 
 ## [Users Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Users-Documentation)                                                      
 
-## [Developers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-dev-doc)
+## [Developers Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Developers-Documentation)
 
 ## [Maintainers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-maintainer-doc)
 
