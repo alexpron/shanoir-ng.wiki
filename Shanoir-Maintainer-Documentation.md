@@ -1,4 +1,4 @@
-## Operations (OPS): Shanoir Instance Administration
+## Shanoir Instance Administration (OPS)
 
 ### Installation
 
