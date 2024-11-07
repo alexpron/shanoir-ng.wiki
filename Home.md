@@ -4,13 +4,13 @@
 - From this Wiki all additional information will be linked.
 - From this Wiki all additional information will be linked.
 
-## [Users Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-users-doc.md)                                                      
+## [Users Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-users-doc)                                                      
 
-## [Developers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-dev-doc.md)
+## [Developers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-dev-doc)
 
-## [Maintainers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-maintainer-doc.md)
+## [Maintainers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-maintainer-doc)
 
-## [Project Management Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-project-management-doc.md)
+## [Project Management Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-project-management-doc)
 
 
 >[!NOTE]
