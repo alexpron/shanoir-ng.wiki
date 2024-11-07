@@ -1,7 +1,9 @@
-# Welcome to the Wiki of Shanoir‐NG !
+:wave:#  Welcome on the Shanoir-NG Wiki ! 
 
-- The Shanoir-NG Wiki is the main source of information about Shanoir
-- From this Wiki all additional information will be linked.
+
+> [!IMPORTANT]  
+> - The Shanoir-NG Wiki is the main source of information about Shanoir-NG
+> - From this Wiki all additional information will be linked.
 
 ## [Users Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-users-doc)                                                      
 
