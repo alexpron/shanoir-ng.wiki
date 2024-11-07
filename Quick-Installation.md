@@ -19,7 +19,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 ```
 
 >[!WARNING] 
-> ```bootstrap.sh``` is destructive: It will wipe out the external
+> ```bootstrap.sh``` is destructive: it will wipe out the external
 volumes configured. Do not  use on it a production host !
 
 Once the bootstrap is complete, go on to the [FIRST RUN](#first-run) section to
