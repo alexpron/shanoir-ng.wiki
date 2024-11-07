@@ -9,7 +9,7 @@
 
 ## [Developers Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Developers-Documentation)
 
-## [Maintainers Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-maintainer-doc)
+## [Maintainers Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Maintainer-Documentation)
 
 ## [Project Management Documentation](https://github.com/alexpron/shanoir-ng/wiki/shanoir-project-management-doc)
 
