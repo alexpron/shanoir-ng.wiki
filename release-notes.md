@@ -3,6 +3,7 @@
 
 ## Release Notes v2.5.1?, 2024-11-xx (upcoming)
 - Feature: delete subject: display list of linked studies and attention on consequences
+- Feature: delete exam as async task in jobs
 
 ## Release Notes v2.5.0, 2024-11-05
 - New tree view: filter by subject name alphabetically, or by id, or by keyword
