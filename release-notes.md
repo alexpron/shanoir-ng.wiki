@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.5.1?, 2024-11-xx (upcoming)
+- Fix manual import of processed datasets
 - Fix: avoid empty subject names now in shanoir (create subject) and filter beginning/trailing spaces in subject names in the tree to show an even better alphabetical order
 - Feature: delete subject: display list of linked studies and attention on consequences
 - Feature: delete exam as async task in jobs
