@@ -2,7 +2,7 @@ This documents aims to describe the contribution workflow the shanoir-ng code re
 
 ## Pull requests
 
-A contributor may submit a pull request, based on the branch [develop]. This pull request may be accepted if the following requirements are met :
+A contributor may submit a pull request, based on the branch `develop`. This pull request may be accepted if the following requirements are met :
 
 1. The code quality meets up our requirement.
 2. When applicable, the code should provides it’s own integration/system/unit tests.
@@ -18,7 +18,6 @@ When accepted, the submitted code becomes part of the "develop" branch, meaning 
 
 Acceptation is performed by one of the project’s committers. The current commiters are :
 * Michael Kain - michael.kain@inria.fr
-* Yao Yao - yao.yao@inria.fr
 * Julien Louis - julien.louis@inria.fr
 
 Regular contributors are invited to ask to become committers if they wish. Any request is approved by the Shanoir Consortium’s Executive Committee.
@@ -29,7 +28,7 @@ Regular contributors are invited to ask to become committers if they wish. Any r
 ### 1 - Code quality requirements
 #### Java
 
-Code quality requirement is based on google's coding rules for java: https://google.github.io/styleguide/javaguide.html
+Code quality requirement is based on google's coding rules for java: [https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html)
 
 Specific for Shanoir:
 - Javadoc is not mandatory everywhere, it has to be done on complex methods/class to specify the comportement of the method and the value expected for the arguments.
@@ -58,10 +57,10 @@ _This section is under construction._
 
 #### SQL scripts
 
-SQL scripts have to be created in shanoir-ng/db_changes/[datasets/studies/import/users]/[XXXX]_[description].sql 
+SQL scripts have to be created as `shanoir-ng/db_changes/[datasets/studies/import/users]/[XXXX]_[description].sql` where
 
-- [XXXX] a number incremented from the last SQL script written in this folder.
-- [description] a description of the pull request, and if possible the issue number #XXX
+- `[XXXX]` is a number incremented from the last SQL script written in this folder.
+- `[description]` a description of the pull request, and if possible the issue number #XXX
 
 ### 2 - Unit tests
 
@@ -71,7 +70,7 @@ However beans and "easy methods" and accessors may not be tested.
 
 ### 3 - Integration tests
 
-Integration tests are currently managed by selenium in shanoir-test folder. If you have the time, such a test would be welcome.
+Integration tests are currently managed by selenium in `shanoir-test` folder. If you have the time, such a test would be welcome.
 
 More will come for the testing of APIs.
 
@@ -79,14 +78,15 @@ More will come for the testing of APIs.
 
 We use a classic git flow.
 
-- master=> This branch is never unstable, it is merged from develop every week before the release.
-- develop => This is the branch on which every new branch should start and where every pull requests should end.
-- shanoir-issue#XXX => Feature of bugfix branch forked from develop and merged in develop at the end of its life.
-- shanoir-hotfix#XXX => Feature of bugfix on production. Forked from master then remerged in master AND develop.
+- `master`=> This branch is never unstable, it is merged from develop every week before the release.
+- `develop` => This is the branch on which every new branch should start and where every pull requests should end.
+- `shanoir-issue#XXX` => Feature of bugfix branch forked from develop and merged in develop at the end of its life.
+- `shanoir-hotfix#XXX` => Feature of bugfix on production. Forked from master then remerged in master AND develop.
 
 XXX = github issue.
 
-/!\ when creating a pull request, ALWAYS link it to its issue.
+>[!IMPORTANT]
+> When creating a pull request, ALWAYS link it to its issue.
 
 ### 5 - Pull requests
 
