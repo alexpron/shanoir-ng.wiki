@@ -1,6 +1,6 @@
 ## Requirements
 
-Install Docker Desktop
+Install Docker Desktop (https://docs.docker.com/desktop/setup/install/windows-install/)
 
 Install WSL Linux 64bits
 Run Docker in admin mode
