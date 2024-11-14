@@ -1,148 +1,11 @@
-## Windows User
-* Install Docker Desktop
-    - Install WSL Linux 64bits
-    - Run Docker in admin mode
-    - Delete, if needed, %appData%/Docker/settings.json (Docker will create another one, see https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976/6)
-    
-* Install Java 21
-    - Download and install : https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
-    - Add enviromnent variable :
-      		On Windows (as environment variable): JAVA_HOME = C:\Program Files\Java\jdk-21.0.1
-      		On Mac (in your .bashrc or .zshrc file): export JAVA_HOME=$(/usr/libexec/java_home)
-
-* Install Maven
-    - Download : https://maven.apache.org/download.cgi
-    - Install : https://maven.apache.org/install.html
-    
-* Install NodeJS (+npm)
-    - Download : https://nodejs.org/en/download/
-    
-* Add a repository to maven (your_path_to_apache_folder\apache\conf\settings.xml or mvn help:effective-settings to check path) :
-     <profile>
-     <id>shanoir</id>
-     <repositories>
-       <repository>
-         <id>shanoir-uploader</id>
-         <name>shanoir-uploader-repo</name>
-         <url>http://shanoir.gforge.inria.fr/doku.php?id=intern:shanoiruploader</url>
-       </repository>
-     </repositories>
-   </profile>
-   
-* Configure git to change end of line caracters to windows' instead of linux' :
-    git config --global core.autocrlf input
-    
-    
-* Add this line to C:\Windows\System32\drivers\etc\hosts :
-    127.0.0.1 shanoir-ng-nginx viewer
-    
-* Fork GitHub project
-* Clone
-* Edit .env file and set SHANOIR_MIGRATION=init
-
-* Using locally built docker images
-* Run "mvn clean install -DskipTests" in shanoir-ng/shanoir-ng-parent/ folder
-* Run docker-compose -f docker-compose-dev.yml up --build in shanoir-ng/
-
-* Using github packages images
-* Run docker-compose up --build in shanoir-ng/
-
-* Load data manually from Docker Desktop :
-    - Open terminal in database microservice
-    - Run command : mysql -uroot -ppassword
-    - use users;
-    - Copy/paste the content of the scripts (src/main/resources/scripts/import.sql from shanoir-ng/shanoir-ng-datasets/users/import/studies)
+## Requirements
 
 
-Shanoir  : https://shanoir-ng-nginx/shanoir-ng/home
+The installation of Shanoir-NG happens in three steps:
+1. BUILD
+2. CONFIGURE 
+3. DEPLOY
 
-Keycloak : http://localhost:8080/auth/admin/master/console/#/realms/shanoir-ng/roles
-
-
-## DEPLOY
-* Install docker and docker-compose:
-    * https://docs.docker.com/install/
-    * https://docs.docker.com/compose/install/
-* Make sur docker has enough memory to run Shanoir (6Gb should be enough)
-* If you are on your **developer/local machine**:
-    * Configure your local **/etc/hosts** (for windows, C:/Windows/System32/drivers/etc/hosts) and add:
-	* 127.0.0.1       shanoir-ng-nginx
-    * For windows 7, increase your RAM and set the port redirection (8080 and 443) for the virtual box.
-* If you are on a **dedicated server** (e.g. shanoir-ng.irisa.fr):
-    * By default Shanoir-NG is installed with the host shanoir-ng-nginx and the scheme http (dev setup)
-    * If you are on a dedicated server (e.g. shanoir-ng.irisa.fr) you will have to do manual adaptions (we tried to automate as much as possible in a given time and there is still a way to go, but here we are currently)
-        1. Keycloak: Open **/docker-compose/keycloak/cfg/shanoir-ng-realm.json** and change **redirectUris** and **webOrigins**
-	    2. Spring Boot: Open **/.env** and change the host and scheme of all three properties in the file
-	    3. Docker Compose: Open **/docker-compose.yml** and change the **container_name** of Nginx to e.g. shanoir-ng.irisa.fr. This is necessary, that e.g. ms users and the Keycloak CLI client can access to Keycloak (resolve the host name)
-	    4. Angular: Open **/shanoir-ng-front/config/webpack.config.js** and change **SHANOIR_NG_URL_SCHEME** and **SHANOIR_NG_URL_HOST**
-    * **Attention:** you will have to re-compile your code after these changes with Maven!!!
-* Just in case you have some old stuff of Shanoir-NG in your docker environment:
-    * **docker system prune -a**
-    * **docker volume prune**
-    * **Attention:** this will clean your entire docker system!
-* Go to the root folder (/shanoir-ng) and execute **docker-compose up --build**
-    * **Attention:** the file .env in the root folder is used to set environment variables
-and will not be found if you run docker-compose elsewhere; results in errors after
-* Access to shanoir-ng: https://shanoir-ng-nginx
-
-If you want to login, please configure a user in Keycloak.
-
-Please note, that the MS Users does for security reasons not publicly expose his REST-interface.
-
-# Requirements
-
-To build and deploy Shanoir, you will need:
-* Java 21 (since migration to Spring Boot 3.1.2)
-* docker (https://docs.docker.com/install/)
-* docker-compose 3 (https://docs.docker.com/compose/install/)
-* maven 3
-* at least 10GB of available RAM
-
-# Installation of Shanoir NG
-
-The installation of Shanoir NG happens in three steps :
-* BUILD
-* CONFIGURE 
-* DEPLOY
-
-The TL;DR section gives the minimal for bootstrapping a development environment.
-The following sections give detailed informations about each step.
-
-### TL;DR
-
-The default docker-compose configuration is well-suited for a development
-environment. Each microservice is hosted in a separate container and the
-application data are stored in named volumes.
-
-Shanoir is now based on github packages for the microservices images.
-If you want to build your own 'local' images, you have to run shanoir with docker-compose-dev.yml file.
-
-Before deploying, some configuration is required:
-
-* add the following line in your **/etc/hosts** (so that
-  https://shanoir-ng-nginx/ is reachable from your web browser):
-  ```
-  127.0.0.1  shanoir-ng-nginx viewer
-  ```
-* if docker is not running natively and thus you are using docker-machine
-  (windows/macos users), you will need to tune the virtualbox machine:
-    * increase the amount of allocated RAM
-    * set up tcp port redirections (at least for 8080 and 443)
-
-The **bootstrap.sh** script automates the build and the deployment of shanoir.
-
-**WARNING: this script is destructive** (as it will wipe out the external
-volumes configured in the docker-compose.yml). It is not recommended to use on a
-production host.
-
-To deploy shanoir from scratch on a development machine you can just launch the
-following command and have a coffee.
-```
-./bootstrap.sh --clean
-```
-
-Once the bootstrap is complete, go on to the [FIRST RUN](#first-run) section to
-create the initial users.
 
 ## BUILD
 
@@ -179,7 +42,7 @@ Procedure:
 
 ## CONFIGURE
 
-Shanoir is configured with environment variables. It is mostly handled with a a
+Shanoir-NG is configured with environment variables. It is mostly handled with a a
 set of *facade* variables named `SHANOIR_*` (which cover the most typical
 setups).
 
@@ -294,4 +157,95 @@ https://docs.docker.com/storage/volumes/
 ## Migrations
 
 TODO
+
+## Windows User
+* Install Docker Desktop
+    - Install WSL Linux 64bits
+    - Run Docker in admin mode
+    - Delete, if needed, %appData%/Docker/settings.json (Docker will create another one, see https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976/6)
+    
+* Install Java 21
+    - Download and install : https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
+    - Add enviromnent variable :
+      		On Windows (as environment variable): JAVA_HOME = C:\Program Files\Java\jdk-21.0.1
+      		On Mac (in your .bashrc or .zshrc file): export JAVA_HOME=$(/usr/libexec/java_home)
+
+* Install Maven
+    - Download : https://maven.apache.org/download.cgi
+    - Install : https://maven.apache.org/install.html
+    
+* Install NodeJS (+npm)
+    - Download : https://nodejs.org/en/download/
+    
+* Add a repository to maven (your_path_to_apache_folder\apache\conf\settings.xml or mvn help:effective-settings to check path) :
+     <profile>
+     <id>shanoir</id>
+     <repositories>
+       <repository>
+         <id>shanoir-uploader</id>
+         <name>shanoir-uploader-repo</name>
+         <url>http://shanoir.gforge.inria.fr/doku.php?id=intern:shanoiruploader</url>
+       </repository>
+     </repositories>
+   </profile>
+   
+* Configure git to change end of line caracters to windows' instead of linux' :
+    git config --global core.autocrlf input
+    
+    
+* Add this line to C:\Windows\System32\drivers\etc\hosts :
+    127.0.0.1 shanoir-ng-nginx viewer
+    
+* Fork GitHub project
+* Clone
+* Edit .env file and set SHANOIR_MIGRATION=init
+
+* Using locally built docker images
+* Run "mvn clean install -DskipTests" in shanoir-ng/shanoir-ng-parent/ folder
+* Run docker-compose -f docker-compose-dev.yml up --build in shanoir-ng/
+
+* Using github packages images
+* Run docker-compose up --build in shanoir-ng/
+
+* Load data manually from Docker Desktop :
+    - Open terminal in database microservice
+    - Run command : mysql -uroot -ppassword
+    - use users;
+    - Copy/paste the content of the scripts (src/main/resources/scripts/import.sql from shanoir-ng/shanoir-ng-datasets/users/import/studies)
+
+
+Shanoir  : https://shanoir-ng-nginx/shanoir-ng/home
+
+Keycloak : http://localhost:8080/auth/admin/master/console/#/realms/shanoir-ng/roles
+
+
+## DEPLOY
+* Install docker and docker-compose:
+    * https://docs.docker.com/install/
+    * https://docs.docker.com/compose/install/
+* Make sur docker has enough memory to run Shanoir (6Gb should be enough)
+* If you are on your **developer/local machine**:
+    * Configure your local **/etc/hosts** (for windows, C:/Windows/System32/drivers/etc/hosts) and add:
+	* 127.0.0.1       shanoir-ng-nginx
+    * For windows 7, increase your RAM and set the port redirection (8080 and 443) for the virtual box.
+* If you are on a **dedicated server** (e.g. shanoir-ng.irisa.fr):
+    * By default Shanoir-NG is installed with the host shanoir-ng-nginx and the scheme http (dev setup)
+    * If you are on a dedicated server (e.g. shanoir-ng.irisa.fr) you will have to do manual adaptions (we tried to automate as much as possible in a given time and there is still a way to go, but here we are currently)
+        1. Keycloak: Open **/docker-compose/keycloak/cfg/shanoir-ng-realm.json** and change **redirectUris** and **webOrigins**
+	    2. Spring Boot: Open **/.env** and change the host and scheme of all three properties in the file
+	    3. Docker Compose: Open **/docker-compose.yml** and change the **container_name** of Nginx to e.g. shanoir-ng.irisa.fr. This is necessary, that e.g. ms users and the Keycloak CLI client can access to Keycloak (resolve the host name)
+	    4. Angular: Open **/shanoir-ng-front/config/webpack.config.js** and change **SHANOIR_NG_URL_SCHEME** and **SHANOIR_NG_URL_HOST**
+    * **Attention:** you will have to re-compile your code after these changes with Maven!!!
+* Just in case you have some old stuff of Shanoir-NG in your docker environment:
+    * **docker system prune -a**
+    * **docker volume prune**
+    * **Attention:** this will clean your entire docker system!
+* Go to the root folder (/shanoir-ng) and execute **docker-compose up --build**
+    * **Attention:** the file .env in the root folder is used to set environment variables
+and will not be found if you run docker-compose elsewhere; results in errors after
+* Access to shanoir-ng: https://shanoir-ng-nginx
+
+If you want to login, please configure a user in Keycloak.
+
+Please note, that the MS Users does for security reasons not publicly expose his REST-interface.
 
