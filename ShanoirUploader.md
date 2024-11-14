@@ -7,10 +7,11 @@ It can access images on the file system too, with or without DICOMDIR.
 
 This page summarizes all documentation on ShanoirUploader.
 
+* [**Releases**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Releases)
 * [**Installation Guide**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Installation)
 * [User Guide](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide)
-* [Profiles](https://github.com/fli-iam/shanoir-ng/wiki/Profiles)
 * [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
+* [Profiles](https://github.com/fli-iam/shanoir-ng/wiki/Profiles)
 * [Massive upload from CSV](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
 * [System Center Configuration Manager (SCCM) Packaging Guide](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-SCCM)
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
