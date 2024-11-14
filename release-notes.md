@@ -7,7 +7,7 @@
 - Feature: delete subject: display list of linked studies and attention on consequences
 - Feature: delete exam as async task in jobs
 
-## Release Notes v2.5.1, 2024-11-14 (hotfix)
+## Release Notes v2.5.1, 2024-11-13 (hotfix)
 - Fix for create-subject (new) with ShUp (see issue https://github.com/fli-iam/shanoir-ng/issues/2497)
 
 ## Release Notes v2.5.0, 2024-11-05
