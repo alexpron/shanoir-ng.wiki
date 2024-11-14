@@ -1,3 +1,8 @@
+# v9.0.0 - 2024-11-14
+() compiled with Java 17
+- Fix Neurinfo: c-move without queryInstances, use file names sent by PACS instead
+- Extension Fed-BioMed: login panel "Connect later" button added, to provide a serverless startup
+
 # v9.0.0 - 2024-10-28
 (shanoir-uploader-9.0.0-2024-10-28T09:33:06Z.zip) compiled with Java 17
 - Fix Neurinfo: in case of images download error: set import directly on ERROR state
