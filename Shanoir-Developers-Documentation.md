@@ -4,8 +4,8 @@
   follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
 
 ### Shanoir-NG Developer Installation
-#### [Requirements](https://github.com/alexpron/shanoir-ng/wiki/Requirements) 
 #### [Quick Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
+#### [Installation Step by Step](https://github.com/alexpron/shanoir-ng/wiki/Developper-Installation-Step-by-Step)
 
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
