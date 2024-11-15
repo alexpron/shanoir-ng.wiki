@@ -3,9 +3,10 @@
 
 ## Release Notes v2.5.2?, 2024-11-xx (upcoming)
 - Fix manual import of processed datasets and tree display
-- Fix: avoid empty subject names now in shanoir (create subject) and filter beginning/trailing spaces in subject names in the tree to show an even better alphabetical order
 - Feature: delete subject: display list of linked studies and attention on consequences
-- Feature: delete exam as async task in jobs
+- Feature: delete exam as async task in jobs and included fixes
+- Ops: bootstrap.sh adapted for docker-compose-dev.yml
+- New release of ShanoirUploader, see here: https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes
 
 ## Release Notes v2.5.1, 2024-11-13 (hotfix)
 - Fix for create-subject (new) with ShUp (see issue https://github.com/fli-iam/shanoir-ng/issues/2497)
@@ -16,6 +17,7 @@
 - Ignore series, with BurnedInAnnotation == YES, by default and do not import them
 - New releases of ShanoirUploader, see here: https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes
 - We used to convert and store niftis at the import, this is not the case anymore. We are now able to delete, study by study, the existing niftis (for environmental, or financial purpose). Please send us an email in case you want the niftis of your study deleted.
+- Fix: avoid empty subject names now in shanoir (create subject) and filter beginning/trailing spaces in subject names in the tree to show an even better alphabetical order
 
 ## Release Notes v2.4.0, 2024-10-01
 - **Web GUI: New tree view**: keep study tree always open and open details on the right
