@@ -1,50 +1,10 @@
 ## Linux Installation Instructions
 
-# Installation of Shanoir NG
-
 The installation of Shanoir NG happens in three steps :
 * BUILD
 * CONFIGURE 
 * DEPLOY
 
-The TL;DR section gives the minimal for bootstrapping a development environment.
-The following sections give detailed informations about each step.
-
-### TL;DR
-
-The default docker-compose configuration is well-suited for a development
-environment. Each microservice is hosted in a separate container and the
-application data are stored in named volumes.
-
-Shanoir is now based on github packages for the microservices images.
-If you want to build your own 'local' images, you have to run shanoir with docker-compose-dev.yml file.
-
-Before deploying, some configuration is required:
-
-* add the following line in your **/etc/hosts** (so that
-  https://shanoir-ng-nginx/ is reachable from your web browser):
-  ```
-  127.0.0.1  shanoir-ng-nginx viewer
-  ```
-* if docker is not running natively and thus you are using docker-machine
-  (windows/macos users), you will need to tune the virtualbox machine:
-    * increase the amount of allocated RAM
-    * set up tcp port redirections (at least for 8080 and 443)
-
-The **bootstrap.sh** script automates the build and the deployment of shanoir.
-
-**WARNING: this script is destructive** (as it will wipe out the external
-volumes configured in the docker-compose.yml). It is not recommended to use on a
-production host.
-
-To deploy shanoir from scratch on a development machine you can just launch the
-following command and have a coffee.
-```
-./bootstrap.sh --clean
-```
-
-Once the bootstrap is complete, go on to the [FIRST RUN](#first-run) section to
-create the initial users.
 
 ## BUILD
 
