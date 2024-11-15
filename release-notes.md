@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.5.2?, 2024-11-xx (upcoming)
+- Feature: solr search detects keywords and switches automatically to expert mode
 - Performance optimization on subject list loading (see Ican 3.000 subject list)
 - Shorten acquisition names in tree (acquisitions with many datasets)
 - Fix manual import of processed datasets and tree display
