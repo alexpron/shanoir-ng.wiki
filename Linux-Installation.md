@@ -36,9 +36,6 @@ Procedure:
   docker-compose build
   ```
   
-* In order to use these built images, when running "docker compose" command,
-  you have to precise docker-compose-dev.yml file.
-  Otherwise, github packages are used by default.
 
 ## CONFIGURE
 
@@ -92,10 +89,11 @@ Name                  | Value             | Description                         
 ## DEPLOY
 
 For all the following commands, if you want to deploy locally built images,
-you have to add "-f docker-compose-dev.yml" argument to the "docker compose up" command.
+you have to add `-f docker-compose-dev.yml` argument to the `docker compose up` command.
 
-0. ensure all containers are stopped and all volumes are destroyed (**CAUTION:
-   this destroys all external volumes defined in docker-compose.yml**) 
+0. ensure all containers are stopped and all volumes are destroyed 
+ >[!WARNING]
+ >this destroys all external volumes defined in docker-compose .yml file used (either docker-compose-dev.yml or docker-compose.yml)
    ```
    fig down -v
    ```
