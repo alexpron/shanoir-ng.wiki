@@ -3,6 +3,7 @@
 
 ## Release Notes v2.5.2?, 2024-11-xx (upcoming)
 - Performance optimization on subject list loading (see Ican 3.000 subject list)
+- Shorten acquisition names in tree (acquisitions with many datasets)
 - Fix manual import of processed datasets and tree display
 - Feature: delete subject: display list of linked studies and attention on consequences
 - Feature: delete exam as async task in jobs and included fixes
