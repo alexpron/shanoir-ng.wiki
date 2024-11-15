@@ -8,8 +8,9 @@ The installation of Shanoir NG happens in three steps :
 
 ## BUILD
 
-The build consists of two stages: build the microservices and build the docker
-images.
+The build consists of two stages: 
+1. build the microservices 
+2. build the docker images
 
 In the source tree, each microservice is located in a separate `shanoir-ng-*/`
 directory containing a maven project. `shanoir-ng-parent` is a meta-project that
