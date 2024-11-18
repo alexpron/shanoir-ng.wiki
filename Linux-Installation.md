@@ -75,10 +75,6 @@ Name                  | Value             | Description                         
       `shanoir-ng-nginx`)
   * in production, you should have a the relevant A/AAAA configured in your DNS
     zone
-* If docker is not running natively and thus you are using docker-machine
-  (windows/macos users), you will need to tune the virtualbox machine:
-    * increase the amount of allocated RAM
-    * set up tcp port redirections (at least for 8080 and 443)
 * The TLS configuration provided by the nginx container is permissive and not
   guaranteed to be up-to-date. You should not rely on it for facing the public
   internet. In production you should rather have a separate HTTP reverse-proxy,
