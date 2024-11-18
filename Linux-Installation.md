@@ -104,24 +104,24 @@ you have to add `-f docker-compose-dev.yml` argument to the `docker compose up` 
 1. deploy the database containers and wait until they are ready to accept
    incoming connections
    ```
-   docker-compose up -d database keycloak-database
+   docker-compose up -d database keycloak-database -f docker-compose-dev.yml
    ```
 
 2. initialise the keycloak container, then start it
    ```
-   docker-compose run --rm -e SHANOIR_MIGRATION=init keycloak
-   docker-compose up -d keycloak
+   docker-compose run --rm -e SHANOIR_MIGRATION=init keycloak 
+   docker-compose up -d keycloak -f docker-compose-dev.yml
    ```
 
 3. initialise each microservice
    ```
    for ms in users studies datasets import preclinical ; do
-       docker-compose run --rm -e SHANOIR_MIGRATION=init "$ms"
+       docker-compose run --rm -e SHANOIR_MIGRATION=init "$ms" 
    done
    ```
 
 4. start the remaining containers
    ```
-   docker-compose up -d
+   docker-compose up -d -f docker-compose-dev.yml
    ```
 
