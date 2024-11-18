@@ -30,11 +30,6 @@
 8. Add the following line to `C:\Windows\System32\drivers\etc\hosts`: 
    `127.0.0.1 shanoir-ng-nginx viewer`
 
-## Cloning Shanoir-NG Repository
-Fork GitHub project
-
-Clone
-
 ## BUILD 
 
 Edit `.env` file and set `SHANOIR_MIGRATION=init`
