@@ -4,7 +4,7 @@
 
 What do I have to do to install a Shanoir-NG instance on a new server?
 
-* [Deployment](https://github.com/alexpron/shanoir-ng/)
+* [Deployment](https://github.com/alexpron/shanoir-ng/wiki/Developper-Installation-Step-by-Step)
 * [Deployment of shanoir-ng-dev, see installation notes](https://github.com/fli-iam/shanoir-ng/wiki/Installation-notes)(deprecated ?)
 
 ### Configuration
