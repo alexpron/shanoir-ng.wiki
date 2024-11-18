@@ -21,3 +21,5 @@
 * [Build and run Shanoir front with docker-compose via volume sharing](https://github.com/fli-iam/shanoir-ng/wiki/build-and-run-shanoir-front-with-docker-compose-via-volume-sharing)
 * [Installation of Bruker2Dicom, Dicom2Nifti docker image](https://github.com/fli-iam/shanoir-ng/wiki/Installation-of-Bruker2Dicom-and-Dicom2Nifti)
 * [How redeploy a single container using docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/How-to-redeploy-a-single-micro-service-using-docker-compose)
+
+### [REST- APIs](https://github.com/alexpron/shanoir-ng/wiki/shanoir-REST-apis-doc)
