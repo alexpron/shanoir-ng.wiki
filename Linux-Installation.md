@@ -12,10 +12,13 @@ The build consists of two stages:
 1. build the microservices 
 2. build the docker images
 
-In the source tree, each microservice is located in a separate `shanoir-ng-*/`
-directory containing a maven project. `shanoir-ng-parent` is a meta-project that
-includes all the other projects. The contextes of the docker images are located
-in the `docker-compose/*/` directories.
+>[!NOTE] 
+> In the source tree: 
+> + each microservice is located in a separate `shanoir-ng-*/`directory containing a maven project. 
+>
+> + `shanoir-ng-parent` is a meta-project that includes all the other projects. 
+>
+> + Docker images contextes are located in the `docker-compose/*/` directories.
 
 Procedure:
 
@@ -27,7 +30,7 @@ Procedure:
   cd shanoir-ng-parent/ && mvn install
   ```
 
-  The build creates all .jar and .js executable files and stores a copy into the
+  The build creates all `.jar` and `.js` executable files and stores a copy into the
   docker-compose/ folder to be used for building the docker images
 
 
