@@ -22,9 +22,9 @@ The build consists of two stages:
 
 Procedure:
 
-* Download or git clone the shanoir-ng code. The `master` branch should be the
-  most stable while `develop` will contain the newests functionalities if you
-  are interested in testing thoses.
+* Download or git clone the shanoir-ng code. 
+ >[!NOTE]
+ >You should rely on your development branch (see Git workflow for more details)
 * Execute the Maven build on the parent project with the following commands:
   ```
   cd shanoir-ng-parent/ && mvn install
