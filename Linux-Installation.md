@@ -91,9 +91,6 @@ Name                  | Value             | Description                         
 
 ## DEPLOY
 
-For all the following commands, if you want to deploy locally built images,
-you have to add `-f docker-compose-dev.yml` argument to the `docker compose up` command.
-
 0. ensure all containers are stopped and all volumes are destroyed 
  >[!WARNING]
  >this destroys all external volumes defined in docker-compose .yml file used (either docker-compose-dev.yml or docker-compose.yml)
