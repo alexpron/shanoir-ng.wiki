@@ -38,11 +38,11 @@ Edit `.env` file and set `SHANOIR_MIGRATION=init`
 
 1. Run `mvn clean install -DskipTests` in `shanoir-ng/shanoir-ng-parent/` folder
 
-2. Run docker-compose -f docker-compose-dev.yml up --build in shanoir-ng/
+2. Run `docker-compose -f docker-compose-dev.yml up build` in shanoir-ng/
 
 ### Using github packages images
 
-1. Run `docker-compose up --build in shanoir-ng/`
+1. Run `docker-compose up build` in shanoir-ng/
 
 
 ### Load data manually from Docker Desktop :
