@@ -65,11 +65,10 @@ Name                  | Value             | Description                         
 `SHANOIR_VIEWER_OHIF_URL_SCHEME`  | `http\|https`      | https (over TLS), http (plain text, NOT RECOMMENDED) |
 `SHANOIR_VIEWER_OHIF_URL_HOST`    | *hostname*         | hostname where the OHFI-Viewer is reachable     |
 
-**Notes**
+### Notes
 * You must ensure that the hostname `SHANOIR_URL_HOST` can be resolved from the
   clients using shanoir (the users) and from each microservice (running in the
-  containers)
-  * in development this is achieved by:
+  containers). This is achieved by:
     * adding the following line to your **/etc/hosts**
       ```
       127.0.0.1  shanoir-ng-nginx viewer
@@ -77,8 +76,7 @@ Name                  | Value             | Description                         
     * ensuring that the nginx container name is equals to the value of
       `SHANOIR_URL_HOST` (in the default setup, they both use:
       `shanoir-ng-nginx`)
-  * in production, you should have a the relevant A/AAAA configured in your DNS
-    zone
+
 * The TLS configuration provided by the nginx container is permissive and not
   guaranteed to be up-to-date. You should not rely on it for facing the public
   internet. In production you should rather have a separate HTTP reverse-proxy,
@@ -89,13 +87,13 @@ Name                  | Value             | Description                         
   shanoir-ng realm (see below).
   
 
-## DEPLOY
+## 3. DEPLOY
 
 0. ensure all containers are stopped and all volumes are destroyed 
  >[!WARNING]
- >this destroys all external volumes defined in docker-compose .yml file used (either docker-compose-dev.yml or docker-compose.yml)
+ >this destroys all external volumes defined in the docker-compose .yml file used
    ```
-   fig down -v
+   docker compose down -v
    ```
 
 1. deploy the database containers and wait until they are ready to accept
