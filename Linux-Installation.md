@@ -24,7 +24,7 @@ Procedure:
 
 * Download or git clone the shanoir-ng code. 
  >[!NOTE]
- >You should select your development branch (see [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow) for more details)
+ > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow))
 * Execute the Maven build on the parent project with the following commands:
   ```
   cd shanoir-ng-parent/ && mvn clean install -DskipTests
