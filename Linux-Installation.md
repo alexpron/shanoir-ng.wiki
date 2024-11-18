@@ -36,7 +36,7 @@ Procedure:
 
 * Build the docker images:
   ```
-  docker-compose build
+  docker compose -f docker-compose-dev.yml build
   ```
   
 
