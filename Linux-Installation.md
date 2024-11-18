@@ -27,7 +27,7 @@ Procedure:
  >You should select your development branch (see [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow) for more details)
 * Execute the Maven build on the parent project with the following commands:
   ```
-  cd shanoir-ng-parent/ && mvn install
+  cd shanoir-ng-parent/ && mvn clean install -DskipTests
   ```
 
   The build creates all `.jar` and `.js` executable files and stores a copy into the
