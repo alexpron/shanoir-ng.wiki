@@ -8,28 +8,28 @@ Clone git
  > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
 The installation of Shanoir NG happens in three steps :
-* BUILD
-* CONFIGURE 
-* DEPLOY
+1. BUILD
+2. CONFIGURE 
+3. DEPLOY
 
 
-## BUILD
+## 1.BUILD
 
 The build consists of two stages: 
 1. build the microservices 
 2. build the docker images
 
 >[!NOTE] 
-> In the source tree: 
+> In the [Shanoir-NG source tree](https://github.com/fli-iam/shanoir-ng): 
 > + each microservice is located in a separate `shanoir-ng-*/`directory containing a maven project. 
 >
 > + `shanoir-ng-parent` is a meta-project that includes all the other projects. 
 >
 > + Docker images contextes are located in the `docker-compose/*/` directories.
 
-Procedure:
+### 1.1 Build the microservices
 
-* Execute the Maven build on the parent project with the following commands:
+Execute the Maven build on the parent project with the following commands:
   ```
   cd shanoir-ng-parent/ && mvn clean install -DskipTests
   ```
@@ -37,14 +37,14 @@ Procedure:
   The build creates all `.jar` and `.js` executable files and stores a copy into the
   docker-compose/ folder to be used for building the docker images
 
-
-* Build the docker images:
+### 1.2 Build the docker images
+Run the following command:
   ```
   docker compose -f docker-compose-dev.yml build
   ```
   
 
-## CONFIGURE
+## 2.CONFIGURE
 
 Shanoir is configured with environment variables. It is mostly handled with a a
 set of *facade* variables named `SHANOIR_*` (which cover the most typical
