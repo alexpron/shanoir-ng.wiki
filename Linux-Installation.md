@@ -101,13 +101,13 @@ Name                  | Value             | Description                         
 1. deploy the database containers and wait until they are ready to accept
    incoming connections
    ```
-   docker-compose up -d database keycloak-database -f docker-compose-dev.yml
+   docker-compose -f docker-compose-dev.yml up -d database keycloak-database 
    ```
 
 2. initialise the keycloak container, then start it
    ```
    docker-compose run --rm -e SHANOIR_MIGRATION=init keycloak 
-   docker-compose up -d keycloak -f docker-compose-dev.yml
+   docker-compose -f docker-compose-dev.yml up -d keycloak 
    ```
 
 3. initialise each microservice
@@ -119,6 +119,6 @@ Name                  | Value             | Description                         
 
 4. start the remaining containers
    ```
-   docker-compose up -d -f docker-compose-dev.yml
+   docker-compose -f docker-compose-dev.yml up -d 
    ```
 
