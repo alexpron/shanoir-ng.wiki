@@ -93,7 +93,7 @@ Name                  | Value             | Description                         
  >[!WARNING]
  >this destroys all external volumes defined in the docker-compose .yml file used
    ```
-   docker compose down -v
+   docker compose -f docker-compose-dev.yml down -v
    ```
 
 1. deploy the database containers and wait until they are ready to accept
