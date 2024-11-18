@@ -1,5 +1,12 @@
 ## Linux Installation Instructions
 
+Requirements
+Clone git
+
+* Download or git clone the shanoir-ng code. 
+ >[!NOTE]
+ > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
+
 The installation of Shanoir NG happens in three steps :
 * BUILD
 * CONFIGURE 
@@ -22,9 +29,6 @@ The build consists of two stages:
 
 Procedure:
 
-* Download or git clone the shanoir-ng code. 
- >[!NOTE]
- > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 * Execute the Maven build on the parent project with the following commands:
   ```
   cd shanoir-ng-parent/ && mvn clean install -DskipTests
