@@ -10,7 +10,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 
 > [!IMPORTANT]
 > Windows or Mac users need to tune the underlying Virtualbox machine used:
->   * increase the amount of allocated RAM ( 10GB minimun) 
+>   * increase the amount of allocated RAM (10GB minimun) 
 >   * set up TCP port redirections (at least for ports 8080 and 443)
 
 3. Build and deploy from scratch Shanoir on the development machine
