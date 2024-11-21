@@ -22,5 +22,5 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 > ```bootstrap.sh``` is destructive: it will wipe out the external
 volumes configured. Do not  use on it a production host !
 
-Once the bootstrap is complete, go on to the [FIRST RUN](#first-run) section to
+Once the bootstrap is complete, go on to the [FIRST RUN](https://github.com/alexpron/shanoir-ng/wiki/First-Shanoir-Instance-Run) section to
 create the initial users.
