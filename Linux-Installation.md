@@ -82,7 +82,7 @@ Name                  | Value             | Description                         
   internet. In production you should rather have a separate HTTP reverse-proxy,
   properly administrated according to your security policies.
 * Upon config changes, for most cases you will just need to re-create the
-  affected containers (run: `docker-compose up -d`). However if the changes also
+  affected containers (run: `docker compose up -d`). However if the changes also
   affect the *keycloak* container, then you will also need to re-deploy the
   shanoir-ng realm (see below).
   
@@ -99,24 +99,24 @@ Name                  | Value             | Description                         
 1. deploy the database containers and wait until they are ready to accept
    incoming connections
    ```
-   docker-compose -f docker-compose-dev.yml up -d database keycloak-database 
+   docker compose -f docker-compose-dev.yml up -d database keycloak-database 
    ```
 
 2. initialise the keycloak container, then start it
    ```
-   docker-compose run --rm -e SHANOIR_MIGRATION=init keycloak 
-   docker-compose -f docker-compose-dev.yml up -d keycloak 
+   docker compose run --rm -e SHANOIR_MIGRATION=init keycloak 
+   docker compose -f docker-compose-dev.yml up -d keycloak 
    ```
 
 3. initialise each microservice
    ```
    for ms in users studies datasets import preclinical ; do
-       docker-compose run --rm -e SHANOIR_MIGRATION=init "$ms" 
+       docker compose run --rm -e SHANOIR_MIGRATION=init "$ms" 
    done
    ```
 
 4. start the remaining containers
    ```
-   docker-compose -f docker-compose-dev.yml up -d 
+   docker compose -f docker-compose-dev.yml up -d 
    ```
 
