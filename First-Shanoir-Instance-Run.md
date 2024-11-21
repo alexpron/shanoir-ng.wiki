@@ -1,5 +1,6 @@
 ## FIRST RUN
 
+### Adding a Shanoir administrator user
 New user accounts need to be validated by a shanoir admin. However, on the first
 run, there is not admin account so you will need to create it on the keycloak
 server directly:
