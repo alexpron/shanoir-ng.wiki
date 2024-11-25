@@ -1,12 +1,14 @@
 This section gives the minimal instructions for bootstrapping a Shanoir development environment.
 
-1. Clone the Shanoir repository following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Cloning) 
+1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
 
-2. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
+2. Clone the fork locally following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Cloning) 
 
-3. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
+3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
-2. Add the following line in your **/etc/hosts** :
+4. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
+
+5. Add the following line in your **/etc/hosts** :
   ```
   127.0.0.1  shanoir-ng-nginx viewer
   ```
@@ -17,7 +19,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 >   * increase the amount of allocated RAM (10GB minimun) 
 >   * set up TCP port redirections (at least for ports 8080 and 443)
 
-4. Build and deploy from scratch Shanoir on the development machine
+6. Build and deploy from scratch Shanoir on the development machine
 ```
 ./bootstrap.sh --clean
 ```
