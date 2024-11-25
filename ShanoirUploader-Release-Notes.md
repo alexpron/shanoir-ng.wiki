@@ -1,5 +1,5 @@
 # v9.0.0 - 2024-11-14
-() compiled with Java 17
+(shanoir-uploader-9.0.0-2024-11-14T11:02:20Z.zip) compiled with Java 17
 - Fix Neurinfo: c-move without queryInstances, use file names sent by PACS instead
 - Extension Fed-BioMed: login panel "Connect later" button added, to provide a serverless startup
 - Imports tab: display "unknown" instead of "null" in case missing manufacturer or device serial number in DICOMs
