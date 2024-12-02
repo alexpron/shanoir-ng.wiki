@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.5.2?, 2024-11-xx (upcoming)
+- Fix for import mail (sent by Shanoir): order by seriesNumber now
 - Fix for frameOfReferenceUID in pseudonymization module
 - Fix for image preview with Papaya, opening dataset after dataset
 - Feature: solr search detects keywords and switches automatically to expert mode
