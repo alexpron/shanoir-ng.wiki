@@ -3,3 +3,4 @@ that is mandatory for OFSEP usage. Please contact OFSEP to receive their dedicat
 With the below version the profile Neurinfo, Neurinfo-Qualif and dev are operational.
 
 [v9.0.0 - 14.11.2024](https://mybox.inria.fr/f/c71892b098a34cd0b7f6/?dl=1)
+[v9.0.0 - 10.12.2024](https://mybox.inria.fr/f/aa61f355ca644aeb97c3/?dl=1)
