@@ -1,3 +1,9 @@
+# v9.0.0 - 2024-12-10
+(shanoir-uploader-9.0.0-2024-12-10T11:13:05Z.zip) compiled with Java 17
+- Fixes (on switch statements) to comply again with Java 17 (necessary for some CHUs)
+- cleanTempFolder before downloadFromPacs (in case old temporary images block a new import with the same images)
+- Fix for Windows (only): use copy + delete instead of nio.move call to avoid error: "another process has access to the current file" (what is definitely a misleading error, as no other process accesses to the temp files of ShanoirUploader and the switch to copy + deleted fixed the problem)
+
 # v9.0.0 - 2024-11-14
 (shanoir-uploader-9.0.0-2024-11-14T11:02:20Z.zip) compiled with Java 17
 - Fix Neurinfo: c-move without queryInstances, use file names sent by PACS instead
