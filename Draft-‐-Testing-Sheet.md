@@ -17,4 +17,4 @@ Processed DS
 ## quality/study cards
 ## create / edit / delete entities
 
-[Create examination form requires subject] (https://github.com/fli-iam/shanoir-ng/issues/2557)
+[Create examination form requires subject](https://github.com/fli-iam/shanoir-ng/issues/2557)
