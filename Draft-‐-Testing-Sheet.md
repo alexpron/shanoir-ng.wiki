@@ -1,7 +1,7 @@
 ## acccount request
 ## roles and rights
 ## import
-[#2556](https://github.com/fli-iam/shanoir-ng/issues/2556)
+[Import Dicom -> Multiple exam -> ErrorType from study.profile when uploading file](https://github.com/fli-iam/shanoir-ng/issues/2556)
 ## solr
 ## DUA
 ## jobs
