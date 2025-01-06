@@ -12,7 +12,6 @@ BRUKER
 Processed DS
 
 ## solr
-- [ ] To be tested - [ ] OK - [ ] KO 
 ## DUA
 ## jobs
 ## download
