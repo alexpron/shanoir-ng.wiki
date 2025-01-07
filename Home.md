@@ -95,6 +95,7 @@ What do I have to do to install Shanoir-NG on a new server?
 ### Contributions
 * [Contributing to Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow)
 * [Shanoir-NG Workflow based on forking workflow: The steps to follow is described by command lines and schemas in the google doc](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
+* [Contributors](https://github.com/fli-iam/shanoir-ng/wiki/Contributors)
 
 ### Imports and exports
 * [Imports overview](https://github.com/fli-iam/shanoir-ng/wiki/Imports-overview-tables)
