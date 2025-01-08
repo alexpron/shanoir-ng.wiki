@@ -8,7 +8,7 @@ Inclusion of authors of research articles dealing with Shanoir [[1], [2]](https:
 
 [2]	M. Kain et al., “Small Animal Shanoir (SAS) A Cloud-Based Solution for Managing Preclinical MR Brain Imaging Studies,” Front. Neuroinformatics, vol. 14, p. 20, May 2020, doi: 10.3389/fninf.2020.00020. 
 
-Contributions détaillées selon [https://allcontributors.org/docs/en/emoji-key](https://allcontributors.org/docs/en/emoji-key)
+Contributions detailed following [https://allcontributors.org/docs/en/emoji-key](https://allcontributors.org/docs/en/emoji-key)
 
 |Contributor| Contribution(s)|
 |-----------|----------------|
