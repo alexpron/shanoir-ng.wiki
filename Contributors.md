@@ -9,49 +9,49 @@ Inclusion of authors of research articles dealing with Shanoir [[1], [2]](https:
 [2]	M. Kain et al., “Small Animal Shanoir (SAS) A Cloud-Based Solution for Managing Preclinical MR Brain Imaging Studies,” Front. Neuroinformatics, vol. 14, p. 20, May 2020, doi: 10.3389/fninf.2020.00020. 
 
 Contributions detailed following [https://allcontributors.org/docs/en/emoji-key](https://allcontributors.org/docs/en/emoji-key)
-Template Contributions:
+All possible contributions ordered:
+
+🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 
 
 |Contributor           | Contribution(s)                                                                                      |
 |----------------------|----------------------------------------------------------------------------------------------------- |
-|Alexandre Abadie      | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Anthony Baire         | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Elise Bannier         | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |   
-|Emmanuel Barbier      | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 | 
-|Christian Barillot    | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Marjolaine Bodin      | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |          
-|Olivier Commowick     | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |         
-|Isabelle Corouge      | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |          
-|Yao Chi               | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |     
-|Pierre-Henri Dauvergne| 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Jean Côme Douteau     | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Michel Dojat          | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Quentin Duché         | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Alae Es-Saki          | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Inès Fakhfakh         | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Adrien Férial         | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |
-|Bernard Gibaud        | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |            
-|Justine Guillaumont   | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |       
-|Malo Gaubert          | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |              
-|Wefa Hakem            | 🔊 ♿️ 🐛 📝 💼 💻 🖋 🔣 📖 🎨 💡 📋 💵 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 🌍 ⚠️ ✅ 📢 📓 📹 |                
-|Guewen Hubert         | 💬,👀,⚠️,📖,💻,🚧            |
-|Michael Kain          | 💬,👀,⚠️,📖,💻,🚧,📦,🚇,🛡️,🧑‍🏫,🖋,📆,📣,📢,🔍|
-|Khalil Kessa          |               |
-|Romain Lahaxe         |              |
-|Julien Lamy           |                |
-|Julien Louis          |💬,👀,⚠️,📖,💻,🚧,🎨,               |
-|Simon Loury           |                |
-|Camille Maumet        |             |
-|Arthur Masson         |              |
-|Youenn Merel          |               |
-|Olivier Montignon     |          |
-|Aneta Morawin         |              |
-|Farid Ouhmich         |              |
-|Alexandre Pron        |             |
-|Guillaume Renard      |           |
-|Mathieu Simon         |              |
-|Arnaud Touboulic      |           |
-|Laurent Vallet        |             |
-|Nicolas Wiest Daessle |      |
+|Alexandre Abadie      |                                                                                                      |
+|Anthony Baire         | ♿️ 🐛 💻 📖 🤔 🚇 🚧 🧑‍🏫 📦 🔌 💬 👀 🛡️ 🔧 ⚠️ ✅                                                        | 
+|Elise Bannier         | ♿️ 🐛 🖋 🔣 📖  💵 🔍 🤔 📆 📣 🔧 ✅ 📓                                                           |   
+|Emmanuel Barbier      |                                                                                                      | 
+|Christian Barillot    |                                                                                                      |
+|Marjolaine Bodin      |                                                                                                      |          
+|Olivier Commowick     |                                                                                                      |         
+|Isabelle Corouge      |                                                                                                      |          
+|Yao Chi               |                                                                                                      |     
+|Pierre-Henri Dauvergne| ♿️ 🐛 💻  📖 📋  🚧 🧑‍🏫  🔌  💬  👀 ⚠️ ✅  📓                                                     |
+|Jean Côme Douteau     | ♿️ 🐛 📝 💻 🖋 📖 📋 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📣 💬  👀 🛡️ 🔧 ⚠️ ✅ 📢 📓                              |
+|Michel Dojat          |                                                                                                      |
+|Quentin Duché         | 🐛 💻 📖 💡 🤔 🧑‍🏫 👀 🔧 📢 📓                                                                       |
+|Alae Es-Saki          |                                                                                                      | 
+|Inès Fakhfakh         |                                                                                                      | 
+|Adrien Férial         |                                                                                                      | 
+|Bernard Gibaud        |                                                                                                      |            
+|Justine Guillaumont   |                                                                                                      | 
+|Malo Gaubert          | 🐛 💻 📖 💡 🤔 🧑‍🏫 👀 🔧 📢 📓                                                                       |              
+|Wefa Hakem            |                                                                                                      |                 
+|Guewen Hubert         | ♿️ 🐛 💻  📖  📋  🚧 🧑‍🏫  🔌  💬 👀 ⚠️ ✅  📓                                                        | 
+|Michael Kain          | ♿️ 🐛 📝 💻 🖋 🔣 📖 🎨 💡 📋 🔍 🤔 🚇 🚧 🧑‍🏫 📦 🔌 📆 📣 💬 🔬 👀 🛡️ 🔧 ⚠️ ✅ 📢 📓                |
+|Khalil Kessa          |                                                                                                      | 
+|Romain Lahaxe         |                                                                                                      | 
+|Julien Lamy           |                                                                                                      | 
+|Julien Louis          | ♿️ 🐛 💻 🖋 📖 🎨 💡 📋 🤔 🚇 🚧 🧑‍🏫 📦  💬 👀 🛡️ 🔧 ⚠️ ✅ 📢 📓                                     |
+|Simon Loury           |                                                                                                      | 
+|Camille Maumet        | ♿️ 🐛  🖋 🔣 📖 📋 🤔 🔌 📆 📣 💬 👀 🛡️ 🔧 📢 📓 |
+|Arthur Masson         |                                                                                                      |
+|Youenn Merel          | ♿️ 🐛 💻 🖋 📖 💡 📋 🤔 🚇 🚧 🧑‍🏫 📦 🔌  💬 👀 🛡️ 🔧 ⚠️ ✅ 📢 📓 📹 |
+|Olivier Montignon     |                                                                                                      | 
+|Aneta Morawin         |                                                                                                      | 
+|Farid Ouhmich         |                                                                                                      | 
+|Alexandre Pron        | ♿️ 🐛 💻  📖  🔌 ⚠️ ✅  📓 |
+|Guillaume Renard      |                                                                                                      | 
+|Mathieu Simon         |                                                                                                      | 
+|Arnaud Touboulic      |                                                                                                      | 
+|Laurent Vallet        |  ♿️ 🐛 💻 🖋 📖 💡 📋 🤔 🚧 🧑‍🏫 📦 🔌 💬 👀 🔧 ⚠️ 📓|
+|Nicolas Wiest Daessle |                                                                                                      | 
 
-dev : 💬,👀,⚠️,📖,💻,🚧
-J.C : 💬,👀,⚠️,📖,💻,🚧,🔌
