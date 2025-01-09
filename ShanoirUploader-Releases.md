@@ -1,6 +1,6 @@
 **Attention:** the public releases below are **NOT ADAPTED FOR OFSEP**, as they miss pseudonymus,
 that is mandatory for OFSEP usage. Please contact OFSEP to receive their dedicated versions.
-With the below version the profile Neurinfo, Neurinfo-Qualif, OFSEP-VHD and dev are operational.
+With the below version the profiles Neurinfo, Neurinfo-Qualif, OFSEP-VHD and dev are operational.
 
 - [v9.0.0 - 14.11.2024](https://mybox.inria.fr/f/c71892b098a34cd0b7f6/?dl=1)
 - [v9.0.0 - 10.12.2024](https://mybox.inria.fr/f/aa61f355ca644aeb97c3/?dl=1)
