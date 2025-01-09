@@ -1,4 +1,4 @@
-A French version is available [here](https://github.com/fli-iam/shanoir-ng/wiki/Mode-d'emploi).
+A French version is available [here](https://github.com/fli-iam/shanoir-ng/wiki/Guide-d'utilisation).
 
 Shanoir Uploader allows you to query a PACS (or a local file system folder) and select examinations to import into the Shanoir database as new elements of a clinical study.
 
