@@ -4,3 +4,4 @@ With the below version the profile Neurinfo, Neurinfo-Qualif, OFSEP-VHD and dev 
 
 - [v9.0.0 - 14.11.2024](https://mybox.inria.fr/f/c71892b098a34cd0b7f6/?dl=1)
 - [v9.0.0 - 10.12.2024](https://mybox.inria.fr/f/aa61f355ca644aeb97c3/?dl=1)
+- [v9.0.0 - 09.01.2025](https://mybox.inria.fr/f/9d8938a896204001b226/?dl=1)
