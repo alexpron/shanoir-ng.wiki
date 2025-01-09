@@ -12,6 +12,7 @@ This page summarizes all documentation on ShanoirUploader.
 * [User Guide](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide)
 * [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Profiles](https://github.com/fli-iam/shanoir-ng/wiki/Profiles)
+* [Mass import from PACS via Excel](https://github.com/fli-iam/shanoir-ng/wiki/mass-import)
 * [Massive upload from CSV](https://github.com/fli-iam/shanoir-ng/wiki/%5BShanoir-uploader%5D-Massive-import-from-PACS-using-a-CSV)
 * [System Center Configuration Manager (SCCM) Packaging Guide](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-SCCM)
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
