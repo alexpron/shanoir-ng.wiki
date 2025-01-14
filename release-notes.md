@@ -3,6 +3,7 @@
 
 ## Release Notes v2.5.2?, 2025-01-xx (upcoming)
 - **Update to Angular 19** (technical roadmap to keep frameworks up-to-date)
+- New tree view (GUI): refresh tree button added (if new data imported in between)
 - Solr indexation: now in chunks of 100.000 documents and async (avoid bottlenecks)
 - REST-API extension: in/output download from a list of processingIds (RHU PRIMUS)
 - Fix for import mail (sent by Shanoir): order by seriesNumber now
