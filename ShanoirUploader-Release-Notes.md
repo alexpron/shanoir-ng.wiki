@@ -1,3 +1,7 @@
+# v9.0.0 - 2025-01-09
+(shanoir-uploader-9.0.0-2025-01-09T12:44:30Z.zip) compiled with Java 17
+- Fixes for mass import with Excel (dates management, manufacturer model creation, log)
+
 # v9.0.0 - 2024-12-10
 (shanoir-uploader-9.0.0-2024-12-10T11:13:05Z.zip) compiled with Java 17
 - Fixes (on switch statements) to comply again with Java 17 (necessary for some CHUs)
