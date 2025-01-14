@@ -1,7 +1,8 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.5.2?, 2024-11-xx (upcoming)
+## Release Notes v2.5.2?, 2025-01-xx (upcoming)
+- Solr indexation: now in chunks of 100.000 documents and async (avoid bottlenecks)
 - Fix for import mail (sent by Shanoir): order by seriesNumber now
 - Fix for frameOfReferenceUID in pseudonymization module
 - Fix for image preview with Papaya, opening dataset after dataset
