@@ -4,6 +4,7 @@
 ## Release Notes v2.5.2?, 2025-01-xx (upcoming)
 - **Update to Angular 19** (technical roadmap to keep frameworks up-to-date)
 - Solr indexation: now in chunks of 100.000 documents and async (avoid bottlenecks)
+- REST-API extension: in/output download from a list of processingIds (RHU PRIMUS)
 - Fix for import mail (sent by Shanoir): order by seriesNumber now
 - Fix for frameOfReferenceUID in pseudonymization module
 - Fix for image preview with Papaya, opening dataset after dataset
