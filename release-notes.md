@@ -3,15 +3,15 @@
 
 ## Release Notes v2.5.2?, 2025-01-xx (upcoming)
 - **Update to Angular 19**, from 17 (technical roadmap to keep frameworks up-to-date)
+- **Search (Solr) sorting index** (== DICOM.seriesNumber) added to search table/filter
+- **Performance optimization** on subject list loading (see Ican 3.000 subject list)
 - New tree view (GUI): refresh tree button added (if new data imported in between)
-- Search (Solr) sorting index (== DICOM.seriesNumber) added to Search table/filter
 - Search (Solr) indexation: now in chunks of 100.000 documents and async (avoid bottlenecks)
 - REST-API extension: in/output download from a list of processingIds (RHU PRIMUS)
 - Fix for import mail (sent by Shanoir): order by seriesNumber now
 - Fix for frameOfReferenceUID in pseudonymization module
 - Fix for image preview with Papaya, opening dataset after dataset
 - Feature: solr search detects keywords and switches automatically to expert mode
-- Performance optimization on subject list loading (see Ican 3.000 subject list)
 - Shorten acquisition names in tree (acquisitions with many datasets)
 - Fix manual import of processed datasets and tree display
 - Feature: delete subject: display list of linked studies and attention on consequences
