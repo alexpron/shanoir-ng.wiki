@@ -1,7 +1,6 @@
 ## Requirements
 
-1. Install Docker Desktop (https://docs.docker.com/desktop/setup/install/windows-install/)
-2. Install WSL Linux 64bits
+1. Install Docker Desktop with WSL2 backend (https://docs.docker.com/desktop/setup/install/windows-install/)
 3. Run Docker in admin mode
 >[!NOTE] 
 > Delete, if needed, `%appData%/Docker/settings.json` 
@@ -11,7 +10,7 @@
 
    4.1 Download and install : https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
 
-   4.2 Add enviromnent variable :  `JAVA_HOME = C:\Program Files\Java\jdk-21.0.1`
+   4.2 Add `JAVA_HOME` environment variable :  `JAVA_HOME = C:\Program Files\Java\jdk-21.0.1`
 
 5. Install Maven 3
 
@@ -23,7 +22,8 @@
 
    6.1 Download : https://nodejs.org/en/download/
 
-   6.2 Add a repository to maven (your_path_to_apache_folder\apache\conf\settings.xml or mvn help:effective-settings to check path) : shanoir shanoir-uploader shanoir-uploader-repo http://shanoir.gforge.inria.fr/doku.php?id=intern:shanoiruploader
+   6.2 Add a repository to maven 
+    (your_path_to_apache_folder\apache\conf\settings.xml or mvn help:effective-settings to check path) : shanoir shanoir-uploader shanoir-uploader-repo http://shanoir.gforge.inria.fr/doku.php?id=intern:shanoiruploader
 
 7. Configure git to change end of line caracters to `Windows` instead of `Linux` : `git config --global core.autocrlf input`
 
