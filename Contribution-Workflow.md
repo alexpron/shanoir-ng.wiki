@@ -88,6 +88,8 @@ XXX = github issue.
 >[!IMPORTANT]
 > When creating a pull request, ALWAYS link it to its issue.
 
+* [Shanoir-NG Forking Workflow illustrated](https://docs.google.com/presentation/d/1cPvW424nUt49S55DP7bfF1PSSV7909A1nVNzG-Rh23A/edit)
+
 ### 5 - Pull requests
 
 1. Pull requests should be as small as possible, in case of an important feature, plus split it in logical blocks.
