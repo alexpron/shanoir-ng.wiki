@@ -66,7 +66,7 @@ SQL scripts have to be created as `shanoir-ng/db_changes/[datasets/studies/impor
 
 Unit tests in Shanoir are strongly recommended, at least for methods containing important logical/functional parts.
 
-However beans and "easy methods" and accessors may not be tested.
+However, beans and "easy methods" and accessors may not be tested.
 
 ### 3 - Integration tests
 
