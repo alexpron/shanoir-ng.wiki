@@ -6,7 +6,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 
 3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
-4. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
+4. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/QuickInstall-Requirements) 
 
 5. Add the following line in your **/etc/hosts** :
   ```
