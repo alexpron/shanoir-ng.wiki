@@ -10,9 +10,10 @@
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Tests configuration](https://github.com/fli-iam/shanoir-ng/wiki/Tests-configuration)
 * [Security Integration Tests](https://github.com/fli-iam/shanoir-ng/wiki/Security-Integration-Tests-%5BDRAFT%5D)
+* Testing using Qualification instances
 
 ### Deploy Qualif
-[Deploy-Qualif](deploy-qualif.md)
+[Deploy-Qualif](https://github.com/fli-iam/shanoir-ng/wiki/deploy-qualif.md)
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
