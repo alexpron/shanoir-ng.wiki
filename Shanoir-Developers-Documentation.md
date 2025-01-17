@@ -13,7 +13,7 @@
 * Testing using Qualification instances
 
 ### Deploy Qualif
-[Deploy-Qualif](https://github.com/fli-iam/shanoir-ng/wiki/deploy-qualif.md)
+[Deploy-Qualif](https://github.com/alexpron/shanoir-ng/wiki/deploy-qualif.md)
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
