@@ -2,7 +2,8 @@
 * [Contributing to Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow)
 
 ### Shanoir-NG Developer Installation
-#### [Quick Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
+#### [Quick First Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
+#### [Quick Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
 #### [Installation Step by Step](https://github.com/alexpron/shanoir-ng/wiki/Developper-Installation-Step-by-Step)
 
 ### Testing
