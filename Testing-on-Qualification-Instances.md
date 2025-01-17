@@ -1,10 +1,12 @@
 # Testing on Qualification Instances
 ## Qualification Instances
-The Shanoir neurinfo (https://shanoir.irisa.fr/) and shanoir-ofsep (https://shanoir-ofsep.irisa.fr/) instances, have so-called qualification versions for testing purposes.
+The Shanoir neurinfo (https://shanoir.irisa.fr/) and shanoir-ofsep (https://shanoir-ofsep.irisa.fr/) instances,
+have so-called _qualification versions for testing purposes_.
  
-These qualification instances, particulary their deployment is detailed in the documentation of the private [shanoir-deploy repository](https://github.com/fli-iam/shanoir-deploy). 
+These qualification instances, particularly their deployment, is detailed in the documentation of the private [shanoir-deploy repository](https://github.com/fli-iam/shanoir-deploy). 
  
 ## How to test 
+
 A test table template to be followed during test sessions or pull request tests is currently being developed.
 
 ## Miscelleaneous
