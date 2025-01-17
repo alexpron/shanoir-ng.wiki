@@ -19,7 +19,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 >   * increase the amount of allocated RAM (10GB minimun) 
 >   * set up TCP port redirections (at least for ports 8080 and 443)
 
-6. Build and deploy from scratch Shanoir on the development machine
+6. Build and deploy  Shanoir from scratch on the development machine
 ```
 sh bootstrap.sh --clean
 ```
