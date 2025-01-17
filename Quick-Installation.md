@@ -21,7 +21,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 
 6. Build and deploy from scratch Shanoir on the development machine
 ```
-./bootstrap.sh --clean
+sh bootstrap.sh --clean
 ```
 
 >[!WARNING] 
