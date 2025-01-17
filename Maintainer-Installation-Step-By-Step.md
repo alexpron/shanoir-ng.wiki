@@ -1,0 +1,1 @@
+# Installation instructions for people maintaining shanoir instance
