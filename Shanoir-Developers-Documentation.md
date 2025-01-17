@@ -3,17 +3,14 @@
 
 ### Shanoir-NG Developer Installation
 #### [Quick First Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
-#### [Quick Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
+#### [Quick Build and Deploy](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
 #### [Installation Step by Step](https://github.com/alexpron/shanoir-ng/wiki/Developper-Installation-Step-by-Step)
 
 ### Testing
 * [[Automated testing: Selenium tests|Automated-tests:-Selenium]]
 * [Tests configuration](https://github.com/fli-iam/shanoir-ng/wiki/Tests-configuration)
 * [Security Integration Tests](https://github.com/fli-iam/shanoir-ng/wiki/Security-Integration-Tests-%5BDRAFT%5D)
-* Testing using Qualification instances
-
-### Deploy Qualif
-[Deploy-Qualif](https://github.com/alexpron/shanoir-ng/wiki/deploy-qualif.md)
+* [Qualification instances](
 
 ### Docker + Docker Compose
 * [Remote debugging with docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/Remote-debugging)
