@@ -22,7 +22,7 @@
 3. initialise each microservice
    ```
    for ms in users studies datasets import preclinical ; do
-       docker compose run --rm -e SHANOIR_MIGRATION=init "$ms" 
+       docker compose -f docker-compose-dev.yml run --rm -e SHANOIR_MIGRATION=init "$ms" 
    done
    ```
 
