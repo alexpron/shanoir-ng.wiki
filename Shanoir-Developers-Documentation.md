@@ -3,12 +3,6 @@
 
 ### Shanoir-NG Developer Installation
 
-The installation of a Shanoir NG application instance from source is based on a 4-stage process:
-1. Compilation of source files (e.g. `.java`) into binaries (e.g. `.jar`)
-2. Build of the Docker containers for each of the microservices from the dependencies and binaries 
-3. Configuration of the microservices Docker containers
-4. Deployment of the Docker containers and associated Docker volumes. 
-
 #### [Quick First Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
 The `Quick First Install` section explains how to install the Shanoir NG application from source for the first time relying on the [`bootstrap.sh`](https://github.com/fli-iam/shanoir-ng/blob/develop/bootstrap.sh) shell script.
 
