@@ -1,4 +1,4 @@
-This section gives the minimal instructions for bootstrapping a Shanoir development environment.
+This section gives the minimal instructions for bootstrapping a Shanoir development environment and perform an initial Shanoir local installation
 
 1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
 
