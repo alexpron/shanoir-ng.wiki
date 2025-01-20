@@ -29,9 +29,9 @@ The build consists of two stages:
 
 ### 1.1 Build the microservices
 
-Execute the Maven build on the parent project with the following commands:
+Execute the Maven build in the `shanoir-ng/shanoir-ng-parent` folder with the following command:
   ```
-  cd shanoir-ng-parent/ && mvn clean install -DskipTests
+  mvn clean install -DskipTests
   ```
 
   The build creates all `.jar` and `.js` executable files and stores a copy into the
