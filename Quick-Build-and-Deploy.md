@@ -1,4 +1,4 @@
-This page assumes that you have already performed an initial installation of shanoir and that, in particular, the docker volumes corresponding to the user database already exist. If this is not the case, please refer to the Shanoir dev environment bootstrap instructions.
+This page assumes that you have already performed an initial installation of shanoir using `bootstrap.sh` and that, in particular, the docker volumes corresponding to the user database already exist. If this is not the case, please refer to the Shanoir dev environment bootstrap instructions.
 In this scenario, some modifications have been made to the code and containers need to be rebuilt and deployed
 
 1. Rebuild microservices containers after modification
