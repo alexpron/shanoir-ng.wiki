@@ -7,7 +7,7 @@ If this is not the case, please refer to the [Shanoir Quick Install installation
 
 In this scenario, some modifications have been made to the code and containers need to be rebuilt and deployed
 
-1. Rebuild microservices containers after modification
+1. Rebuild binaries and microservices containers after source code modification
 
 ```sh bootstraph.sh --no-deploy```
 
