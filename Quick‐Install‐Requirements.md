@@ -1,8 +1,8 @@
 ## Requirements
 
 To build and deploy Shanoir-NG, relying on `bootstrap.sh` you will need:
-* docker
-* docker-compose 3 
+* Docker
+* Docker Compose 3 
 * at least 10GB of available RAM
 
 >[!NOTE]
