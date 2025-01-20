@@ -7,7 +7,7 @@ These qualification instances, particularly their deployment, is detailed in the
  
 ## How to test 
 
-A test table template to be followed during test sessions or pull request tests is currently being developed.
+A [test table template](https://github.com/orgs/fli-iam/projects/1) to be followed during test sessions or pull request tests is currently being developed.
 
 ## Miscelleaneous
 
