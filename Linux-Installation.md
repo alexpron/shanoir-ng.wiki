@@ -38,7 +38,7 @@ Execute the Maven build in the `shanoir-ng/shanoir-ng-parent` folder with the fo
   docker-compose/ folder to be used for building the docker images
 
 ### 1.2 Build the docker images
-Run the following command:
+In the shanoir-ng folder run: 
   ```
   docker compose -f docker-compose-dev.yml build
   ```
