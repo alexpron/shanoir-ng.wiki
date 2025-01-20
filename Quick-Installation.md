@@ -1,6 +1,7 @@
 This section gives the minimal instructions for bootstrapping a Shanoir development environment and perform an initial Shanoir local installation relying on the bootstrap.sh script. 
 
->[!Important] If the `bootstrap.sh` is not working for you please report to the Step-by-Step Installation Instructions.
+>[!IMPORTANT] 
+If the `bootstrap.sh` is not working please report to the Step-by-Step Installation Instructions.
 
 1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
 
