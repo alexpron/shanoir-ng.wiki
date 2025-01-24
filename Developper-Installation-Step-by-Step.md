@@ -7,7 +7,7 @@ The installation of a Shanoir-NG application instance from source is based on a 
 >[!NOTE]
 > The `bootstrap.sh` automates this 4 steps in the case of the build and an initial deployment. 
 > In particular `bootstrap.sh` compiles sources inside a dedicated Docker container. 
-> If `bootstrap.sh` (build step) can not be launched, compilation requirements need to be installed 
+> If `bootstrap.sh` (build step) can not be launched, compilation has to be performed
 > on the developer operating system. 
 
 Hence hereunder are installation instructions per operating system: 
