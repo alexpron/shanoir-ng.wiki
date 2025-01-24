@@ -7,12 +7,6 @@ Clone git
  >[!NOTE]
  > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
-The installation of Shanoir NG happens in three steps :
-1. BUILD
-2. CONFIGURE 
-3. DEPLOY
-
-
 ## 1.BUILD
 
 The build consists of two stages: 
