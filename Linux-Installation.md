@@ -1,11 +1,21 @@
 ## Linux Installation Instructions
 
-Requirements
-Clone git
+### Install Linux Requirements
 
-* Download or git clone the shanoir-ng code. 
- >[!NOTE]
- > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
+* Java 21 (since migration to Spring Boot 3.1.2)(https://www.oracle.com/fr/java/technologies/downloads/#java21)
+* Docker (https://docs.docker.com/install/)
+* Docker Compose 3 (https://docs.docker.com/compose/install/)
+* Maven 3 (https://maven.apache.org/download.cgi)
+* at least 10GB of available RAM
+
+
+### Clone the Shanoir-NG repository
+
+1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
+
+2. Clone the fork locally following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Cloning) 
+
+3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
 ## 1.BUILD
 
