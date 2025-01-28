@@ -8,7 +8,8 @@
 - **Performance optimization** on subject list loading (see Ican 3.000 subject list)
 - FUNDINGS.md and CONTRIBUTORS.md added
 - New tree view (GUI): refresh tree button added (if new data imported in between)
-- Search (Solr) indexation: now in chunks of 100.000 documents and async (avoid bottlenecks)
+- Search (Solr) indexation: now in chunks of 50.000 documents and async (avoid bottlenecks)
+- OHIF viewer: fix for XA-modality DICOM, now as well displayed (RHU eCAN)
 - REST-API extension: in/output download from a list of processingIds (RHU PRIMUS)
 - Fix for import mail (sent by Shanoir): order by seriesNumber now
 - Fix for frameOfReferenceUID in pseudonymization module
