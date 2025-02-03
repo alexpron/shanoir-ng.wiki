@@ -30,9 +30,9 @@ As you can see, there are some criterias:
 
 | Criteria | Action | Comment |
 | ------------- | ------------- | ------------- |
-| Rejection Reason | We mostly use the "quality" reason | Makes a http request ending with '/reject/113001%5EDCM' |
-| Queue Rejection | Adds to queue (?) | Adds a http header 'queue=true' (e.g. '/reject/113001^DCM?queue=true') |
-| Batch ID | Not sure how that works | Adds a http header '?batchID=123' (e.g. '/reject/113039^DCM?batchID=123' |
+| Rejection Reason | Add a reason to reject | We mostly use the "quality" reason. Makes a http request ending with '/reject/113001%5EDCM' |
+| Queue Rejection | _Not sure_ | Adds a http header 'queue=true' (e.g. '/reject/113001^DCM?queue=true') |
+| Batch ID | _Not sure_ | Adds a http header 'batchID=<batch_id>' (e.g. '/reject/113039^DCM?batchID=123' |
 | Schedule at | Sets up a date and time to actually delete the data | Adds another header 'scheduledTime=20250203111320' (e.g. '/reject/113001^DCM?queue=true&scheduledTime=20250203111320', for 3rd of february 2025 at 11:13:20) |
 
 
@@ -110,3 +110,12 @@ Every hour, the shanoir code will make a http request to remove all the data tha
 2025-02-03 10:45:07,643 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Finished deleting 10 (skipped=0, failed=0) objects from Storage[id=fs1, uri=file:///storage/fs1/]
 2025-02-03 10:45:07,643 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Finished deletion on Storage[id=fs1, uri=file:///storage/fs1/]
 ```
+
+# Future improvment
+
+Currently, we make one call per entity. With big examination, this could do lots of calls and maybe overload the logs + server disk space.
+
+To fix this, we could change the deletion that way:
+* delete exam: reject study, call /studies/xyz/reject
+* delete acquisition: reject serie, call /studies/xyz/series/abc/reject
+* delete dataset: reject instances, call /studies/xyz/series/abc/instances/qwer/reject on all dataset_file path
