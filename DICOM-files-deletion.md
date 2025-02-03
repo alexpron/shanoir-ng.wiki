@@ -99,4 +99,14 @@ Every hour, the shanoir code will make a http request to remove all the data tha
 ```
 2025-02-03 10:44:59,973 INFO  [org.dcm4chee.arc.iocm.rs.DeleteRejected] (default task-4) Process DELETE /dcm4chee-arc/reject/113001%5EDCM from null@172.18.0.13
 2025-02-03 10:45:00,627 INFO  [org.dcm4chee.arc.iocm.rs.DeleteRejected] (default task-4) Deleted 112 instances permanently
+2025-02-03 10:45:07,125 INFO  [org.dcm4chee.arc.study.size.StudySizeScheduler] (EE-ManagedScheduledExecutorService-default-Thread-7) start StudySizeScheduler.execute()
+2025-02-03 10:45:07,127 INFO  [org.dcm4chee.arc.study.size.StudySizeScheduler] (EE-ManagedScheduledExecutorService-default-Thread-7) finished StudySizeScheduler.execute()
+2025-02-03 10:45:07,290 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedScheduledExecutorService-default-Thread-6) start PurgeStorageScheduler.execute()
+2025-02-03 10:45:07,291 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedScheduledExecutorService-default-Thread-6) finished PurgeStorageScheduler.execute()
+2025-02-03 10:45:07,291 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Start deletion on Storage[id=fs1, uri=file:///storage/fs1/]
+2025-02-03 10:45:07,295 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Start deleting 100 objects from Storage[id=fs1, uri=file:///storage/fs1/]
+2025-02-03 10:45:07,591 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Finished deleting 100 (skipped=0, failed=0) objects from Storage[id=fs1, uri=file:///storage/fs1/]
+2025-02-03 10:45:07,592 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Start deleting 10 objects from Storage[id=fs1, uri=file:///storage/fs1/]
+2025-02-03 10:45:07,643 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Finished deleting 10 (skipped=0, failed=0) objects from Storage[id=fs1, uri=file:///storage/fs1/]
+2025-02-03 10:45:07,643 INFO  [org.dcm4chee.arc.delete.impl.PurgeStorageScheduler] (EE-ManagedExecutorService-default-Thread-283) Finished deletion on Storage[id=fs1, uri=file:///storage/fs1/]
 ```
