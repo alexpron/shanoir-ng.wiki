@@ -11,6 +11,7 @@
 - Search (Solr) indexation: now in chunks of 50.000 documents and async (avoid bottlenecks)
 - OHIF viewer: fix for XA-modality DICOM, now as well displayed (RHU eCAN)
 - REST-API extension: in/output download from a list of processingIds (RHU PRIMUS)
+- Fix for Spring Boot update: OHIF missing images (content-length exception)
 - Fix for import mail (sent by Shanoir): order by seriesNumber now
 - Fix for frameOfReferenceUID in pseudonymization module
 - Fix for image preview with Papaya, opening dataset after dataset
