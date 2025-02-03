@@ -20,7 +20,7 @@ This is how it is translated in the pacs:
 
 # Rejecting data from the pacs
 
-The deletion process in the pacs has two steps: rejecting and deleting. Picture yourself placing a file in the garbage bin and the emptying that bin. The idea is to call the right request so that we do not have to use the GUI.
+The deletion process in the pacs has two steps: rejecting and deleting. Picture yourself placing a file in the garbage bin and then emptying that bin. The idea is to call the right request so that we do not have to use the GUI.
 
 Let's see what is available. From the PACS GUI, we can click the three dots in the list and click on the bin to open this menu:
 
