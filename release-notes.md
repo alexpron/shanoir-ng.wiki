@@ -1,12 +1,13 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.5.2?, 2025-01-xx (upcoming)
+## Release Notes v2.6.0, 2025-02-xx (upcoming)
 - **Update to Angular 19**, from 17 (technical roadmap to keep frameworks up-to-date)
 - **Spring Boot 3.4.0**, from 3.2.2 (technical roadmap to keep frameworks up-to-date)
 - **Search (Solr) sorting index** (== DICOM.seriesNumber) added to search table/filter
 - **Performance optimization** on subject list loading (see Ican 3.000 subject list)
 - FUNDINGS.md and CONTRIBUTORS.md added
+- MrScanningSequence.FFE added to enum
 - New tree view (GUI): refresh tree button added (if new data imported in between)
 - Search (Solr) indexation: now in chunks of 50.000 documents and async (avoid bottlenecks)
 - OHIF viewer: fix for XA-modality DICOM, now as well displayed (RHU eCAN)
