@@ -9,7 +9,7 @@
 - FUNDINGS.md and CONTRIBUTORS.md added
 - MrScanningSequence.FFE added to enum
 - New tree view (GUI): refresh tree button added (if new data imported in between)
-- Search (Solr) indexation: now in chunks of 50.000 documents and async (avoid bottlenecks)
+- Search (Solr) indexation: now in chunks of 100.000 documents and async (avoid bottlenecks)
 - OHIF viewer: fix for XA-modality DICOM, now as well displayed (RHU eCAN)
 - REST-API extension: in/output download from a list of processingIds (RHU PRIMUS)
 - Fix for Spring Boot update: OHIF missing images (content-length exception)
