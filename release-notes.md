@@ -8,6 +8,7 @@
 - **Performance optimization** on subject list loading (see Ican 3.000 subject list)
 - **DICOM deletion optimization: cascade delete**, now when an exam is deleted, the DICOM
 study is called for deletion, same for acquisition and dataset
+- BIDS import: fix for mac-os files in zip file and fix for no-ses-folder imports
 - FUNDINGS.md and CONTRIBUTORS.md added
 - MrScanningSequence.FFE added to enum
 - New tree view (GUI): refresh tree button added (if new data imported in between)
