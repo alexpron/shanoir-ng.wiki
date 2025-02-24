@@ -1,7 +1,7 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.6.0, 2025-02-xx (upcoming)
+## Release Notes v2.6.0, 2025-02-24 (upcoming)
 - **Update to Angular 19**, from 17 (technical roadmap to keep frameworks up-to-date)
 - **Spring Boot 3.4.0**, from 3.2.2 (technical roadmap to keep frameworks up-to-date)
 - **Search (Solr) sorting index** (== DICOM.seriesNumber) added to search table/filter
