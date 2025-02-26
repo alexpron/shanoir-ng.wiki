@@ -2,6 +2,8 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.2?, 2025-03-11 (upcoming)
+- shanoir-issue#2658: delete dataset
+- Roadmap: account request upgrade
 
 ## Release Notes v2.6.1?, 2025-03-04 (upcoming)
 - 1741 : solr auto exec complete #2582
