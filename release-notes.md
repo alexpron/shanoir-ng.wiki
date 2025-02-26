@@ -1,13 +1,18 @@
-# Release Notes
+# Release planning
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.2?, 2025-03-11 (upcoming)
+- confirmed with a-ba?
 - shanoir-issue#2658: delete dataset
 - Roadmap: account request upgrade
 
 ## Release Notes v2.6.1?, 2025-03-04 (upcoming)
+- confirmed with a-ba?
 - 1741 : solr auto exec complete #2582
 - Hot fix: DicomWeb /instances (== fix for issue #2654)
+
+# Release notes
+(put latest release always on top of the page)
 
 ## Release Notes v2.6.0, 2025-02-24
 - **Update to Angular 19**, from 17 (technical roadmap to keep frameworks up-to-date)
