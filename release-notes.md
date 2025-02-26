@@ -1,8 +1,11 @@
 # Release Notes
 (put latest release always on top of the page)
 
-## Release Notes v2.6.1?, 2025-02-xx (upcoming)
+## Release Notes v2.6.2?, 2025-03-11 (upcoming)
 
+## Release Notes v2.6.1?, 2025-03-04 (upcoming)
+- 1741 : solr auto exec complete #2582
+- Hot fix: DicomWeb /instances (== fix for issue #2654)
 
 ## Release Notes v2.6.0, 2025-02-24
 - **Update to Angular 19**, from 17 (technical roadmap to keep frameworks up-to-date)
