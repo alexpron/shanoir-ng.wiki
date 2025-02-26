@@ -3,11 +3,11 @@
 
 ## Release Notes v2.6.2?, 2025-03-11 (upcoming)
 - confirmed with a-ba?
-- shanoir-issue#2658: delete dataset
 - Roadmap: account request upgrade
 
 ## Release Notes v2.6.1?, 2025-03-04 (upcoming)
-- confirmed with a-ba?
+- confirmed with a-ba? YES
+- shanoir-issue#2658: delete dataset (async)
 - 1741 : solr auto exec complete #2582
 - Hot fix: DicomWeb /instances (== fix for issue #2654)
 
