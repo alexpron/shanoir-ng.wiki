@@ -2,7 +2,8 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.2?, 2025-03-11 (upcoming)
-- confirmed with a-ba?
+- confirmed with a-ba? YES
+- fix performance issues with huge subject list in tree view #2676
 - 1741 : solr auto exec complete #2582
 - Roadmap: account request upgrade
 
