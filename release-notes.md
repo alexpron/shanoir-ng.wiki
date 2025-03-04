@@ -8,17 +8,17 @@
 - Roadmap: account request upgrade
 - Roadmap: add tags to datasets in mass, via REST-API
 
-## Release Notes v2.6.1, 2025-03-04 (upcoming)
-- confirmed with a-ba? YES
+
+# Release notes
+(put latest release always on top of the page)
+
+## Release Notes v2.6.1, 2025-03-04
 - shanoir-issue#2658: delete dataset (async), delete dataset optimization (none-blocking on db-connection anymore, async)
 - Increase db-pool size (Hikari) of ms import and ms datasets
 - open-api/swagger fix to display REST interface doc
 - Hot fix: DicomWeb /instances (== fix for issue #2654), contains exception fix
 for content-length in DicomWebService (fix for OHIF DICOM SEG overlay issue)
 - ShUp: modality == null for mass import fix
-
-# Release notes
-(put latest release always on top of the page)
 
 ## Release Notes v2.6.0, 2025-02-24
 - **Update to Angular 19**, from 17 (technical roadmap to keep frameworks up-to-date)
