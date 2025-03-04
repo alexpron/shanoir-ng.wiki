@@ -1,7 +1,7 @@
 # Release planning
 (put latest release always on top of the page)
 
-## Release Notes v2.6.3?, 2025-03-11 (upcoming)
+## Release Notes v2.6.3?, 2025-03-18 (upcoming)
 - Roadmap: add tags to datasets in mass, via REST-API
 
 ## Release Notes v2.6.2?, 2025-03-11 (upcoming)
