@@ -95,3 +95,6 @@ We assume that an ADMIN has every right
 |                  | Approve / Refuse  | ✗                                        | ✗                                          |
 |                  |                   |                                          |                                            |
 | NIFTI CONVERTER  | View              | ✔                                        | ✔                                          |
+|                  |                   |                                          |                                            |
+|  VIP EXECUTION   | View pipelines    | ✗                                        | ✔                                          |
+|                  | Create executions | ✗                                        | ✔                                          |
