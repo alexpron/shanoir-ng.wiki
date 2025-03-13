@@ -1,4 +1,4 @@
-# Roles and rights in Shanoir NG
+# Roles and rights in Shanoir
 
 There are two levels of rights in Shanoir : 
 * General roles : apply globally to a user 
