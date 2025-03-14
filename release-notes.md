@@ -11,8 +11,8 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.2, 2025-03-18 (deployment upcoming)
-- Roadmap: account request upgrade
-- Roadmap: add tags to datasets in mass, via REST-API
+- **Roadmap**: account request upgrade
+- **Roadmap**: add tags to datasets in mass, via REST-API
 - Feature: add account name into account/extension request mails
 - Feature: extend ShUp to display seriesNumber in tree GUI view (DICOM Q/R)
 - Fix for preclinical subjects list
