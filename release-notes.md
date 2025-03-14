@@ -6,12 +6,12 @@
 - fix performance issues with huge subject list in tree view #2676
 - 1741 : solr auto exec complete #2582
 
-## Release Notes v2.6.2?, 2025-03-18 (upcoming)
-- confirmed with a-ba? not yet
+## Release Notes v2.6.2, 2025-03-18 (deployment upcoming)
 - Roadmap: account request upgrade
 - Roadmap: add tags to datasets in mass, via REST-API
-- Feature: add account name into account/extension request mails (merged)
-- Feature: extend ShUp to display seriesNumber in tree GUI view (DICOM Q/R) (merged)
+- Feature: add account name into account/extension request mails
+- Feature: extend ShUp to display seriesNumber in tree GUI view (DICOM Q/R)
+- Fix for preclinical subjects list
 
 # Release notes
 (put latest release always on top of the page)
