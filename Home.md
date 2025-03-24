@@ -149,3 +149,7 @@ We can redeploy on qualif:
 
 ### Solr
 * [Add a Solr facet](https://github.com/fli-iam/shanoir-ng/wiki/Add-a-new-Solr-search-facet)
+
+
+### Virtual Imaging Platform (VIP)
+* [VIP executions source code](https://github.com/fli-iam/shanoir-ng/wiki/VIP-executions-source-code)
