@@ -43,7 +43,7 @@ Your pipeline Docker image needs to be available either :
 - on the Docker official public repository : https://hub.docker.com/
 - on the VIP private repository : your image needs to be provided to a VIP admin
 
-# How to process your Shanoir data on VIP
+# How to process your Shanoir data on VIP with Shanoir UI
 ## Selecting dataset(s) to process
 
 Datasets to process through VIP pipeline are **selected through the _Dataset search (Solr)_ view**.
@@ -103,6 +103,18 @@ Some pipelines (e.g. `ofsep_sequence_identification`) can trigger specifically d
 [Shanoir x VIP : The OFSEP Sequence Identifier use case](https://www.youtube.com/watch?v=_Lpb3Pvw6e8)
 
 [![Youtube Thumbnail](http://img.youtube.com/vi/_Lpb3Pvw6e8/0.jpg)](http://www.youtube.com/watch?v=_Lpb3Pvw6e8 "Shanoir x VIP : The OFSEP Sequence Identifier use case")
+
+# How to process your Shanoir data on VIP with PyNoir
+
+PyNoir is a python git repository maintained by the Shanoir team, its goal is to simplify, specify and serialize HTTP request to the Shanoir API. It's not specific to VIP statements, but a major part of the PyNoir code is relative to that. You can find the repository [here](https://github.com/fli-iam/py_noir). If you can not access to this repository, please get in touch with the Shanoir team.
+
+## Configure your python client
+
+Please refer to this [ReadMe](https://github.com/fli-iam/py_noir/blob/main/README.md). You can consider existing projects as example.
+
+## Use your python client
+
+You just have to execute your main.py. There is a log system and a resumption system directly in the generic source code. You can refer to this [ReadMe](https://github.com/fli-iam/py_noir/blob/main/README.md) for more details.
 
 
 
