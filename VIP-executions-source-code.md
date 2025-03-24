@@ -1,0 +1,3 @@
+Here will be presented the Shanoir source code relative to VIP executions management.
+
+The code is mostly located in shanoir-ng-datasets/src/main/java/org/shanoir/ng/vip, except for shanoir-ng-datasets/src/main/java/org/shanoir/ng/processing which can be considered as the processing Shanoir object named DatasetProcessing (meaning that it's linked to other Shanoir objects as datasets, it's stored in DB, it can be displayed etc ...). Note that ExecutionMonitoring are stored in /vip directory although they are inheriting DatasetProcessing, that case will be cleared up later in the doc.
