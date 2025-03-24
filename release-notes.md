@@ -3,7 +3,7 @@
 
 ## Release Notes v2.6.3?, 2025-03-xx (upcoming)
 - Extend meta-data in Shanoir for sliceThickness and numberOfSlices (merged)
-- fix performance issues with huge subject list in tree view #2676
+- Fix performance issues with huge subject list in tree view #2676
 - 1741 : solr auto exec complete #2582 (technical roadmap)
 - Web import: multi-exam zip import: fix for missing profile
 - #2618 : Solr indexation not blocking anymore when failed (technical roadmap)
