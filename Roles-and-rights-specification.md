@@ -92,7 +92,7 @@ We assume that an ADMIN has every right
 |                  | View              | Only names                               | Only names                                 |
 |      USERS       | Create / Delete   | ✗                                        | ✗                                          |
 |                  | Edit              | Only me - Only email / name / pwd        | Only me - Only email / name / pwd          |
-|                  | Approve / Refuse  | ✗                                        | ✗                                          |
+|                  | Approve / Refuse  | CAN_ADMINISTRATE                         | CAN_ADMINISTRATE                           |
 |                  |                   |                                          |                                            |
 | NIFTI CONVERTER  | View              | ✔                                        | ✔                                          |
 |                  |                   |                                          |                                            |
