@@ -52,7 +52,7 @@ There a some service methods working on a tracking file. There is one tracking f
 
 Used to monitor an execution by querying periodically its VIP status, and process the output returned by VIP if there is one.
 
-## - Model
+## - Model
 
 ExecutionStatus references all the status which can be returned by VIP.
 
@@ -60,18 +60,18 @@ ExecutionStatus references all the status which can be returned by VIP.
 
 ExecutionMonitoringResumptionRunner is a Spring component run at the launch of the Shanoir dataset microservice that revives all interrupted executions in Shanoir sight. The executions have been oftenly not interrupted in VIP infra, but their status and their output need to be requested by Shanoir.
 
-# Output 
+# Output
 
 Those are called by ExecutionMonitoring and used for managing executions outputs.
 
-## - Handler
+## - Handler
 
 Handlers are used for applying post processing using executions outputs, like objects renaming. 
 
 DefaultHandler is used whatever the execution type and stores the outputs files in Shanoir Server. Location is /var/datasets-data/processed-dataset.
 Specific handlers, as OFSEPSeqIdHandler, are used for applying processing on Shanoir datas depending on the execution type. There can be one handler per execution type.
 
-## - Service
+## - Service
 
 OutputService extracts the output files from the returned by VIP .zip archive, and calls appropriated handlers.
 
@@ -83,11 +83,11 @@ It's an API used by VIP's Carmin API for downloading dataset resources into VIP 
 
 It's an API used for knowing which pipelines are available in VIP environment.
 
-# ProcessingResource
+# ProcessingResource
 
 Those files are relative to ProcessingResource object generation. Codes that are relative to specific datasets are created, and facilitate download of datasets in VIP environment.
 
-# Shared 
+# Shared
 
 Some shared resources, that are usefull for multiple objects or that does not deserve a whole directory.
 
