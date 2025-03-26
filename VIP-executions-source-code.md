@@ -36,7 +36,9 @@ DatasetProcessingService.removeDatasetFromAllProcessingInput() : Required for da
 ProcessingDownloaderService.manageResultOnly() : filter what you want to download. More specific filtering is done according to the value.
 "false" : not filtering, "true", removes input from download, "any_regex", removes input and filters only output named as regex parameter value.
 
-# Execution (Back methods for communication with VIP about execution launching and tracking)
+# Execution 
+
+Gathers back methods for communication with VIP about execution launching and tracking.
 
 ## DTO
 
@@ -46,7 +48,9 @@ Difference between ExecutionCandidateDTO and VipExecutionDTO is that ExecutionCa
 
 There a some service methods working on a tracking file. There is one tracking file per type of executions, and it's stored at /var/datasets-data/vip-data/ in the datasets container. They references all executions requests, from front as from python script, and are updated as the executions in VIP progress.
 
-# Execution Monitoring (monitor an execution by querying periodically its VIP status, and process the output returned by VIP if there is one)
+# Execution Monitoring
+
+Used to monitor an execution by querying periodically its VIP status, and process the output returned by VIP if there is one.
 
 ## Model
 
@@ -56,9 +60,13 @@ ExecutionStatus references all the status which can be returned by VIP.
 
 ExecutionMonitoringResumptionRunner is a Spring component run at the launch of the Shanoir dataset microservice that revives all interrupted executions in Shanoir sight. The executions have been oftenly not interrupted in VIP infra, but their status and their output need to be requested by Shanoir.
 
-# Output (called by ExecutionMonitoring, used for managing executions outputs)
+# Output 
 
-## Handler (used for applying post processing using executions outputs, like objects renaming)
+Those are called by ExecutionMonitoring and used for managing executions outputs.
+
+## Handler
+
+Handlers are used for applying post processing using executions outputs, like objects renaming. 
 
 DefaultHandler is used whatever the execution type and stores the outputs files in Shanoir Server. Location is /var/datasets-data/processed-dataset.
 Specific handlers, as OFSEPSeqIdHandler, are used for applying processing on Shanoir datas depending on the execution type. There can be one handler per execution type.
