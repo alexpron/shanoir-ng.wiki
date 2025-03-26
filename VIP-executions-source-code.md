@@ -40,7 +40,7 @@ ProcessingDownloaderService.manageResultOnly() : filter what you want to downloa
 
 Gathers back methods for communication with VIP about execution launching and tracking.
 
-## - DTO
+## - DTO
 
 Difference between ExecutionCandidateDTO and VipExecutionDTO is that ExecutionCandidates are relative to processing that are not launched in VIP yet, although VipExecutions have been already launched in VIP and are returned by VIP API.
 
