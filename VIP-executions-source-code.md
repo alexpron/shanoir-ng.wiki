@@ -18,19 +18,19 @@ Text below is split by Java object. Notes on methods and method directories are 
 
 Displayable Shanoir object, accessible with Shanoir UI, which gathers all usefull datas relative to an execution for a user.
 
-## Controller
+## - Controller
 
 Usual CRUD methods, with possibility to download processing inputs and outputs. Some methods returning DTOs are for front.
 
-## DTO
+## - DTO
 
 ParameterResourceDTO are relative to parameters needed for launch executions. They can be chosen with UI execution launching and in JSON_generator for the Python client, but are not stored in DB. GroupByEnum is relative a grouping parameter.
 
-## Model
+## - Model
 
 DatasetProcessingType lists all kind of possible executions. No idea of where it's coming from.
 
-## Service 
+## - Service 
 
 DatasetProcessingService.removeDatasetFromAllProcessingInput() : Required for dataset deletion, to avoid DB relation issue.
 ProcessingDownloaderService.manageResultOnly() : filter what you want to download. More specific filtering is done according to the value.
@@ -40,11 +40,11 @@ ProcessingDownloaderService.manageResultOnly() : filter what you want to downloa
 
 Gathers back methods for communication with VIP about execution launching and tracking.
 
-## DTO
+## - DTO
 
 Difference between ExecutionCandidateDTO and VipExecutionDTO is that ExecutionCandidates are relative to processing that are not launched in VIP yet, although VipExecutions have been already launched in VIP and are returned by VIP API.
 
-## Service
+## - Service
 
 There a some service methods working on a tracking file. There is one tracking file per type of executions, and it's stored at /var/datasets-data/vip-data/ in the datasets container. They references all executions requests, from front as from python script, and are updated as the executions in VIP progress.
 
@@ -52,11 +52,11 @@ There a some service methods working on a tracking file. There is one tracking f
 
 Used to monitor an execution by querying periodically its VIP status, and process the output returned by VIP if there is one.
 
-## Model
+## - Model
 
 ExecutionStatus references all the status which can be returned by VIP.
 
-## Service
+## - Service
 
 ExecutionMonitoringResumptionRunner is a Spring component run at the launch of the Shanoir dataset microservice that revives all interrupted executions in Shanoir sight. The executions have been oftenly not interrupted in VIP infra, but their status and their output need to be requested by Shanoir.
 
@@ -64,14 +64,14 @@ ExecutionMonitoringResumptionRunner is a Spring component run at the launch of t
 
 Those are called by ExecutionMonitoring and used for managing executions outputs.
 
-## Handler
+## - Handler
 
 Handlers are used for applying post processing using executions outputs, like objects renaming. 
 
 DefaultHandler is used whatever the execution type and stores the outputs files in Shanoir Server. Location is /var/datasets-data/processed-dataset.
 Specific handlers, as OFSEPSeqIdHandler, are used for applying processing on Shanoir datas depending on the execution type. There can be one handler per execution type.
 
-## Service
+## - Service
 
 OutputService extracts the output files from the returned by VIP .zip archive, and calls appropriated handlers.
 
