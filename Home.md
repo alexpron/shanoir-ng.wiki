@@ -4,8 +4,8 @@
 - From this Wiki all additional informations will be linked.
 
 Find general information and news on our website:
-* [Project Shanoir](https://project.inria.fr/shanoir/)
-* [News](https://project.inria.fr/shanoir/news/)
+* [Project Shanoir](https://project.inria.fr/shanoir/){:target="_blank"}
+* [News](https://project.inria.fr/shanoir/news/){:target="_blank"}
 
 >[!NOTE]
 > Some additional documentations (mostly deprecated) can be found in [/shanoir-ng/docs](https://github.com/fli-iam/shanoir-ng/tree/develop/docs) folder.
