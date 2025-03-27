@@ -44,7 +44,7 @@ Find general information and news on our website:
 ### Administration
 * [Statistics export](https://github.com/fli-iam/shanoir-ng/wiki/Statistics-export)
 
-### Shanoir & SHanoirUploader Pseudonymization process
+### Shanoir & ShanoirUploader Pseudonymization process
 * [Pseudonymization](https://github.com/fli-iam/shanoir-ng/wiki/Pseudonymization)
 
 ## Operations (OPS): installation, updates and maintenance (administration)
