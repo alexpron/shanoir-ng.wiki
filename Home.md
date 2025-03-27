@@ -14,7 +14,7 @@ Find general information and news on our website:
 
 ## Users
 ### User tutorial
-* [User tutorial](https://docs.google.com/document/d/1kfsYJXxm3Ts0_qxCxDIPeSdwZnvjh2qhzb9jQbpobt4/edit#) (linked on home page of Shanoir-NG Web-GUI)
+* [User tutorial](https://github.com/fli-iam/shanoir-ng/wiki/User-Tutorial)
 
 ### Roles and rights
 * [Specification on roles and rights](https://github.com/fli-iam/shanoir-ng/wiki/Roles-and-rights-specification)
