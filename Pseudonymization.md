@@ -26,7 +26,7 @@ implementation of the Shanoir-NG de-identification.
 
 Table E.1-1 has been copied and used as reference for the Excel file „anonymization.xlsx“. The
 pseudonymization module (shanoir-ng-anonymization) de-identifies DICOM tags according to
-the Excel file: /shanoir-ng-anonymization/src/main/resources/anonymization.xlsx.
+the Excel file: [/shanoir-ng-anonymization/src/main/resources/anonymization.xlsx](https://github.com/fli-iam/shanoir-ng/tree/develop/shanoir-ng-anonymization/src/main/resources).
 
 We took the decision to use an Excel file, that it could be seen, extended and edited easily by
 everybody. In yellow all differences from (1).
