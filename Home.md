@@ -44,6 +44,9 @@ Find general information and news on our website:
 ### Administration
 * [Statistics export](https://github.com/fli-iam/shanoir-ng/wiki/Statistics-export)
 
+### Shanoir & SHanoirUploader Pseudonymization process
+* [Pseudonymization](https://github.com/fli-iam/shanoir-ng/wiki/Pseudonymization)
+
 ## Operations (OPS): installation, updates and maintenance (administration)
 What do I have to do to install Shanoir-NG on a new server?
 * [Deployment, see readme.md](https://github.com/fli-iam/shanoir-ng/)
