@@ -1,3 +1,10 @@
+# v9.0.0 - 2025-03-03
+() compiled with Java 17
+- Mass imports from Excel: 2 CSV logs added, to trace OK and KO examinations
+- Existing subject selection: type name and search in Combobox list
+- Fix for special chars (like square character): always trust DICOM files over DICOM Q/R answer
+ 
+
 # v9.0.0 - 2025-01-09
 (shanoir-uploader-9.0.0-2025-01-09T12:44:30Z.zip) compiled with Java 17
 - Fixes for mass import with Excel (dates management, manufacturer model creation, log)
