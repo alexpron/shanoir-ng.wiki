@@ -1,9 +1,9 @@
 # v9.0.0 - 2025-03-04
-() compiled with Java 17
+(shanoir-uploader-9.0.0-2025-03-04T09:51:10Z.zip) compiled with Java 17
+- Fix for special chars (like square character): always trust DICOM files over DICOM Q/R answer
 - Mass imports from Excel: 2 CSV logs added, to trace OK and KO examinations
 - Existing subject selection: type name and search in Combobox list
-- Fix for special chars (like square character): always trust DICOM files over DICOM Q/R answer
- 
+- New GUI to display DICOM info
 
 # v9.0.0 - 2025-01-09
 (shanoir-uploader-9.0.0-2025-01-09T12:44:30Z.zip) compiled with Java 17
