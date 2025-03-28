@@ -1,6 +1,6 @@
 Here will be presented the Shanoir source code relative to VIP executions management.
 
-The code is mostly located in shanoir-ng-datasets/src/main/java/org/shanoir/ng/vip, except for shanoir-ng-datasets/src/main/java/org/shanoir/ng/processing which can be considered as the processing Shanoir object named DatasetProcessing (meaning that it's linked to other Shanoir objects as datasets, it's stored in DB, it can be displayed etc ...).
+The code is mostly located in shanoir-ng-datasets/src/main/java/org/shanoir/ng/vip, except for shanoir-ng-datasets/src/main/java/org/shanoir/ng/processing which can be considered as the processing Shanoir object named DatasetProcessing (meaning that it's linked to other Shanoir objects as datasets, it's stored in DB, it can be displayed etc ...). The output return from VIP is made in the import-ms, path is shanoir-ng-import/src/main/java/or/shanoir/ng/import/vip.
 
 ![exec_protocol](https://github.com/user-attachments/assets/72b1bd7d-7e1c-4f61-bc69-5b3af6ad32a1)
 
@@ -13,6 +13,8 @@ Text below is split by Java object. Notes on methods and method directories are 
 - Currently, if executions environment did not crashed, VIP returns systematically a .zip archive which can be empty sometimes, and the executions status is 'Finished', whatever happened in the pipe. If there was an issue out of the pipe, the VIP environment returns nothing, and the executions is never considered as 'Finished' in Shanoir environment (so the parent ExecutionMonitoring is not removed).
 - A future dev is about to standardize the VIP returns. Whatever the reason of an execution failure, and wherever in or out of a pipe, VIP will return an 'Execution_Failed' status, but no .zip archive. A short message explaining the crash reason will be integrated in the VIP HTTP response. Whatever the case, logs of the executions will be requested and stored in Shanoir.
 - Be aware that a Python client for serializing executions is available in Pynoir git repository. 
+
+# **Dataset-ms**
 
 # DatasetProcessing (Displayable Shanoir object)
 
@@ -91,5 +93,12 @@ Those files are relative to ProcessingResource object generation. Codes that are
 
 Some shared resources, that are usefull for multiple objects or that does not deserve a whole directory.
 
+# **Import-ms**
 
+# Controller 
 
+Those methods are only called by VIP Carmin API. They are more or less the other way around the dataset-ms/path directory, they are usefull for importing results in Shanoir, or deleting that result storage. 
+
+# Model
+
+I don't really know what's the point of those models.
