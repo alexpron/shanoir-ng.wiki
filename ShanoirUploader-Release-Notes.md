@@ -1,4 +1,4 @@
-# v9.0.0 - 2025-03-03
+# v9.0.0 - 2025-03-04
 () compiled with Java 17
 - Mass imports from Excel: 2 CSV logs added, to trace OK and KO examinations
 - Existing subject selection: type name and search in Combobox list
