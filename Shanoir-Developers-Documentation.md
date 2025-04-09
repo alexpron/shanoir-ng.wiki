@@ -29,3 +29,5 @@ The `Step-by-Step Installation` section essentially details the step of compilin
 * [How redeploy a single container using docker-compose](https://github.com/fli-iam/shanoir-ng/wiki/How-to-redeploy-a-single-micro-service-using-docker-compose)
 
 ### [REST- APIs](https://github.com/alexpron/shanoir-ng/wiki/shanoir-REST-apis-doc)
+
+### [Shanoir Functional Specifications](Shanoir-Functional-Specifications)
