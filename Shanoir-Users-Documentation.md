@@ -14,4 +14,4 @@
 
 ## All you want to know about
 Collection of in-depth documentation entries on subjects of importance to users
-+ [Data Pseudonymisation]([https://github.com/fli-iam/shanoir-ng/wiki/Pseudonymization)
++ [Data Pseudonymisation](https://github.com/fli-iam/shanoir-ng/wiki/Pseudonymization)
