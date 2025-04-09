@@ -6,6 +6,7 @@
 - Configurable SC, web import
 
 ## Release Notes v2.6.3?, 2025-04-14/15 (upcoming)
+- VIP tracing: huge extension
 - Fix for ShUp: KO for profile OFSEP
 - Extend meta-data in Shanoir for sliceThickness and numberOfSlices (merged)
 - Fix performance issues with huge subject list in tree view #2676
