@@ -1,17 +1,21 @@
 ## Linux Installation Instructions
 
-Requirements
-Clone git
+### Install Linux Requirements
 
-* Download or git clone the shanoir-ng code. 
- >[!NOTE]
- > Create and select the adapted branch according to the Shanoir [Git workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
+* Java 21 (since migration to Spring Boot 3.1.2)(https://www.oracle.com/fr/java/technologies/downloads/#java21)
+* Docker (https://docs.docker.com/install/)
+* Docker Compose 3 (https://docs.docker.com/compose/install/)
+* Maven 3 (https://maven.apache.org/download.cgi)
+* at least 10GB of available RAM
 
-The installation of Shanoir NG happens in three steps :
-1. BUILD
-2. CONFIGURE 
-3. DEPLOY
 
+### Clone the Shanoir-NG repository
+
+1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
+
+2. Clone the fork locally following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Cloning) 
+
+3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
 ## 1.BUILD
 
@@ -29,94 +33,22 @@ The build consists of two stages:
 
 ### 1.1 Build the microservices
 
-Execute the Maven build on the parent project with the following commands:
+In the `shanoir-ng/shanoir-ng-parent` folder execute the Maven build with the following command:
   ```
-  cd shanoir-ng-parent/ && mvn clean install -DskipTests
+  mvn clean install -DskipTests
   ```
 
   The build creates all `.jar` and `.js` executable files and stores a copy into the
   docker-compose/ folder to be used for building the docker images
 
 ### 1.2 Build the docker images
-Run the following command:
+In the shanoir-ng folder run: 
   ```
   docker compose -f docker-compose-dev.yml build
   ```
   
 
-## 2.CONFIGURE
 
-Shanoir is configured with environment variables. It is mostly handled with a a
-set of *facade* variables named `SHANOIR_*` (which cover the most typical
-setups).
-
-Name                  | Value             | Description                             |
---------------------- | ----------------- | --------------------------------------- | 
-`SHANOIR_URL_HOST`    | *hostname*        | hostname where shanoir is reachable     |
-`SHANOIR_URL_SCHEME`  | `http\|https`      | https (over TLS), http (plain text, NOT RECOMMENDED) |
-`SHANOIR_SMTP_HOST`   | *hostname*        | SMTP relay for outgoing e-mails         |
-`SHANOIR_ADMIN_EMAIL` | *e-mail address*  | contact address of the administrator (for outgoing e-mails) |
-`SHANOIR_ADMIN_NAME`  | *name*            | name of the administrator (for outgoing e-mails) |
-`SHANOIR_PREFIX`      | *slug* (optional) | prefix for container names (needed if you deploy multiple shanoir instances on the same host) |
-`SHANOIR_X_FORWARDED` | `generate\|trust`  | configures whether the nginx container generates the `X-Forwarded-*` HTTP headers (if running stand-alone) or trusts the existing headers (if located behind another reverse-proxy) |
-`SHANOIR_CERTIFICATE` | `auto\|manual`     | auto-generates a self-signed TLS certificate (NOT RECOMMENDED) or use a manually installed certificate |
-`SHANOIR_MIGRATION`   | `auto\|init\|never\|manual\|export\|import` | Normal runs should use `auto` in development and `never` in production. Other values are for controlling deployment and migrations (see below). |
-`SHANOIR_KEYCLOAK_USER`<br>`SHANOIR_KEYCLOAK_PASSWORD` | *username/password* | Keycloak admin account used by shanoir for managing user accounts |
-`SHANOIR_VIEWER_OHIF_URL_SCHEME`  | `http\|https`      | https (over TLS), http (plain text, NOT RECOMMENDED) |
-`SHANOIR_VIEWER_OHIF_URL_HOST`    | *hostname*         | hostname where the OHFI-Viewer is reachable     |
-
-### Notes
-* You must ensure that the hostname `SHANOIR_URL_HOST` can be resolved from the
-  clients using shanoir (the users) and from each microservice (running in the
-  containers). This is achieved by:
-    * adding the following line to your **/etc/hosts**
-      ```
-      127.0.0.1  shanoir-ng-nginx viewer
-      ```
-    * ensuring that the nginx container name is equals to the value of
-      `SHANOIR_URL_HOST` (in the default setup, they both use:
-      `shanoir-ng-nginx`)
-
-* The TLS configuration provided by the nginx container is permissive and not
-  guaranteed to be up-to-date. You should not rely on it for facing the public
-  internet. In production you should rather have a separate HTTP reverse-proxy,
-  properly administrated according to your security policies.
-* Upon config changes, for most cases you will just need to re-create the
-  affected containers (run: `docker compose up -d`). However if the changes also
-  affect the *keycloak* container, then you will also need to re-deploy the
-  shanoir-ng realm (see below).
   
 
-## 3. DEPLOY
-
-0. ensure all containers are stopped and all volumes are destroyed 
- >[!WARNING]
- >this destroys all external volumes defined in the docker-compose .yml file used
-   ```
-   docker compose -f docker-compose-dev.yml down -v
-   ```
-
-1. deploy the database containers and wait until they are ready to accept
-   incoming connections
-   ```
-   docker compose -f docker-compose-dev.yml up -d database keycloak-database 
-   ```
-
-2. initialise the keycloak container, then start it
-   ```
-   docker compose run --rm -e SHANOIR_MIGRATION=init keycloak 
-   docker compose -f docker-compose-dev.yml up -d keycloak 
-   ```
-
-3. initialise each microservice
-   ```
-   for ms in users studies datasets import preclinical ; do
-       docker compose run --rm -e SHANOIR_MIGRATION=init "$ms" 
-   done
-   ```
-
-4. start the remaining containers
-   ```
-   docker compose -f docker-compose-dev.yml up -d 
-   ```
 

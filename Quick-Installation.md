@@ -1,4 +1,4 @@
-This section gives the minimal instructions for bootstrapping a Shanoir development environment.
+This section gives the minimal instructions for bootstrapping a Shanoir development environment and perform an initial Shanoir local installation. 
 
 1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
 
@@ -6,7 +6,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 
 3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
-4. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation) 
+4. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick‐Install‐Requirements) 
 
 5. Add the following line in your **/etc/hosts** :
   ```
@@ -23,10 +23,12 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 ```
 ./bootstrap.sh --clean
 ```
-
 >[!WARNING] 
 > ```bootstrap.sh``` is destructive: it will wipe out the external
 volumes configured. Do not  use on it a production host !
 
 Once the bootstrap is complete, go on to the [FIRST RUN](https://github.com/alexpron/shanoir-ng/wiki/First-Shanoir-Instance-Run) section to
 create the initial users.
+
+>[!IMPORTANT] 
+If this approach is not working please report to the Step-by-Step Installation Instructions.
