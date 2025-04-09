@@ -30,4 +30,3 @@ The `Step-by-Step Installation` section essentially details the step of compilin
 
 ### [REST- APIs](https://github.com/alexpron/shanoir-ng/wiki/shanoir-REST-apis-doc)
 
-### [Shanoir Functional Specifications](Shanoir-Functional-Specifications)

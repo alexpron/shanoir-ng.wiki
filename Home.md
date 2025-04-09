@@ -13,6 +13,8 @@
 
 ## [Project Management Documentation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Project-Management-Documentation)
 
+## [Shanoir Functional Specifications](Shanoir-Functional-Specifications)
+
 
 >[!NOTE]
 > Some additional documentation (mostly deprecated) can be found 
