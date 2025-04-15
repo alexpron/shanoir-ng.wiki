@@ -12,6 +12,17 @@ You can either :
 
 ![login](https://github.com/user-attachments/assets/ce33ba64-821d-4d97-b69d-a7ffb56c209c)
 
+## Add a new user to a study
+
+As a study administrator, you can add other users to your study, whether they already have a shanoir account or not. Here is how to do that:
+- Open the details of your study
+- Go to the "Member" tab and click edit:
+
+![image](https://github.com/user-attachments/assets/73a7cfb1-27cf-43e2-a21a-b1fe1866550a)
+
+You can enter the email address of someone, shanoir will send an email to create an account (if it doesn't already exist). If the email is already known by shanoir, the user will be added to that study.
+
+
 ## Main Features
 
 All Shanoir features are available on the left menu :
