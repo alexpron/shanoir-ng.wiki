@@ -10,7 +10,7 @@
 
 ## Release Notes v2.6.3, 2025-04-16
 - 1741 : solr auto exec complete #2582 (technical roadmap)
-- #2618 : Solr indexation not blocking anymore when failed (technical roadmap)
+- Solr indexation not blocking anymore when failed #2618 (technical roadmap)
 - Fix download issues with datasets (having a processing with lots of inputDatasets)
 - VIP tracing: huge extension
 - Fix for ShUp: KO for profile OFSEP
