@@ -5,14 +5,16 @@
 - Bring back mass quality cards
 - Configurable SC, web import
 
-## Release Notes v2.6.3?, 2025-04-14/15 (upcoming)
+## Release Notes v2.6.3, 2025-04-16
+- 1741 : solr auto exec complete #2582 (technical roadmap)
+- #2618 : Solr indexation not blocking anymore when failed (technical roadmap)
+- Fix download issues with datasets (having a processing with logs of inputDatasets)
 - VIP tracing: huge extension
 - Fix for ShUp: KO for profile OFSEP
-- Extend meta-data in Shanoir for sliceThickness and numberOfSlices (merged)
+- Fix for create AnimalSubject (preclinical)
+- Extend meta-data in Shanoir for sliceThickness and numberOfSlices
 - Fix performance issues with huge subject list in tree view #2676
-- 1741 : solr auto exec complete #2582 (technical roadmap)
 - Web import: multi-exam zip import: fix for missing profile
-- #2618 : Solr indexation not blocking anymore when failed (technical roadmap)
 
 # Release notes
 (put latest release always on top of the page)
