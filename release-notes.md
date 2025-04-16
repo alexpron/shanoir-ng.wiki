@@ -5,6 +5,9 @@
 - Bring back mass quality cards
 - Configurable SC, web import
 
+# Release notes
+(put latest release always on top of the page)
+
 ## Release Notes v2.6.3, 2025-04-16
 - 1741 : solr auto exec complete #2582 (technical roadmap)
 - #2618 : Solr indexation not blocking anymore when failed (technical roadmap)
@@ -15,9 +18,6 @@
 - Extend meta-data in Shanoir for sliceThickness and numberOfSlices
 - Fix performance issues with huge subject list in tree view #2676
 - Web import: multi-exam zip import: fix for missing profile
-
-# Release notes
-(put latest release always on top of the page)
 
 ## Release Notes v2.6.2, 2025-03-18
 - **Roadmap**: account request upgrade
