@@ -15,6 +15,7 @@
 - VIP tracing: huge extension
 - Fix for ShUp: KO for profile OFSEP
 - Fix for create AnimalSubject (preclinical)
+- Fix for studyTags == null in MS Datasets (when create or update study in MS Studies)
 - Extend meta-data in Shanoir for sliceThickness and numberOfSlices
 - Fix performance issues with huge subject list in tree view #2676
 - Web import: multi-exam zip import: fix for missing profile
