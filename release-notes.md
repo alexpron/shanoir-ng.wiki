@@ -4,6 +4,8 @@
 ## Release Notes v2.6.4?, 2025-04-xx (upcoming)
 - Bring back mass quality cards
 - Configurable SC, web import
+- ShanoirUploader: remove XML usage (only json, clean legacy code)
+- ShanoirUploader: bring back to work integration tests for REST-API of server
 
 # Release notes
 (put latest release always on top of the page)
