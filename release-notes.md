@@ -2,6 +2,7 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.4?, 2025-04-xx (upcoming)
+- Fix for issue #2796: remove from pacs only if entity is not a copy
 - Bring back mass quality cards
 - Configurable SC, web import
 - ShanoirUploader: remove XML usage (only json, clean legacy code)
