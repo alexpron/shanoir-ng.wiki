@@ -2,20 +2,26 @@
 (put latest release always on top of the page)
 
 ## Release Notes v2.6.4?, 2025-04-xx (upcoming)
+- Fix for issue #2796: delete DICOMs from DICOM server only, if entity is origin (source == null)
 - Bring back mass quality cards
 - Configurable SC, web import
-
-## Release Notes v2.6.3?, 2025-04-14/15 (upcoming)
-- VIP tracing: huge extension
-- Fix for ShUp: KO for profile OFSEP
-- Extend meta-data in Shanoir for sliceThickness and numberOfSlices (merged)
-- Fix performance issues with huge subject list in tree view #2676
-- 1741 : solr auto exec complete #2582 (technical roadmap)
-- Web import: multi-exam zip import: fix for missing profile
-- #2618 : Solr indexation not blocking anymore when failed (technical roadmap)
+- ShanoirUploader: remove XML usage (only json, clean legacy code)
+- ShanoirUploader: bring back to work integration tests for REST-API of server
 
 # Release notes
 (put latest release always on top of the page)
+
+## Release Notes v2.6.3, 2025-04-16
+- 1741 : solr auto exec complete #2582 (technical roadmap)
+- Solr indexation not blocking anymore when failed #2618 (technical roadmap)
+- Fix download issues with datasets (having a processing with lots of inputDatasets)
+- VIP tracing: huge extension
+- Fix for ShUp: KO for profile OFSEP
+- Fix for create AnimalSubject (preclinical)
+- Fix for studyTags == null in MS Datasets (when create or update study in MS Studies)
+- Extend meta-data in Shanoir for sliceThickness and numberOfSlices
+- Fix performance issues with huge subject list in tree view #2676
+- Web import: multi-exam zip import: fix for missing profile
 
 ## Release Notes v2.6.2, 2025-03-18
 - **Roadmap**: account request upgrade

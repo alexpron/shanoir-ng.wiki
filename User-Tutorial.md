@@ -12,6 +12,17 @@ You can either :
 
 ![login](https://github.com/user-attachments/assets/ce33ba64-821d-4d97-b69d-a7ffb56c209c)
 
+## Add a new user to a study
+
+As a study administrator, you can add other users to your study, whether they already have a shanoir account or not. Here is how to do that:
+- Open the details of your study
+- Go to the "Member" tab and click edit:
+
+![image](https://github.com/user-attachments/assets/73a7cfb1-27cf-43e2-a21a-b1fe1866550a)
+
+You can enter the email address of someone, shanoir will send an email to create an account (if it doesn't already exist). If the email is already known by shanoir, the user will be added to that study.
+
+
 ## Main Features
 
 All Shanoir features are available on the left menu :
@@ -85,7 +96,7 @@ You can also create a new examination or select an existing one if DICOM data wi
 
 To be able to click on "Import now" you have to select a study, a study card, a subject, a subject type and an examination.
 
-** See the status of your import in the "Jobs" menu**
+**See the status of your import in the "Jobs" menu**
 
 <img width="1510" alt="Capture d’écran 2025-03-27 à 15 19 11" src="https://github.com/user-attachments/assets/fca7ff5b-9757-4d2f-b8e4-5503cdde0093" />
 
@@ -124,6 +135,6 @@ You can select with the tick boxes several datasets of interests and apply to th
 For each dataset (line in the table) you can click on the icon in the "View Dicom" column and view the DICOM acquisition. (18)
 This will open OHIF viewer and allow you to use all the OHIF features on this dataset, including segmentation, 3D reconstruction...
 
-*** Report a Bug
+### Report a Bug
 You can report a bug on [this repository](https://github.com/fli-iam/shanoir-ng/issues/new)
 Add a title and a comment concerning the issue with as much details as possible and the way to reproduce the issue, and click "Submit new issue".
