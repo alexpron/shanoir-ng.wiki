@@ -3,6 +3,7 @@
 
 ## Release Notes v2.6.4?, 2025-04-xx (upcoming)
 - Fix for issue #2796: delete DICOMs from DICOM server only, if entity is origin (source == null)
+- Fix for Enhanced MR Image: index out of bounds (issue #2647)
 - Bring back mass quality cards
 - Configurable SC, web import
 - ShanoirUploader: remove XML usage (only json, clean legacy code)
