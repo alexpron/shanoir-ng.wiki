@@ -1,4 +1,4 @@
-Une version anglaise est disponible à [cette page](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide).
+Une version anglaise est disponible à [cette page](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-User-Guide).
 
 Shanoir Uploader permet de requêter un PACS et d'y sélectionner des examens à importer dans la base de donnée Shanoir comme nouveaux éléments d'une étude clinique.
 

@@ -9,7 +9,7 @@ This page summarizes all documentation on ShanoirUploader.
 
 * [**Releases**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Releases)
 * [**Installation Guide**](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Installation)
-* [User Guide](https://github.com/fli-iam/shanoir-ng/wiki/User-Guide)
+* [User Guide](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-User-Guide)
 * [Release Notes](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Release-Notes)
 * [Profiles](https://github.com/fli-iam/shanoir-ng/wiki/Profiles)
 * [Mass import from PACS via Excel](https://github.com/fli-iam/shanoir-ng/wiki/mass-import)
@@ -18,5 +18,5 @@ This page summarizes all documentation on ShanoirUploader.
 * [Datasets Download (old: ShanoirToolKit/ShanoirTK)](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Download)
 * [Frequently Asked Questions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-FAQ)
 * [Developer Testing C-MOVE](https://github.com/fli-iam/shanoir-ng/wiki/Developer-testing-c‐move)
-* [Test cases](https://github.com/fli-iam/shanoir-ng/wiki/shup-test-cases)
-* [Test sessions](https://github.com/fli-iam/shanoir-ng/wiki/shup-test-sessions)
+* [Test cases](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Test-Cases)
+* [Test sessions](https://github.com/fli-iam/shanoir-ng/wiki/ShanoirUploader-Test-Sessions)
