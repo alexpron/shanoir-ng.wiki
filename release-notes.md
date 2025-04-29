@@ -1,15 +1,19 @@
 # Release planning
 (put latest release always on top of the page)
 
-## Release Notes v2.6.4?, 2025-04-xx (upcoming)
-- Fix for issue #2796: delete DICOMs from DICOM server only, if entity is origin (source == null)
+## Release Notes v2.6.5?, 2025-05- (upcoming)
+- Better logs serieID folder duplicate issue
 - Bring back mass quality cards
-- Configurable SC, web import
-- ShanoirUploader: remove XML usage (only json, clean legacy code)
-- ShanoirUploader: bring back to work integration tests for REST-API of server
 
 # Release notes
 (put latest release always on top of the page)
+
+## Release Notes v2.6.4, 2025-04-29
+- **Roadmap:** Configurable study cards, web import only (ShUp coming in the next weeks)
+- Fix for issue #2796: delete DICOMs from DICOM server only, if entity is origin (source == null)
+- Fix for Enhanced MR Image: index out of bounds (issue #2647)
+- ShanoirUploader: remove XML usage (only json, clean legacy code)
+- ShanoirUploader: bring back to work integration tests for REST-API of server
 
 ## Release Notes v2.6.3, 2025-04-16
 - 1741 : solr auto exec complete #2582 (technical roadmap)
