@@ -8,7 +8,7 @@
 # Release notes
 (put latest release always on top of the page)
 
-## Release Notes v2.6.4, 2025-04-29 (upcoming)
+## Release Notes v2.6.4, 2025-04-29
 - **Roadmap:** Configurable study cards, web import only (ShUp coming in the next weeks)
 - Fix for issue #2796: delete DICOMs from DICOM server only, if entity is origin (source == null)
 - Fix for Enhanced MR Image: index out of bounds (issue #2647)
