@@ -1,21 +1,11 @@
 ## Linux Installation Instructions
 
-### Install Linux Requirements
-
-* Java 21 (since migration to Spring Boot 3.1.2)(https://www.oracle.com/fr/java/technologies/downloads/#java21)
-* Docker (https://docs.docker.com/install/)
-* Docker Compose 3 (https://docs.docker.com/compose/install/)
-* Maven 3 (https://maven.apache.org/download.cgi)
-* at least 10GB of available RAM
+### [Install Requirements](https://github.com/fli-iam/shanoir-ng/wiki/Requirements) 
 
 
-### Clone the Shanoir-NG repository
+### [Clone the Shanoir-NG repository](https://github.com/alexpron/shanoir-ng/)
 
-1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
 
-2. Clone the fork locally following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Cloning) 
-
-3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
 ## 1.BUILD
 
@@ -39,7 +29,7 @@ In the `shanoir-ng/shanoir-ng-parent` folder execute the Maven build with the fo
   ```
 
   The build creates all `.jar` and `.js` executable files and stores a copy into the
-  docker-compose/ folder to be used for building the docker images
+  `docker-compose/` folder to be used for building the docker images
 
 ### 1.2 Build the docker images
 In the shanoir-ng folder run: 

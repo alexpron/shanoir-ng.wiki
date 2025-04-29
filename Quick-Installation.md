@@ -2,7 +2,7 @@ This section gives the minimal instructions for bootstrapping a Shanoir developm
 
 1. Create a fork of the [Shanoir-NG official repository](https://github.com/fli-iam/shanoir-ng)
 
-2. Clone the fork locally following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Cloning) 
+2. Clone the fork locally following the [Cloning Instructions](https://github.com/fli-iam/shanoir-ng/wiki/Generic-Cloning) 
 
 3. Create/Select the appropriate git branch according to the [Shanoir Git Flow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow#4---git-flow)
 
