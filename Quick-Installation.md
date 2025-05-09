@@ -29,4 +29,4 @@ create the initial users.
 
 >[!IMPORTANT] 
 >If this approach is not working please report to the 
-> [Step-by-Step Installation Instructions](https://github.com/alexpron/shanoir-ng/wiki/GDevelopper-Installation-Step-by-Step.md)
+> [Step-by-Step Installation Instructions](https://github.com/alexpron/shanoir-ng/wiki/Developper-Installation-Step-by-Step.md)
