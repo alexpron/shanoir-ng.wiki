@@ -1,21 +1,18 @@
-## [Requirements](Shanoir-Installation-Windows-Requirements.md)
+## [Install Windows Requirements](Shanoir-Installation-Windows-Requirements.md)
 
-8. Add the following line to `C:\Windows\System32\drivers\etc\hosts`: 
-   `127.0.0.1 shanoir-ng-nginx viewer`
 
 ## BUILD 
 
-Edit `.env` file and set `SHANOIR_MIGRATION=init`
+1. Edit `.env` file and set `SHANOIR_MIGRATION=init`
 
-### Using locally built docker images
+2. Add the following line to `C:\Windows\System32\drivers\etc\hosts`: 
+   `127.0.0.1 shanoir-ng-nginx viewer`
 
-1. Run `mvn clean install -DskipTests` in `shanoir-ng/shanoir-ng-parent/` folder
+3. In a git bash terminal run:
+`mvn clean install -DskipTests` in `shanoir-ng/shanoir-ng-parent/` folder
 
-2. Run `docker-compose -f docker-compose-dev.yml up build` in shanoir-ng/
-
-### Using github packages images
-
-1. Run `docker-compose up build` in shanoir-ng/
+4. In a WSL2 bash terminal run:
+`docker compose -f docker-compose-dev.yml build` in shanoir-ng/
 
 
 ### Load data manually from Docker Desktop :
