@@ -1,10 +1,7 @@
 ### Contributing to Shanoir
-+ [Workflow](https://github.
-com/fli-iam/shanoir-ng/wiki/Contribution-Workflow)
++ [Workflow](https://github.com/fli-iam/shanoir-ng/wiki/Contribution-Workflow)
 
 ### [Shanoir-NG Developer Installation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Developers-Installation)
-
-
 
 ### Testing
 
