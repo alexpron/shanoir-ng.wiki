@@ -13,7 +13,7 @@ The installation from source a Shanoir-NG application instance happens in three 
 
 Hence hereunder are installation instructions per operating system: 
 
-+ [:penguin: Linux Installation](https://github.com/alexpron/shanoir-ng/wiki/Linux-Installation)
++ [:penguin: Linux Installation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Installation-Linux)
 + [:apple: Mac Installation](https://github.com/alexpron/shanoir-ng/wiki/Mac-Installation)
-+ [:window: Windows Installation](https://github.com/alexpron/shanoir-ng/wiki/Windows-Installation)
++ [:window: Windows Installation](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Installation-Windows)
 

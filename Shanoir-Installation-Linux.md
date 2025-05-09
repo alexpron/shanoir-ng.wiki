@@ -1,6 +1,6 @@
 ## Linux Installation Instructions
 
-### 1. [Install Requirements](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-OS-Generic-Requirements) 
+### 1. [Install Requirements](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-Installation-Requirements-OSGeneric) 
 
 ### 2. [Clone the Shanoir-NG repository](https://github.com/alexpron/shanoir-ng/wiki/Generic-Cloning)
 

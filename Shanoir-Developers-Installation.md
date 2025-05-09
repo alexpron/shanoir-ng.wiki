@@ -1,12 +1,12 @@
 ### Shanoir-NG Developer Installation
 
-#### [Quick First Install](https://github.com/alexpron/shanoir-ng/wiki/Quick-Installation)
+#### [Quick First Install](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Installation-QuickInstall)
 The `Quick First Install` section explains how to install 
 the Shanoir NG application from source for the first time relying on 
 the [`bootstrap.sh`](https://github.com/fli-iam/shanoir-ng/blob/develop/bootstrap.sh) 
 shell script.
 
-#### [Quick Update](https://github.com/alexpron/shanoir-ng/wiki/Quick‐Reinstall)
+#### [Quick Update](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Installation-QuickReinstall)
 The  `Quick Update` section describes how to update (build and deploy) 
 the Shanoir-NG application following modifications to the source code 
 relying on the [`bootstrap.sh`](https://github.com/fli-iam/shanoir-ng/blob/develop/bootstrap.sh) shell script. 

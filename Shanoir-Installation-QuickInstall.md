@@ -3,7 +3,7 @@ development environment and perform an initial Shanoir local installation.
 
 1. Follow [Shanoir Git Cloning Instructions](https://github.com/alexpron/shanoir-ng/wiki/Generic-Cloning.md)
 
-2. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Quick‐Install‐Requirements) 
+2. Install [Shanoir Requirements](https://github.com/alexpron/shanoir-ng/wiki/Shanoir-Installation-QuickInstall‐Requirements) 
 
 3. Add the following line in your **/etc/hosts** :
   ```

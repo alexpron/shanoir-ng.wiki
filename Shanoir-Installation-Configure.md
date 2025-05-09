@@ -1,8 +1,9 @@
 ## CONFIGURE
 
-Shanoir is configured with environment variables. It is mostly handled with a a
-set of *facade* variables named `SHANOIR_*` (which cover the most typical
-setups).
+Shanoir is configured with environment variables. It is mostly handled 
+with a set of *facade* variables named `SHANOIR_*`which cover 
+the most typical setups. Default configuration setup is set in the 
+.env file stored in the Shanoir repository. 
 
 Name                  | Value             | Description                             |
 --------------------- | ----------------- | --------------------------------------- | 
@@ -19,10 +20,11 @@ Name                  | Value             | Description                         
 `SHANOIR_VIEWER_OHIF_URL_SCHEME`  | `http\|https`      | https (over TLS), http (plain text, NOT RECOMMENDED) |
 `SHANOIR_VIEWER_OHIF_URL_HOST`    | *hostname*         | hostname where the OHFI-Viewer is reachable     |
 
-### Notes
-* You must ensure that the hostname `SHANOIR_URL_HOST` can be resolved from the
-  clients using shanoir (the users) and from each microservice (running in the
-  containers). This is achieved by:
+**Notes**
+* You must ensure that the hostname `SHANOIR_URL_HOST` can be resolved
+from the clients using shanoir (the users) and from each microservice 
+(running in the containers). In development environment this is 
+  achieved by:
     * adding the following line to your **/etc/hosts**
       ```
       127.0.0.1  shanoir-ng-nginx viewer
@@ -31,11 +33,17 @@ Name                  | Value             | Description                         
       `SHANOIR_URL_HOST` (in the default setup, they both use:
       `shanoir-ng-nginx`)
 
+* If docker is not running natively and thus you are using docker-machine
+  (windows/macos users), you will need to tune the virtualbox machine:
+    * increase the amount of allocated RAM
+    * set up tcp port redirections (at least for 8080 and 443)
+  
 * The TLS configuration provided by the nginx container is permissive and not
   guaranteed to be up-to-date. You should not rely on it for facing the public
   internet. In production you should rather have a separate HTTP reverse-proxy,
   properly administrated according to your security policies.
-* Upon configuration changes, for most cases you will just need to re-create the
-  affected containers (run: `docker compose up -d`). However if the changes also
+
+* Upon config changes, for most cases you will just need to re-create the
+  affected containers (run: `docker-compose up -d`). However if the changes also
   affect the *keycloak* container, then you will also need to re-deploy the
   shanoir-ng realm (see below).
