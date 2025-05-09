@@ -1,31 +1,4 @@
-## Requirements
-
-1. Install Docker Desktop with WSL2 backend (https://docs.docker.com/desktop/setup/install/windows-install/)
-3. Run Docker in admin mode
->[!NOTE] 
-> Delete, if needed, `%appData%/Docker/settings.json` 
-> Docker will create another one, see https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976/6)
-
-4. Install Java 21
-
-   4.1 Download and install : https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html
-
-   4.2 Add `JAVA_HOME` environment variable :  `JAVA_HOME = C:\Program Files\Java\jdk-21.0.1`
-
-5. Install Maven 3
-
-   5.1 Download : https://maven.apache.org/download.cgi
-
-   5.2 Install : https://maven.apache.org/install.html
-
-6. Install NodeJS (+npm)
-
-   6.1 Download : https://nodejs.org/en/download/
-
-   6.2 Add a repository to maven 
-    (your_path_to_apache_folder\apache\conf\settings.xml or mvn help:effective-settings to check path) : shanoir shanoir-uploader shanoir-uploader-repo http://shanoir.gforge.inria.fr/doku.php?id=intern:shanoiruploader
-
-7. Configure git to change end of line caracters to `Windows` instead of `Linux` : `git config --global core.autocrlf input`
+## [Requirements](Shanoir-Installation-Windows-Requirements.md)
 
 8. Add the following line to `C:\Windows\System32\drivers\etc\hosts`: 
    `127.0.0.1 shanoir-ng-nginx viewer`

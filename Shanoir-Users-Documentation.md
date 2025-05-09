@@ -7,7 +7,7 @@
 ## Features Tutorial
 |                                                   Tutorial                                                    | Topic                                                 | Useful For | Comment |
 |:-------------------------------------------------------------------------------------------------------------:|-------------------------------------------------------|------------|---------|
-|           [Subject Tags Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutoriel)           | Shanoir Subject Level Tags                            |            |         |
+|           [Subject Tags Tutorial](https://github.com/fli-iam/shanoir-ng/wiki/Shanoir-TAGS-tutorial)           | Shanoir Subject Level Tags                            |            |         |
 |                [Copy of datasets](https://github.com/fli-iam/shanoir-ng/wiki/Copy-of-datasets)                | Shanoir Processed Dataset                             |            |         |
 |               [Statistics export](https://github.com/fli-iam/shanoir-ng/wiki/Statistics-export)               | Shanoir Statistics Export                             |            |         |
 |  [VIP processing through Shanoir](https://github.com/fli-iam/shanoir-ng/wiki/VIP-processing-through-Shanoir)  | Processing Shanoir Datasets through VIP               |            |         |
